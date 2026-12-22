@@ -46,7 +46,7 @@
   function preco(v) { return Number(v).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
   function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML; }
   function card(o) {
-    return '<article class="card" data-loja="' + esc(o.loja) + '"><div class="card-foto"><img src="' + esc(o.imagem_url) + '" alt="' + esc(o.titulo) + '" loading="lazy" onerror="this.onerror=null;this.src=\'assets/img/placeholder-ml.svg\'"></div>' +
+    return '<article class="card" data-loja="' + esc(o.loja) + '"><div class="card-foto"><img src="' + esc(o.imagem_url) + '" alt="' + esc(o.titulo) + '" loading="lazy" onerror="this.onerror=null;this.src=\'assets/img/placeholder-' + (o.loja==='Shopee'?'shopee':o.loja==='AliExpress'?'aliexpress':'ml') + '.svg\'"></div>' +
       '<div class="card-corpo"><div class="card-meta"><span class="etiqueta etiqueta-loja">' + esc(o.loja) + '</span><span class="etiqueta">' + esc(o.categoria) + '</span></div>' +
       '<h3 class="card-titulo">' + esc(o.titulo) + '</h3><div class="preco">' + preco(o.preco_novo) + '</div>' +
       '<a class="botao-oferta" href="' + esc(o.link_original) + '" target="_blank" rel="nofollow sponsored noopener">Ver oferta</a></div></article>';
