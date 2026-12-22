@@ -1,5 +1,5 @@
 :root{
-  --tema:#ffe600; --tema-escuro:#f5d900; --tema-texto:#1a1a1a;
+  --tema:#0b2a5b; --tema-escuro:#081f44; --tema-texto:#fff;
   --fundo:#ededed; --card:#fff; --borda:#e6e6e6;
   --texto:#333; --texto-suave:#666; --azul:#3483fa; --verde:#00a650;
   --dourado:#f5c542; --raio:10px;
@@ -107,3 +107,21 @@ h2{margin:30px 0 6px;font-size:1.45rem;font-weight:700;color:#1a1a1a}
 .login-msg{color:#c42603;min-height:1.2em}
 @media(max-width:640px){.topo-slogan{display:none}.hero-interno{padding:24px 20px}.preco{font-size:1.3rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* janelas flutuantes estilo marketplace */
+.dialogo-login{padding:0;overflow:hidden;border-radius:14px}
+.dialogo-login form{padding:34px 36px 28px;position:relative}
+.dialogo-login h2{margin:0 0 4px;font-size:1.55rem;font-weight:700}
+.dialogo-login .login-sub{color:var(--texto-suave);margin:0 0 10px;font-size:.95rem}
+.dialogo-login label{font-size:.88rem;color:#333}
+.dialogo-login input{border:1px solid #d9d9d9;border-radius:8px;padding:14px;transition:border-color .2s,box-shadow .2s}
+.dialogo-login input:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 3px rgba(52,131,250,.22)}
+.dialogo-login #login-enviar{width:100%;padding:15px;font-size:1.02rem;margin-top:6px}
+.dialogo-login .login-alternar-wrap{text-align:center;margin:16px 0 0}
+.dialogo-login #login-alternar{color:var(--azul);text-decoration:none;font-weight:600}
+.dialogo-login #login-alternar:hover{text-decoration:underline}
+.dialogo-fechar{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;background:transparent;font-size:1.25rem;color:#999;cursor:pointer;border-radius:50%;transition:all .2s;line-height:1}
+.dialogo-fechar:hover{background:#f0f0f0;color:#333;transform:rotate(90deg)}
+.login-msg{background:#fdecea;border:1px solid #f5c6c0;color:#b3261e;border-radius:8px;padding:10px 12px;font-size:.9rem;display:none}
+.login-msg:not(:empty){display:block}
+.modal-oferta-caixa{border-top:6px solid var(--azul);padding:40px 44px}

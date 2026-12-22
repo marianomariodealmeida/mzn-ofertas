@@ -8,6 +8,15 @@
   var desejos = {};
 
   function el(id) { return document.getElementById(id); }
+  function traduzirErro(m) {
+    m = String(m || "");
+    if (/already registered/i.test(m)) return "Este e-mail já tem conta. Toque em \u201cJá tenho conta\u201d para entrar.";
+    if (/invalid login credentials/i.test(m)) return "E-mail ou senha incorretos. Confira e tente de novo.";
+    if (/password should be/i.test(m)) return "A senha precisa ter pelo menos 6 caracteres.";
+    if (/invalid email|unable to validate email/i.test(m)) return "Digite um e-mail válido.";
+    if (/email not confirmed/i.test(m)) return "Confirme seu e-mail pelo link que enviamos e tente entrar.";
+    return "Não consegui concluir agora. Tente de novo em instantes.";
+  }
 
   function atualizarBotaoConta() {
     var b = el("botao-conta");
@@ -90,7 +99,7 @@
         ? sb.auth.signUp({ email: email, password: senha })
         : sb.auth.signInWithPassword({ email: email, password: senha });
       promessa.then(function (r) {
-        if (r.error) { msg.textContent = r.error.message; return; }
+        if (r.error) { msg.textContent = traduzirErro(r.error.message); return; }
         msg.textContent = modo === "cadastrar" ? "Conta criada! Você já está logado." : "Login feito!";
         setTimeout(function () { var d = el("dialogo-login"); if (d) d.close(); }, 600);
       });

@@ -84,13 +84,14 @@
 
 <dialog id="dialogo-login" class="dialogo-login">
   <form id="form-login" data-modo="entrar">
+    <button type="button" class="dialogo-fechar" aria-label="Fechar" onclick="document.getElementById('dialogo-login').close()">✕</button>
     <h2 id="login-titulo">Entrar</h2>
+    <p class="login-sub">Acesse sua conta para salvar ofertas na lista de desejos.</p>
     <label>E-mail <input id="login-email" type="email" required autocomplete="email"></label>
     <label>Senha <input id="login-senha" type="password" required minlength="6" autocomplete="current-password"></label>
     <p id="login-msg" class="login-msg"></p>
     <button id="login-enviar" type="submit" class="botao-oferta">Entrar</button>
-    <p><a href="#" id="login-alternar">Criar conta grátis</a></p>
-    <button type="button" onclick="document.getElementById('dialogo-login').close()">Fechar</button>
+    <p class="login-alternar-wrap"><a href="#" id="login-alternar">Criar conta grátis</a></p>
   </form>
 </dialog>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
