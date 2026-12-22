@@ -1,0 +1,103 @@
+/* MZN SADS — MZN Sistems ADS
+   Uso: <script src="https://marianomariodealmeida.github.io/mzn-ofertas/sads/ads.js" data-projeto="chromeagenda" defer></script>
+        <div class="mzn-ad" data-tamanho="728x90"></div> */
+(function () {
+  "use strict";
+  var SB = "https://kqzvzjxbfwygympksnwa.supabase.co";
+  var KEY = "sb_publishable_hEB2D5_cnetTh5Sh4X2onw_KTXr8psz";
+  var VITRINE = "https://marianomariodealmeida.github.io/mzn-ofertas/";
+  var script = document.currentScript;
+  var slug = (script && script.getAttribute("data-projeto")) || "chromeagenda";
+  var H = { apikey: KEY, Authorization: "Bearer " + KEY };
+
+  function get(path) {
+    return fetch(SB + "/rest/v1/" + path, { headers: H }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
+  }
+  function evento(projetoId, campanhaId, titulo, tipo) {
+    fetch(SB + "/rest/v1/ads_eventos", {
+      method: "POST", keepalive: true,
+      headers: Object.assign({ "Content-Type": "application/json", Prefer: "return=minimal" }, H),
+      body: JSON.stringify({ projeto_id: projetoId, campanha_id: campanhaId, oferta_titulo: titulo, tipo: tipo, pagina: location.href })
+    }).catch(function () {});
+  }
+  function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : t; return d.innerHTML; }
+  function preco(v) { return Number(v).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
+  function termoDe(titulo) {
+    return titulo.toLowerCase().replace(/[^a-zà-ú0-9 ]/gi, " ").split(/\s+/).filter(function (w) { return w.length > 2; }).slice(0, 3).join(" ");
+  }
+
+  var css = ".mzn-ad{margin:14px auto;max-width:100%;text-align:center}" +
+    ".mzn-ad a{display:flex;align-items:center;gap:14px;text-decoration:none;background:linear-gradient(135deg,#0b2a5b,#123a7a);color:#fff;border-radius:14px;padding:10px 16px;position:relative;overflow:hidden;box-shadow:0 6px 20px rgba(11,42,91,.25);font-family:system-ui,sans-serif;text-align:left}" +
+    ".mzn-ad img{width:64px;height:64px;object-fit:cover;border-radius:10px;background:#fff;flex:0 0 auto}" +
+    ".mzn-ad .mzn-ad-txt{flex:1;min-width:0}.mzn-ad .mzn-ad-titulo{font-weight:700;font-size:15px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}" +
+    ".mzn-ad .mzn-ad-preco{color:#ffd75e;font-weight:800;font-size:17px}.mzn-ad .mzn-ad-antigo{color:#bcd;text-decoration:line-through;font-size:13px;margin-right:6px}" +
+    ".mzn-ad .mzn-ad-desc{background:#1db954;color:#fff;border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700;margin-left:6px}" +
+    ".mzn-ad .mzn-ad-cta{background:#ffd75e;color:#0b2a5b;font-weight:800;border-radius:999px;padding:8px 14px;font-size:13px;white-space:nowrap}" +
+    ".mzn-ad .mzn-ad-selo{position:absolute;top:0;right:0;background:rgba(0,0,0,.35);color:#ffe9a8;font-size:10px;padding:2px 8px;border-bottom-left-radius:8px}" +
+    ".mzn-ad[data-tamanho='300x250'] a,.mzn-ad[data-tamanho='160x600'] a{flex-direction:column;text-align:center;padding:18px 14px}" +
+    ".mzn-ad[data-tamanho='300x250'] img{width:130px;height:130px}.mzn-ad[data-tamanho='160x600'] img{width:110px;height:110px}" +
+    ".mzn-ad[data-tamanho='320x50'] img{width:38px;height:38px}.mzn-ad[data-tamanho='320x50'] .mzn-ad-titulo{font-size:12px;-webkit-line-clamp:1}" +
+    ".mzn-ad[data-tamanho='320x50'] .mzn-ad-preco{font-size:13px}.mzn-ad[data-tamanho='320x50'] .mzn-ad-cta{display:none}";
+  var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+
+  function montar(el, projeto, campanha, oferta) {
+    var titulo, imagem, destino, precoHtml = "";
+    if (campanha && campanha.tipo === "personalizado") {
+      titulo = campanha.titulo || campanha.nome;
+      imagem = campanha.imagem_url || "";
+      destino = campanha.link_destino || VITRINE;
+    } else if (oferta) {
+      titulo = oferta.titulo;
+      imagem = oferta.imagem_url || "";
+      var termo = (campanha && campanha.termo_busca) || termoDe(oferta.titulo);
+      destino = VITRINE + "?q=" + encodeURIComponent(termo);
+      var desc = oferta.preco_antigo && oferta.preco_antigo > oferta.preco_novo
+        ? Math.round((1 - oferta.preco_novo / oferta.preco_antigo) * 100) : 0;
+      precoHtml = '<div>' + (desc ? '<span class="mzn-ad-antigo">' + preco(oferta.preco_antigo) + '</span>' : "") +
+        '<span class="mzn-ad-preco">' + preco(oferta.preco_novo) + "</span>" +
+        (desc ? '<span class="mzn-ad-desc">-' + desc + "%</span>" : "") + "</div>";
+    } else { return; }
+    el.innerHTML = '<a href="' + esc(destino) + '" target="_blank" rel="noopener sponsored">' +
+      '<span class="mzn-ad-selo">Publicidade · MZN Sistems ADS</span>' +
+      (imagem ? '<img src="' + esc(imagem) + '" alt="" loading="lazy" onerror="this.remove()">' : "") +
+      '<span class="mzn-ad-txt"><span class="mzn-ad-titulo">' + esc(titulo) + "</span>" + precoHtml + "</span>" +
+      '<span class="mzn-ad-cta">Ver oferta</span></a>';
+    evento(projeto.id, campanha ? campanha.id : null, titulo, "impressao");
+    el.querySelector("a").addEventListener("click", function () {
+      evento(projeto.id, campanha ? campanha.id : null, titulo, "clique");
+    });
+  }
+
+  function iniciar() {
+    var slots = Array.prototype.slice.call(document.querySelectorAll(".mzn-ad"));
+    if (!slots.length) return;
+    if (window.innerWidth < 560) slots.forEach(function (el) {
+      if (el.getAttribute("data-tamanho") === "728x90" || el.getAttribute("data-tamanho") === "970x250")
+        el.setAttribute("data-tamanho", "320x50");
+    });
+    get("ads_projetos?slug=eq." + encodeURIComponent(slug) + "&select=*").then(function (projetos) {
+      var projeto = projetos[0];
+      if (!projeto) return;
+      get("ads_campanhas?projeto_id=eq." + projeto.id + "&select=*&order=peso.desc").then(function (campanhas) {
+        var personalizadas = campanhas.filter(function (c) { return c.tipo === "personalizado"; });
+        var padrao = campanhas.filter(function (c) { return c.tipo === "ofertas"; })[0] || null;
+        get("ofertas?ativa=eq.true&select=titulo,preco_novo,preco_antigo,imagem_url,destaque,categoria&order=destaque.desc&limit=60").then(function (ofertas) {
+          slots.forEach(function (el, i) {
+            var tamanho = el.getAttribute("data-tamanho") || "728x90";
+            var compativeis = personalizadas.filter(function (c) { return !c.tamanhos || c.tamanhos.indexOf(tamanho) !== -1; });
+            if (compativeis.length) {
+              var totalPeso = compativeis.reduce(function (s, c) { return s + (c.peso || 1); }, 0);
+              var sorteio = Math.random() * totalPeso, escolhida = compativeis[0];
+              for (var j = 0; j < compativeis.length; j++) { sorteio -= compativeis[j].peso || 1; if (sorteio <= 0) { escolhida = compativeis[j]; break; } }
+              montar(el, projeto, escolhida, null);
+            } else if (ofertas.length) {
+              montar(el, projeto, padrao, ofertas[Math.floor(Math.random() * ofertas.length)]);
+            }
+          });
+        });
+      });
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar);
+  else iniciar();
+})();

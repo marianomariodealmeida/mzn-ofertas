@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MZN SADS — MZN Sistems ADS</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+:root{--azul:#0b2a5b;--azul2:#123a7a;--ouro:#ffd75e;--fundo:#eef2f8;--card:#fff;--texto:#16233a;--muted:#5b6b84}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--fundo);color:var(--texto)}
+header{background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff;padding:18px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header h1{margin:0;font-size:22px}header h1 span{color:var(--ouro)}header p{margin:2px 0 0;color:#c9d8f2;font-size:13px}
+header .espaco{flex:1}button{background:var(--ouro);color:var(--azul);border:0;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer}
+button.sec{background:#fff;color:var(--azul);border:1px solid #c9d8f2}button.perigo{background:#e5484d;color:#fff}button:disabled{opacity:.5}
+main{max-width:1100px;margin:22px auto;padding:0 16px 40px}
+.card{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 4px 18px rgba(11,42,91,.08);margin-bottom:18px}
+.card h2{margin:0 0 14px;font-size:17px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 4px;color:var(--muted)}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid #c9d8f2;border-radius:10px;font-size:15px;background:#fff}
+.linha{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.linha{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px 8px;border-bottom:1px solid #e4ebf5;text-align:left}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700}
+.badge.on{background:#d9f5e3;color:#0c7a3e}.badge.off{background:#f3d9db;color:#a51f26}.badge.tipo{background:#fff3c4;color:#7a5b00}
+pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:auto;font-size:13px}
+.erro{background:#fdecec;color:#a51f26;border-radius:10px;padding:10px 14px;margin-top:12px;display:none}
+.ok{background:#e7f8ee;color:#0c7a3e;border-radius:10px;padding:10px 14px;margin-top:12px;display:none}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.numero{background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff;border-radius:14px;padding:16px}
+.numero b{font-size:28px;color:var(--ouro);display:block}.numero span{font-size:13px;color:#c9d8f2}
+.barra-linha{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:13px}
+.barra-linha .rotulo{width:180px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.barra{flex:1;background:#e4ebf5;border-radius:999px;height:18px;overflow:hidden}
+.barra i{display:block;height:100%;background:linear-gradient(90deg,var(--azul2),var(--ouro));border-radius:999px}
+#login{max-width:420px;margin:60px auto}
+.oculto{display:none!important}.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tamanhos{display:flex;gap:12px;flex-wrap:wrap}.tamanhos label{display:flex;gap:5px;align-items:center;font-weight:600;color:var(--texto)}
+.tamanhos input{width:auto}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>MZN <span>SADS</span></h1><p>MZN Sistems ADS — sua rede de anúncios</p></div>
+  <div class="espaco"></div>
+  <span id="usuario" style="font-size:13px;color:#c9d8f2"></span>
+  <button id="btn-sair" class="sec oculto">Sair</button>
+</header>
+
+<main>
+  <section id="login" class="card">
+    <h2>Entrar</h2>
+    <p style="color:var(--muted);font-size:14px">Use o mesmo e-mail e senha da sua conta na MZN TECH Ofertas.</p>
+    <label>E-mail</label><input id="login-email" type="email" autocomplete="email">
+    <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password">
+    <div class="acoes"><button id="btn-entrar">Entrar</button></div>
+    <div id="login-erro" class="erro"></div>
+  </section>
+
+  <div id="painel" class="oculto">
+    <section class="card">
+      <h2>Projeto</h2>
+      <label>Selecione o projeto (site)</label>
+      <select id="sel-projeto"></select>
+      <div class="linha">
+        <div><label>Nome do novo projeto</label><input id="proj-nome" placeholder="Ex.: Harmony Link"></div>
+        <div><label>Domínio</label><input id="proj-dominio" placeholder="Ex.: marianomariodealmeida.github.io/harmony-link"></div>
+      </div>
+      <label>Slug (identificador no código, sem espaços)</label><input id="proj-slug" placeholder="Ex.: harmony-link">
+      <div class="acoes">
+        <button id="btn-proj-criar">Criar projeto</button>
+        <button id="btn-proj-alternar" class="sec">Ativar/pausar selecionado</button>
+        <button id="btn-proj-excluir" class="perigo">Excluir selecionado</button>
+      </div>
+      <div id="proj-msg" class="ok"></div>
+    </section>
+
+    <section class="card">
+      <h2>Campanhas do projeto</h2>
+      <div id="lista-campanhas"></div>
+      <h2 style="margin-top:26px" id="camp-form-titulo">Nova campanha</h2>
+      <input type="hidden" id="camp-id">
+      <div class="linha">
+        <div><label>Nome da campanha</label><input id="camp-nome" placeholder="Ex.: Banner pizzaria do bairro"></div>
+        <div><label>Cliente</label><input id="camp-cliente" placeholder="Ex.: Pizzaria X (ou MZN TECH Ofertas)"></div>
+      </div>
+      <label>Tipo de anúncio</label>
+      <select id="camp-tipo">
+        <option value="ofertas">Padrão — ofertas da MZN TECH Ofertas</option>
+        <option value="personalizado">Personalizado — anúncio de cliente</option>
+      </select>
+      <div id="camp-personalizado">
+        <label>Título do anúncio</label><input id="camp-titulo" placeholder="Ex.: Pizza grande a partir de R$ 39,90">
+        <label>URL da imagem</label><input id="camp-imagem" placeholder="https://...">
+        <label>Link de destino (clique)</label><input id="camp-link" placeholder="https://...">
+      </div>
+      <label>Termo de busca na vitrine (opcional, tipo padrão)</label>
+      <input id="camp-termo" placeholder="Ex.: fone bluetooth — vazio usa o título da oferta">
+      <label>Tamanhos permitidos</label>
+      <div class="tamanhos" id="camp-tamanhos">
+        <label><input type="checkbox" value="728x90" checked>728x90</label>
+        <label><input type="checkbox" value="300x250" checked>300x250</label>
+        <label><input type="checkbox" value="320x50" checked>320x50</label>
+        <label><input type="checkbox" value="160x600" checked>160x600</label>
+        <label><input type="checkbox" value="970x250" checked>970x250</label>
+      </div>
+      <div class="linha">
+        <div><label>Início (opcional)</label><input id="camp-inicio" type="date"></div>
+        <div><label>Fim (opcional)</label><input id="camp-fim" type="date"></div>
+      </div>
+      <div class="linha">
+        <div><label>Peso (prioridade no sorteio)</label><input id="camp-peso" type="number" value="1" min="1"></div>
+        <div><label>Ativa</label><select id="camp-ativo"><option value="true">Sim</option><option value="false">Pausada</option></select></div>
+      </div>
+      <div class="acoes">
+        <button id="btn-camp-salvar">Salvar campanha</button>
+        <button id="btn-camp-limpar" class="sec">Limpar formulário</button>
+      </div>
+      <div id="camp-msg" class="ok"></div>
+    </section>
+
+    <section class="card">
+      <h2>Instalar no site</h2>
+      <p style="color:var(--muted);font-size:14px">Cole o script uma vez na página e um espaço para cada anúncio, no tamanho desejado (728x90, 300x250, 320x50, 160x600 ou 970x250).</p>
+      <pre id="codigo-instalar"></pre>
+      <div class="acoes"><button id="btn-copiar" class="sec">Copiar código</button></div>
+    </section>
+
+    <section class="card">
+      <h2>Estatísticas — todos os sites</h2>
+      <div class="numeros" id="stats-total"></div>
+      <h2 style="margin-top:24px">Por projeto</h2>
+      <div id="stats-projetos"></div>
+      <h2 style="margin-top:24px">Por campanha</h2>
+      <div id="stats-campanhas"></div>
+      <div class="acoes"><button id="btn-stats" class="sec">Atualizar estatísticas</button></div>
+    </section>
+  </div>
+</main>
+
+<script>
+var SB_URL = "https://kqzvzjxbfwygympksnwa.supabase.co";
+var SB_KEY = "sb_publishable_hEB2D5_cnetTh5Sh4X2onw_KTXr8psz";
+var sb = window.supabase.createClient(SB_URL, SB_KEY);
+var projetos = [], campanhas = [];
+function $(id){return document.getElementById(id)}
+function esc(t){var d=document.createElement("div");d.textContent=t==null?"":t;return d.innerHTML}
+function msg(id,texto){var e=$(id);e.textContent=texto;e.style.display="block";setTimeout(function(){e.style.display="none"},4000)}
+function projetoAtual(){return projetos.filter(function(p){return p.id===$("sel-projeto").value})[0]}
+
+$("btn-entrar").onclick = function(){
+  sb.auth.signInWithPassword({email:$("login-email").value.trim(),password:$("login-senha").value}).then(function(r){
+    if(r.error){var e=$("login-erro");e.textContent="Não foi possível entrar: "+r.error.message;e.style.display="block";}
+    else iniciar(r.data.user);
+  });
+};
+$("btn-sair").onclick=function(){sb.auth.signOut().then(function(){location.reload()})};
+sb.auth.getSession().then(function(r){ if(r.data.session) iniciar(r.data.session.user); });
+
+function iniciar(user){
+  $("login").classList.add("oculto"); $("painel").classList.remove("oculto");
+  $("btn-sair").classList.remove("oculto"); $("usuario").textContent=user.email;
+  carregarProjetos();
+}
+function carregarProjetos(){
+  sb.from("ads_projetos").select("*").order("nome").then(function(r){
+    projetos=r.data||[];
+    $("sel-projeto").innerHTML=projetos.map(function(p){
+      return '<option value="'+p.id+'">'+esc(p.nome)+(p.ativo?"":" (pausado)")+"</option>"}).join("");
+    atualizarProjeto();
+  });
+}
+$("sel-projeto").onchange=atualizarProjeto;
+function atualizarProjeto(){
+  var p=projetoAtual(); if(!p)return;
+  $("codigo-instalar").textContent =
+    '<script src="https://marianomariodealmeida.github.io/mzn-ofertas/sads/ads.js" data-projeto="'+p.slug+'" defer><\/script>\n'+
+    '<div class="mzn-ad" data-tamanho="728x90"></div>\n'+
+    '<div class="mzn-ad" data-tamanho="300x250"></div>';
+  carregarCampanhas(); carregarStats();
+}
+$("btn-copiar").onclick=function(){navigator.clipboard.writeText($("codigo-instalar").textContent);msg("proj-msg","Código copiado.")};
+$("btn-proj-criar").onclick=function(){
+  var nome=$("proj-nome").value.trim(), slug=$("proj-slug").value.trim().toLowerCase().replace(/[^a-z0-9-]/g,"-");
+  if(!nome||!slug){alert("Preencha nome e slug do projeto.");return}
+  sb.from("ads_projetos").insert({nome:nome,dominio:$("proj-dominio").value.trim(),slug:slug}).then(function(r){
+    if(r.error)alert("Erro: "+r.error.message); else {msg("proj-msg","Projeto criado.");carregarProjetos();}
+  });
+};
+$("btn-proj-alternar").onclick=function(){var p=projetoAtual();if(!p)return;
+  sb.from("ads_projetos").update({ativo:!p.ativo}).eq("id",p.id).then(function(){carregarProjetos()});};
+$("btn-proj-excluir").onclick=function(){var p=projetoAtual();if(!p||!confirm("Excluir o projeto "+p.nome+" e suas campanhas?"))return;
+  sb.from("ads_projetos").delete().eq("id",p.id).then(function(){carregarProjetos()});};
+
+function carregarCampanhas(){
+  var p=projetoAtual(); if(!p)return;
+  sb.from("ads_campanhas").select("*").eq("projeto_id",p.id).order("criado_em").then(function(r){
+    campanhas=r.data||[];
+    if(!campanhas.length){$("lista-campanhas").innerHTML="<p style='color:var(--muted)'>Nenhuma campanha ainda — sem campanha, o espaço mostra ofertas da vitrine automaticamente.</p>";return}
+    $("lista-campanhas").innerHTML="<table><tr><th>Campanha</th><th>Cliente</th><th>Tipo</th><th>Período</th><th>Status</th><th></th></tr>"+
+      campanhas.map(function(c){
+        return "<tr><td>"+esc(c.nome)+"</td><td>"+esc(c.cliente||"—")+"</td>"+
+        '<td><span class="badge tipo">'+(c.tipo==="ofertas"?"Ofertas MZN":"Personalizado")+"</span></td>"+
+        "<td>"+(c.inicio||"—")+" a "+(c.fim||"—")+"</td>"+
+        '<td><span class="badge '+(c.ativo?"on":"off")+'">'+(c.ativo?"Ativa":"Pausada")+"</span></td>"+
+        '<td><button class="sec" onclick="editarCampanha(\''+c.id+'\')">Editar</button> '+
+        '<button class="perigo" onclick="excluirCampanha(\''+c.id+'\')">Excluir</button></td></tr>"}).join("")+"</table>";
+  });
+}
+window.editarCampanha=function(id){
+  var c=campanhas.filter(function(x){return x.id===id})[0]; if(!c)return;
+  $("camp-id").value=c.id; $("camp-nome").value=c.nome; $("camp-cliente").value=c.cliente||"";
+  $("camp-tipo").value=c.tipo; $("camp-titulo").value=c.titulo||""; $("camp-imagem").value=c.imagem_url||"";
+  $("camp-link").value=c.link_destino||""; $("camp-termo").value=c.termo_busca||"";
+  $("camp-inicio").value=c.inicio||""; $("camp-fim").value=c.fim||"";
+  $("camp-peso").value=c.peso||1; $("camp-ativo").value=String(c.ativo);
+  Array.prototype.forEach.call($("camp-tamanhos").querySelectorAll("input"),function(i){
+    i.checked=(c.tamanhos||[]).indexOf(i.value)!==-1;});
+  $("camp-form-titulo").textContent="Editar campanha"; window.scrollTo({top:600,behavior:"smooth"});
+};
+window.excluirCampanha=function(id){ if(!confirm("Excluir esta campanha?"))return;
+  sb.from("ads_campanhas").delete().eq("id",id).then(function(){carregarCampanhas()}); };
+$("btn-camp-limpar").onclick=function(){
+  ["camp-id","camp-nome","camp-cliente","camp-titulo","camp-imagem","camp-link","camp-termo","camp-inicio","camp-fim"]
+  .forEach(function(id){$(id).value=""});
+  $("camp-tipo").value="ofertas";$("camp-peso").value=1;$("camp-ativo").value="true";
+  $("camp-form-titulo").textContent="Nova campanha";
+};
+$("btn-camp-salvar").onclick=function(){
+  var p=projetoAtual(); if(!p)return;
+  var dados={projeto_id:p.id,nome:$("camp-nome").value.trim(),cliente:$("camp-cliente").value.trim()||null,
+    tipo:$("camp-tipo").value,titulo:$("camp-titulo").value.trim()||null,
+    imagem_url:$("camp-imagem").value.trim()||null,link_destino:$("camp-link").value.trim()||null,
+    termo_busca:$("camp-termo").value.trim()||null,
+    tamanhos:Array.prototype.slice.call($("camp-tamanhos").querySelectorAll("input:checked")).map(function(i){return i.value}),
+    inicio:$("camp-inicio").value||null,fim:$("camp-fim").value||null,
+    peso:Number($("camp-peso").value)||1,ativo:$("camp-ativo").value==="true"};
+  if(!dados.nome){alert("Dê um nome à campanha.");return}
+  if(dados.tipo==="personalizado"&&!dados.link_destino){alert("Campanha personalizada precisa do link de destino.");return}
+  var id=$("camp-id").value;
+  var q=id?sb.from("ads_campanhas").update(dados).eq("id",id):sb.from("ads_campanhas").insert(dados);
+  q.then(function(r){ if(r.error)alert("Erro: "+r.error.message);
+    else{msg("camp-msg","Campanha salva.");$("btn-camp-limpar").onclick();carregarCampanhas();} });
+};
+
+$("btn-stats").onclick=carregarStats;
+function carregarStats(){
+  sb.from("ads_eventos").select("projeto_id,campanha_id,tipo").limit(50000).then(function(r){
+    var ev=r.data||[];
+    function resumo(lista){
+      var imp=lista.filter(function(e){return e.tipo==="impressao"}).length;
+      var cli=lista.filter(function(e){return e.tipo==="clique"}).length;
+      return {imp:imp,cli:cli,ctr:imp?(cli/imp*100).toFixed(1)+"%":"—"};
+    }
+    var t=resumo(ev);
+    $("stats-total").innerHTML=
+      '<div class="numero"><b>'+t.imp+"</b><span>Impressões (todos os sites)</span></div>"+
+      '<div class="numero"><b>'+t.cli+"</b><span>Cliques</span></div>"+
+      '<div class="numero"><b>'+t.ctr+"</b><span>CTR</span></div>";
+    var maxImp=Math.max(1,Math.max.apply(null,projetos.map(function(p){
+      return resumo(ev.filter(function(e){return e.projeto_id===p.id})).imp;})));
+    $("stats-projetos").innerHTML="<table><tr><th>Projeto</th><th>Impressões</th><th>Cliques</th><th>CTR</th></tr>"+
+      projetos.map(function(p){var s=resumo(ev.filter(function(e){return e.projeto_id===p.id}));
+        return "<tr><td>"+esc(p.nome)+"</td><td>"+s.imp+"</td><td>"+s.cli+"</td><td>"+s.ctr+"</td></tr>"}).join("")+
+      "</table>"+projetos.map(function(p){var s=resumo(ev.filter(function(e){return e.projeto_id===p.id}));
+        return '<div class="barra-linha"><span class="rotulo">'+esc(p.nome)+'</span><span class="barra"><i style="width:'+
+        Math.round(s.imp/maxImp*100)+'%"></i></span><span>'+s.imp+" imp.</span></div>"}).join("");
+    sb.from("ads_campanhas").select("id,nome,cliente,projeto_id").then(function(rc){
+      var todas=rc.data||[];
+      $("stats-campanhas").innerHTML="<table><tr><th>Campanha</th><th>Cliente</th><th>Projeto</th><th>Impressões</th><th>Cliques</th><th>CTR</th></tr>"+
+        todas.map(function(c){var s=resumo(ev.filter(function(e){return e.campanha_id===c.id}));
+          var proj=projetos.filter(function(p){return p.id===c.projeto_id})[0];
+          return "<tr><td>"+esc(c.nome)+"</td><td>"+esc(c.cliente||"—")+"</td><td>"+esc(proj?proj.nome:"—")+
+          "</td><td>"+s.imp+"</td><td>"+s.cli+"</td><td>"+s.ctr+"</td></tr>"}).join("")+"</table>";
+    });
+  });
+}
+</script>
+</body>
+</html>

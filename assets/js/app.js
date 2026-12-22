@@ -15,6 +15,10 @@
   var elSemResultados = document.getElementById("sem-resultados");
   var elErro = document.getElementById("erro-carregamento");
 
+  // MZN SADS: clique em anúncio chega com ?q=<termo> e já abre pesquisando.
+  var termoInicial = new URLSearchParams(location.search).get("q");
+  if (termoInicial && elBusca) elBusca.value = termoInicial;
+
   function formatarPreco(valor) {
     return Number(valor).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
   }
