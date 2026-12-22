@@ -1,6 +1,27 @@
 {
   "ofertas": [
     {
+      "titulo": "Meia Esportiva Antiderrapante Futebol Cano Médio",
+      "loja": "Shopee",
+      "categoria": "Esportes",
+      "preco": 18.05,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf0d0jvcd0j2e0",
+      "link": "https://s.shopee.com.br/4B2Th4STdV",
+      "comissao": 83,
+      "destaque": true,
+      "precoAntigo": 19.0
+    },
+    {
+      "titulo": "Cropped Feminino Blusa com Bojo Elegante",
+      "loja": "Shopee",
+      "categoria": "Moda",
+      "preco": 64.99,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mb3c3z4a2b7k6e",
+      "link": "https://s.shopee.com.br/7fcLrQ3yPS",
+      "comissao": 47,
+      "destaque": true
+    },
+    {
       "id": "shopee-mouse-jk",
       "titulo": "Mouse Gamer RGB 4 Botões 1000 DPI JK",
       "preco": 49.9,
@@ -42,7 +63,7 @@
       "imagem": "https://down-br.img.susercontent.com/file/802ebd879208694a72cc863f2129dd2a",
       "link": "https://s.shopee.com.br/4LLtsArsNs",
       "comissao": 43,
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "shopee-teclado-letron",
@@ -53,7 +74,7 @@
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfgs-m3gqpyhl3m07eb",
       "link": "https://s.shopee.com.br/6VQOSA5UMy",
       "comissao": 43,
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "ml-headset-forceone",
@@ -102,6 +123,28 @@
       "destaque": false
     },
     {
+      "titulo": "Creatina Monohidratada Pura 300g Dark Lab",
+      "loja": "Shopee",
+      "categoria": "Saúde",
+      "preco": 39.9,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m7s8u5r4d5d57d",
+      "link": "https://s.shopee.com.br/1W1iVsjtq8",
+      "comissao": 31,
+      "destaque": false,
+      "precoAntigo": 74.9
+    },
+    {
+      "titulo": "Suporte de Botijão de Gás de Parede com Trava",
+      "loja": "Shopee",
+      "categoria": "Casa",
+      "preco": 33.64,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mg-mnwl1e2kcnjv3f",
+      "link": "https://s.shopee.com.br/5frHTr4MMT",
+      "comissao": 23,
+      "destaque": false,
+      "precoAntigo": 58.0
+    },
+    {
       "id": "ml-base-ps5",
       "titulo": "Base Cooler Carregador para PS5 com Suporte de Controles",
       "preco": 184.9,
@@ -112,6 +155,17 @@
       "link": "https://meli.la/13VEPas",
       "comissao": 22,
       "destaque": false
+    },
+    {
+      "titulo": "Kit Calçolas Plus Size Microfibra Cintura Alta",
+      "loja": "Shopee",
+      "categoria": "Moda",
+      "preco": 35.44,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m3yj5a5k3j4jce",
+      "link": "https://s.shopee.com.br/7fcLrTFxc9",
+      "comissao": 21,
+      "destaque": false,
+      "precoAntigo": 52.9
     },
     {
       "id": "ml-controle-switch",
@@ -174,6 +228,50 @@
       "destaque": false
     },
     {
+      "titulo": "Jogo de Chave Catraca 40/46 Peças para Carros",
+      "loja": "Shopee",
+      "categoria": "Automotivo",
+      "preco": 28.99,
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7qvep-lfx1b7z1b7z1b7",
+      "link": "https://s.shopee.com.br/1gL8iFcuF8",
+      "comissao": 19,
+      "destaque": false,
+      "precoAntigo": 51.98
+    },
+    {
+      "titulo": "Mini Processador Triturador Sem Fio 250ml",
+      "loja": "Shopee",
+      "categoria": "Casa e Cozinha",
+      "preco": 22.99,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mg-mnxpmvljjwucb8",
+      "link": "https://s.shopee.com.br/907jRlaZxh",
+      "comissao": 19,
+      "destaque": false,
+      "precoAntigo": 47.58
+    },
+    {
+      "titulo": "Mini Umidificador Difusor Aromatizador USB LED",
+      "loja": "Shopee",
+      "categoria": "Casa",
+      "preco": 17.99,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mg-mnxpmvljjwucb8",
+      "link": "https://s.shopee.com.br/5VXrHOiERr",
+      "comissao": 19,
+      "destaque": false,
+      "precoAntigo": 27.98
+    },
+    {
+      "titulo": "Capa de Sofá para Bebê Cadeira de Pelúcia",
+      "loja": "Shopee",
+      "categoria": "Mãe e Bebê",
+      "preco": 72.49,
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134301-7rbm6-m5wrjqqw898q47",
+      "link": "https://s.shopee.com.br/7fcLrcCOTd",
+      "comissao": 18.5,
+      "destaque": false,
+      "precoAntigo": 87.9
+    },
+    {
       "id": "ml-baterias-xbox360",
       "titulo": "Kit 2 Baterias Recarregáveis para Xbox 360 com Cabo",
       "preco": 44.63,
@@ -184,6 +282,17 @@
       "link": "https://meli.la/1tTiaQD",
       "comissao": 18,
       "destaque": false
+    },
+    {
+      "titulo": "Progressiva Orgânica Terapia dos Fios 500ml",
+      "loja": "Shopee",
+      "categoria": "Beleza",
+      "preco": 78.9,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2n9j0k0j0j0j0",
+      "link": "https://s.shopee.com.br/4VfK5kYOLK",
+      "comissao": 18,
+      "destaque": false,
+      "precoAntigo": 157.9
     }
   ]
 }
