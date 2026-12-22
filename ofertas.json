@@ -1,44 +1,89 @@
 {
-  "atualizado_em": "2026-12-21",
   "ofertas": [
     {
-      "categoria": "Áudio",
-      "descricao": "Oferta de exemplo para testar o layout. Substitua pelo produto real e pelo seu link de afiliado.",
-      "destaque": true,
-      "exemplo": true,
-      "id": "exemplo-1",
-      "imagem": "assets/img/exemplo-fone.svg",
-      "link": "#",
+      "id": "shopee-mouse-jk",
+      "titulo": "Mouse Gamer RGB 4 Botões 1000 DPI JK",
+      "preco": 49.9,
       "loja": "Shopee",
-      "preco": 149.9,
-      "preco_antigo": 299.9,
-      "titulo": "[EXEMPLO] Fone Bluetooth com cancelamento de ruído"
+      "categoria": "Periféricos",
+      "imagem": "https://down-br.img.susercontent.com/file/d276ccfe78b8e6501ca070be314d55f1",
+      "link": "https://s.shopee.com.br/9fNQDxXuM9",
+      "comissao": 43,
+      "destaque": true
     },
     {
-      "categoria": "Informática",
-      "descricao": "Oferta de exemplo para testar o layout. Substitua pelo produto real e pelo seu link de afiliado.",
-      "destaque": true,
-      "exemplo": true,
-      "id": "exemplo-2",
-      "imagem": "assets/img/exemplo-ssd.svg",
-      "link": "#",
-      "loja": "Mercado Livre",
-      "preco": 549.99,
-      "preco_antigo": 799.99,
-      "titulo": "[EXEMPLO] SSD NVMe 1TB PCIe 4.0"
+      "id": "shopee-teclado-multi",
+      "titulo": "Teclado Gamer USB LED Multi L-PRO",
+      "preco": 104.9,
+      "loja": "Shopee",
+      "categoria": "Periféricos",
+      "imagem": "https://down-br.img.susercontent.com/file/9a0ca7f25d5a132c261073675328c36e",
+      "link": "https://s.shopee.com.br/1qeYtZNnSB",
+      "comissao": 43,
+      "destaque": true
     },
     {
-      "categoria": "Wearables",
-      "descricao": "Oferta de exemplo para testar o layout. Substitua pelo produto real e pelo seu link de afiliado.",
-      "destaque": false,
-      "exemplo": true,
-      "id": "exemplo-3",
-      "imagem": "assets/img/exemplo-relogio.svg",
-      "link": "#",
-      "loja": "AliExpress",
-      "preco": 189.9,
-      "preco_antigo": 379.9,
-      "titulo": "[EXEMPLO] Smartwatch com GPS e monitor cardíaco"
+      "id": "shopee-mouse-softpro",
+      "titulo": "Mouse Gamer RGB 7 Botões 7200 DPI Soft Pro",
+      "preco": 78.9,
+      "loja": "Shopee",
+      "categoria": "Periféricos",
+      "imagem": "https://down-br.img.susercontent.com/file/8aeb06f6389de2794b95c8730d0a62d0",
+      "link": "https://s.shopee.com.br/3LTMgKe110",
+      "comissao": 43,
+      "destaque": true
+    },
+    {
+      "id": "shopee-combo-xblack",
+      "titulo": "Combo Gamer Teclado e Mouse USB LED X-Black",
+      "preco": 101.9,
+      "loja": "Shopee",
+      "categoria": "Periféricos",
+      "imagem": "https://down-br.img.susercontent.com/file/802ebd879208694a72cc863f2129dd2a",
+      "link": "https://s.shopee.com.br/4LLtsArsNs",
+      "comissao": 43,
+      "destaque": true
+    },
+    {
+      "id": "shopee-teclado-letron",
+      "titulo": "Teclado Gamer Sonic LED Letron",
+      "preco": 259.9,
+      "loja": "Shopee",
+      "categoria": "Periféricos",
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfgs-m3gqpyhl3m07eb",
+      "link": "https://s.shopee.com.br/6VQOSA5UMy",
+      "comissao": 43
+    },
+    {
+      "id": "shopee-pelicula-iphone",
+      "titulo": "Película Hidrogel Fosca Gamer para iPhone",
+      "preco": 18.99,
+      "preco_antigo": 29.99,
+      "loja": "Shopee",
+      "categoria": "Celular",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lt-mvmvmkng934325",
+      "link": "https://s.shopee.com.br/115Ru4CtQx",
+      "comissao": 38
+    },
+    {
+      "id": "shopee-suporte-pokebola",
+      "titulo": "Suporte de Controle Pokébola Pokémon PS5/Xbox/Switch",
+      "preco": 21.9,
+      "loja": "Shopee",
+      "categoria": "Games",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ld-mr7zumm11zpg98",
+      "link": "https://s.shopee.com.br/2gDft8S8MC",
+      "comissao": 38
+    },
+    {
+      "id": "shopee-cabo-hdmi",
+      "titulo": "Cabo HDMI 2.1 8K para PS5, 1 metro",
+      "preco": 59.0,
+      "loja": "Shopee",
+      "categoria": "Games",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lwioaf84ck8mad",
+      "link": "https://s.shopee.com.br/9pgqQ9rli7",
+      "comissao": 38
     }
   ]
 }

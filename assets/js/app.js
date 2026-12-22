@@ -37,6 +37,7 @@
     var precoAntigo = desc > 0
       ? '<span class="preco-antigo">' + formatarPreco(oferta.preco_antigo) + "</span>"
       : "";
+    var comissao = oferta.comissao ? '<span class="etiqueta etiqueta-comissao">' + escapar(oferta.comissao) + '% de retorno</span>' : "";
     var descricao = oferta.descricao
       ? '<p class="card-descricao">' + escapar(oferta.descricao) + "</p>"
       : "";
@@ -48,7 +49,7 @@
         '<div class="card-corpo">' +
           '<div class="card-meta">' +
             '<span class="etiqueta etiqueta-loja">' + escapar(oferta.loja) + "</span>" +
-            '<span class="etiqueta">' + escapar(oferta.categoria) + "</span>" +
+             '<span class="etiqueta">' + escapar(oferta.categoria) + "</span>" + comissao +
           "</div>" +
           '<h3 class="card-titulo">' + escapar(oferta.titulo) + "</h3>" +
           descricao +

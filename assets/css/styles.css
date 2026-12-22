@@ -178,3 +178,5 @@ body[data-loja] .rodape { border-top-color: var(--borda); }
 .card .etiqueta-loja { background: var(--loja); color: var(--loja-texto); border-color: var(--loja); }
 .card .preco { color: var(--loja); }
 .card .botao-oferta { background: linear-gradient(135deg, var(--loja), var(--loja-escuro)); color: var(--loja-texto); }
+
+.etiqueta-comissao { background: var(--verde); color: #062b16; border-color: var(--verde); font-weight: 800; }
