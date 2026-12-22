@@ -168,6 +168,17 @@
       "precoAntigo": 52.9
     },
     {
+      "titulo": "Copo Térmico Gigante 1,2L Inox com Tampa e Canudo",
+      "loja": "Mercado Livre",
+      "categoria": "Casa e Cozinha",
+      "preco": 48.99,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/1kkTUrn",
+      "comissao": 21,
+      "destaque": false,
+      "precoAntigo": 99.99
+    },
+    {
       "id": "ml-controle-switch",
       "titulo": "Controle Pro para Nintendo Switch OLED Edição Especial",
       "preco": 164.9,
@@ -188,6 +199,16 @@
       "categoria": "Games",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/1TtKRmg",
+      "comissao": 20,
+      "destaque": false
+    },
+    {
+      "titulo": "Roupa Pet Natal Fantasia para Cachorro e Gato",
+      "loja": "Mercado Livre",
+      "categoria": "Pet",
+      "preco": 28.9,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/18ryEGr",
       "comissao": 20,
       "destaque": false
     },
@@ -261,6 +282,17 @@
       "precoAntigo": 27.98
     },
     {
+      "titulo": "Kit 9 Pares Meias Puma Sapatilha Invisível",
+      "loja": "Mercado Livre",
+      "categoria": "Moda",
+      "preco": 69.8,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/2z4JKKi",
+      "comissao": 19,
+      "destaque": false,
+      "precoAntigo": 199.98
+    },
+    {
       "titulo": "Capa de Sofá para Bebê Cadeira de Pelúcia",
       "loja": "Shopee",
       "categoria": "Mãe e Bebê",
@@ -293,6 +325,58 @@
       "comissao": 18,
       "destaque": false,
       "precoAntigo": 157.9
+    },
+    {
+      "titulo": "Jogo de Jantar 12 Peças Pratos Egípcios e Taças",
+      "loja": "Mercado Livre",
+      "categoria": "Casa",
+      "preco": 66.99,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/2EgkKEi",
+      "comissao": 18,
+      "destaque": false
+    },
+    {
+      "titulo": "Kit Jubinha Shampoo e Condicionador Widi Care",
+      "loja": "Mercado Livre",
+      "categoria": "Beleza",
+      "preco": 78.98,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/2uSAwHs",
+      "comissao": 16,
+      "destaque": false
+    },
+    {
+      "titulo": "Triciclo Elétrico 3000W",
+      "loja": "Mercado Livre",
+      "categoria": "Automotivo",
+      "preco": 1599.0,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/16rcRUX",
+      "comissao": 16,
+      "destaque": false
+    },
+    {
+      "titulo": "Caixa Térmica Cooler 34L com Rodas Mor",
+      "loja": "Mercado Livre",
+      "categoria": "Esportes",
+      "preco": 73.9,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/1z6nxcD",
+      "comissao": 16,
+      "destaque": false,
+      "precoAntigo": 88.9
+    },
+    {
+      "titulo": "Kit 10 Cuecas Boxer Lupo Sem Costura",
+      "loja": "Mercado Livre",
+      "categoria": "Moda",
+      "preco": 175.49,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://meli.la/1YhUXBh",
+      "comissao": 16,
+      "destaque": false,
+      "precoAntigo": 449.99
     }
   ]
 }
