@@ -377,6 +377,94 @@
       "comissao": 16,
       "destaque": false,
       "precoAntigo": 449.99
+    },
+    {
+      "titulo": "Pen Drive USB 3.0 Tipo C OTG Wansenda",
+      "loja": "AliExpress",
+      "categoria": "Informática",
+      "preco": 19.99,
+      "precoAntigo": 49.74,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sfdaea5b0f7a04fc18bca2f1a5a3c1f86g.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c3gvoY5J",
+      "comissao": 10,
+      "destaque": false
+    },
+    {
+      "titulo": "Hub USB-C 7 em 1 HDMI 4K Essager",
+      "loja": "AliExpress",
+      "categoria": "Informática",
+      "preco": 67.89,
+      "precoAntigo": 180.16,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3d3a2d8f95d48f9a9e8d5c48b1a62b5M.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c3XhLE4d",
+      "comissao": 9,
+      "destaque": false
+    },
+    {
+      "titulo": "Mouse Sem Fio 2400DPI Bluetooth Bettdow",
+      "loja": "AliExpress",
+      "categoria": "Informática",
+      "preco": 19.99,
+      "precoAntigo": 60.0,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S4e76f1e04d4e4e40bc4c2a8a9ba7d8b9z.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c36CbrXB",
+      "comissao": 8,
+      "destaque": false
+    },
+    {
+      "titulo": "Smartwatch D20 Y68 Bluetooth",
+      "loja": "AliExpress",
+      "categoria": "Eletrônicos",
+      "preco": 20.94,
+      "precoAntigo": 37.99,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4e9c1a8b7f44b0a9e3d2c1f0a5b6c7dH.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c3YFQpkh",
+      "comissao": 8,
+      "destaque": false
+    },
+    {
+      "titulo": "Fone Bluetooth TWS A6S Sem Fio",
+      "loja": "AliExpress",
+      "categoria": "Eletrônicos",
+      "preco": 19.99,
+      "precoAntigo": 42.63,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sb02a9a3d9d7d4b1aae8d9b0d8d5d6e2bQ.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c4V9Y3zL",
+      "comissao": 7,
+      "destaque": false
+    },
+    {
+      "titulo": "Sérum PDRN Vitamina C Skincare Coreano",
+      "loja": "AliExpress",
+      "categoria": "Beleza",
+      "preco": 19.1,
+      "precoAntigo": 38.98,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S439bbd246dc747cabbb63f53d2631713j.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c3EPqmxL",
+      "comissao": 7,
+      "destaque": false
+    },
+    {
+      "titulo": "Luminária Solar 100 LED Sensor de Presença",
+      "loja": "AliExpress",
+      "categoria": "Casa",
+      "preco": 71.84,
+      "precoAntigo": 88.88,
+      "imagem": "assets/img/placeholder-ml.svg",
+      "link": "https://s.click.aliexpress.com/e/_c3DDz3OV",
+      "comissao": 7,
+      "destaque": false
+    },
+    {
+      "titulo": "Kit Mini Chaves de Precisão 25 em 1",
+      "loja": "AliExpress",
+      "categoria": "Ferramentas",
+      "preco": 21.71,
+      "precoAntigo": 51.03,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S8f1a2b3c4d5e4f6a7b8c9d0e1f2a3b4cU.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c2jI1Fqd",
+      "comissao": 7,
+      "destaque": false
     }
   ]
 }
