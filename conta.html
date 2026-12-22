@@ -64,10 +64,10 @@
     } else {
       aviso.textContent = "Conta: " + usuario.email;
       document.getElementById("botao-sair").hidden = false;
-      sb.from("lista_desejos").select("ofertas(*)").eq("usuario_id", usuario.id)
+      sb.from("lista_desejos").select("ofertas(id,titulo,loja,categoria,preco_novo,imagem_url,link_original)").eq("usuario_id", usuario.id)
         .order("criado_em", { ascending: false })
         .then(function (res) { mostrar("grade-desejos", "secao-desejos", "desejos-vazio", (res.data || []).map(function (d) { return d.ofertas; }).filter(Boolean)); });
-      sb.from("historico_acessos").select("acessado_em, ofertas(*)").eq("usuario_id", usuario.id)
+      sb.from("historico_acessos").select("acessado_em, ofertas(id,titulo,loja,categoria,preco_novo,imagem_url,link_original)").eq("usuario_id", usuario.id)
         .order("acessado_em", { ascending: false }).limit(24)
         .then(function (res) {
           var vistos = {}, lista = [];

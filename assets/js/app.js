@@ -122,6 +122,7 @@
     }
 
     elGrade.innerHTML = filtradas.map(cardHTML).join("");
+    Array.prototype.forEach.call(elGrade.children, function (c, i) { c.style.animationDelay = Math.min(i * 45, 540) + "ms"; });
     if (window.MZN_MARCAR_CORACOES) window.MZN_MARCAR_CORACOES();
     elSemResultados.hidden = filtradas.length > 0;
     mostrarBuscaLojas(termo);
@@ -202,6 +203,19 @@
       ofertas = lista;
       preencherFiltro(elLoja, unicos("loja"));
       preencherFiltro(elCategoria, unicos("categoria"));
+      var elChips = document.getElementById("chips-categorias");
+      if (elChips && !elChips.children.length) {
+        ["Todas"].concat(unicos("categoria").sort()).forEach(function (cat, i) {
+          var b = document.createElement("button");
+          b.className = "chip" + (i === 0 ? " ativo" : ""); b.textContent = cat;
+          b.addEventListener("click", function () {
+            elCategoria.value = cat === "Todas" ? "" : cat;
+            Array.prototype.forEach.call(elChips.children, function (c) { c.classList.remove("ativo"); });
+            b.classList.add("ativo"); aplicarFiltros();
+          });
+          elChips.appendChild(b);
+        });
+      }
       aplicarFiltros();
   }
   function carregarDoJson() {
