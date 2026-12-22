@@ -15,7 +15,8 @@
       <span class="logo-marca">MZN</span>
       <span class="logo-texto">TECH <strong>Ofertas</strong></span>
     </a>
-    <p class="topo-slogan">Ofertas de tecnologia selecionadas, sem enrolação.</p>
+    <p class="topo-slogan">Ofertas selecionadas, sem enrolação.</p>
+    <nav class="topo-nav"><a href="conta.html">♥ Lista de desejos</a><button id="botao-conta" type="button">Entrar</button></nav>
   </div>
 </header>
 
@@ -64,6 +65,20 @@
   </div>
 </footer>
 
+<dialog id="dialogo-login" class="dialogo-login">
+  <form id="form-login" data-modo="entrar">
+    <h2 id="login-titulo">Entrar</h2>
+    <label>E-mail <input id="login-email" type="email" required autocomplete="email"></label>
+    <label>Senha <input id="login-senha" type="password" required minlength="6" autocomplete="current-password"></label>
+    <p id="login-msg" class="login-msg"></p>
+    <button id="login-enviar" type="submit" class="botao-oferta">Entrar</button>
+    <p><a href="#" id="login-alternar">Criar conta grátis</a></p>
+    <button type="button" onclick="document.getElementById('dialogo-login').close()">Fechar</button>
+  </form>
+</dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script src="assets/js/conta.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

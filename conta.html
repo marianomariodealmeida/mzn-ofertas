@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha conta — MZN TECH Ofertas</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="container topo-interno">
+    <a class="logo" href="./"><span class="logo-marca">MZN</span><span class="logo-texto">TECH <strong>Ofertas</strong></span></a>
+    <nav class="topo-nav"><a href="./">← Voltar às ofertas</a><button id="botao-sair" type="button" hidden>Sair</button></nav>
+  </div>
+</header>
+<main class="container">
+  <p id="conta-aviso">Carregando…</p>
+
+  <section id="secao-desejos" hidden>
+    <h2>♥ Minha lista de desejos</h2>
+    <div id="grade-desejos" class="grade"></div>
+    <p id="desejos-vazio" hidden>Sua lista está vazia. Toque no ♡ de uma oferta para guardar aqui.</p>
+  </section>
+
+  <section id="secao-historico" hidden>
+    <h2>🕘 Ofertas que você acessou</h2>
+    <div id="grade-historico" class="grade"></div>
+    <p id="historico-vazio" hidden>Você ainda não acessou nenhuma oferta logado.</p>
+  </section>
+
+  <section id="secao-recomendadas" hidden>
+    <h2>✨ Recomendadas para você</h2>
+    <div id="grade-recomendadas" class="grade"></div>
+  </section>
+
+  <section id="secao-mais" hidden>
+    <h2>🔥 Mais acessadas da semana</h2>
+    <div id="grade-mais" class="grade"></div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script>
+(function () {
+  var sb = window.supabase.createClient(window.MZN_SUPABASE.url, window.MZN_SUPABASE.chavePublica);
+  function preco(v) { return Number(v).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
+  function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML; }
+  function card(o) {
+    return '<article class="card" data-loja="' + esc(o.loja) + '"><div class="card-foto"><img src="' + esc(o.imagem_url) + '" alt="' + esc(o.titulo) + '" loading="lazy" onerror="this.onerror=null;this.src=\'assets/img/placeholder-ml.svg\'"></div>' +
+      '<div class="card-corpo"><div class="card-meta"><span class="etiqueta etiqueta-loja">' + esc(o.loja) + '</span><span class="etiqueta">' + esc(o.categoria) + '</span></div>' +
+      '<h3 class="card-titulo">' + esc(o.titulo) + '</h3><div class="preco">' + preco(o.preco_novo) + '</div>' +
+      '<a class="botao-oferta" href="' + esc(o.link_original) + '" target="_blank" rel="nofollow sponsored noopener">Ver oferta</a></div></article>';
+  }
+  function mostrar(idGrade, idSecao, idVazio, lista) {
+    document.getElementById(idSecao).hidden = false;
+    document.getElementById(idGrade).innerHTML = lista.map(card).join("");
+    if (idVazio) document.getElementById(idVazio).hidden = lista.length > 0;
+  }
+  sb.auth.getSession().then(function (r) {
+    var usuario = r.data.session ? r.data.session.user : null;
+    var aviso = document.getElementById("conta-aviso");
+    if (!usuario) {
+      aviso.innerHTML = 'Você precisa entrar para ver sua lista de desejos e histórico. <a href="./">Voltar e tocar em Entrar</a>.';
+    } else {
+      aviso.textContent = "Conta: " + usuario.email;
+      document.getElementById("botao-sair").hidden = false;
+      sb.from("lista_desejos").select("ofertas(*)").eq("usuario_id", usuario.id)
+        .order("criado_em", { ascending: false })
+        .then(function (res) { mostrar("grade-desejos", "secao-desejos", "desejos-vazio", (res.data || []).map(function (d) { return d.ofertas; }).filter(Boolean)); });
+      sb.from("historico_acessos").select("acessado_em, ofertas(*)").eq("usuario_id", usuario.id)
+        .order("acessado_em", { ascending: false }).limit(24)
+        .then(function (res) {
+          var vistos = {}, lista = [];
+          (res.data || []).forEach(function (h) { if (h.ofertas && !vistos[h.ofertas.id]) { vistos[h.ofertas.id] = 1; lista.push(h.ofertas); } });
+          mostrar("grade-historico", "secao-historico", "historico-vazio", lista);
+        });
+      sb.rpc("recomendadas_para_mim", { limite: 8 }).then(function (res) {
+        if (res.data && res.data.length) mostrar("grade-recomendadas", "secao-recomendadas", null, res.data);
+      });
+    }
+    sb.from("ofertas_mais_acessadas").select("*").limit(8).then(function (res) {
+      if (res.data && res.data.length) mostrar("grade-mais", "secao-mais", null, res.data);
+    });
+  });
+  document.getElementById("botao-sair").addEventListener("click", function () {
+    sb.auth.signOut().then(function () { location.href = "./"; });
+  });
+})();
+</script>
+</body>
+</html>

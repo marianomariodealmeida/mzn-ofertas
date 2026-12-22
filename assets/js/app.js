@@ -67,7 +67,10 @@
           "<div>" + precoAntigo +
             '<div class="preco">' + formatarPreco(oferta.preco) + "</div>" +
           "</div>" +
-          '<a class="botao-oferta" href="' + escapar(oferta.link) + '" target="_blank" rel="nofollow sponsored noopener">Ver oferta</a>' +
+          '<div class="card-acoes">' +
+            '<a class="botao-oferta" data-oferta-id="' + escapar(oferta.id || "") + '" href="' + escapar(oferta.link) + '" target="_blank" rel="nofollow sponsored noopener">Ver oferta</a>' +
+            (oferta.id ? '<button class="botao-desejo" data-oferta-id="' + escapar(oferta.id) + '" aria-label="Lista de desejos">♡</button>' : '') +
+          '</div>' +
         "</div>" +
       "</article>"
     );
@@ -119,6 +122,7 @@
     }
 
     elGrade.innerHTML = filtradas.map(cardHTML).join("");
+    if (window.MZN_MARCAR_CORACOES) window.MZN_MARCAR_CORACOES();
     elSemResultados.hidden = filtradas.length > 0;
     elContador.textContent = filtradas.length + (filtradas.length === 1 ? " oferta" : " ofertas");
 
@@ -136,19 +140,40 @@
     el.addEventListener("change", aplicarFiltros);
   });
 
+  function usarOfertas(lista) {
+      ofertas = lista;
+      preencherFiltro(elLoja, unicos("loja"));
+      preencherFiltro(elCategoria, unicos("categoria"));
+      aplicarFiltros();
+  }
+  function carregarDoJson() {
   fetch("ofertas.json", { cache: "no-cache" })
     .then(function (resposta) {
       if (!resposta.ok) throw new Error("HTTP " + resposta.status);
       return resposta.json();
     })
     .then(function (dados) {
-      ofertas = Array.isArray(dados.ofertas) ? dados.ofertas : [];
-      preencherFiltro(elLoja, unicos("loja"));
-      preencherFiltro(elCategoria, unicos("categoria"));
-      aplicarFiltros();
+      usarOfertas(Array.isArray(dados.ofertas) ? dados.ofertas : []);
     })
     .catch(function () {
       elErro.hidden = false;
       elSecaoDestaques.hidden = true;
     });
+  }
+  if (window.MZN_SB) {
+    window.MZN_SB.from("ofertas").select("*").eq("ativa", true)
+      .order("comissao", { ascending: false, nullsFirst: false })
+      .then(function (r) {
+        if (r.error || !r.data || !r.data.length) { carregarDoJson(); return; }
+        usarOfertas(r.data.map(function (o) {
+          return { id: o.id, titulo: o.titulo, loja: o.loja, categoria: o.categoria,
+            preco: Number(o.preco_novo), precoAntigo: o.preco_antigo ? Number(o.preco_antigo) : null,
+            imagem: o.imagem_url, link: o.link_original, comissao: o.comissao, destaque: o.destaque };
+        }));
+        // Realtime: vitrine atualiza sozinha quando uma oferta muda
+        window.MZN_SB.channel("ofertas-mudancas")
+          .on("postgres_changes", { event: "*", schema: "public", table: "ofertas" }, function () { location.reload(); })
+          .subscribe();
+      });
+  } else { carregarDoJson(); }
 })();

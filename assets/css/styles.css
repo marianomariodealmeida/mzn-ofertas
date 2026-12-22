@@ -180,3 +180,16 @@ body[data-loja] .rodape { border-top-color: var(--borda); }
 .card .botao-oferta { background: linear-gradient(135deg, var(--loja), var(--loja-escuro)); color: var(--loja-texto); }
 
 .etiqueta-comissao { background: var(--verde); color: #062b16; border-color: var(--verde); font-weight: 800; }
+
+/* Conta, desejos e login */
+.topo-nav{display:flex;gap:.8rem;align-items:center}
+.topo-nav a{color:inherit;font-weight:600;text-decoration:none}
+#botao-conta,#botao-sair{background:var(--dourado,#f5c542);border:0;border-radius:999px;padding:.45rem 1rem;font-weight:700;cursor:pointer}
+.card-acoes{display:flex;gap:.5rem;align-items:stretch}
+.card-acoes .botao-oferta{flex:1;text-align:center}
+.botao-desejo{background:transparent;border:2px solid currentColor;border-radius:12px;font-size:1.3rem;line-height:1;padding:0 .7rem;cursor:pointer;color:#e0245e}
+.botao-desejo.ativo{background:#e0245e;color:#fff;border-color:#e0245e}
+.dialogo-login{border:0;border-radius:16px;padding:1.5rem;max-width:340px;width:90%}
+.dialogo-login form{display:flex;flex-direction:column;gap:.8rem}
+.dialogo-login input{width:100%;padding:.6rem;border-radius:8px;border:1px solid #ccc}
+.login-msg{min-height:1.2em;font-size:.9rem}
