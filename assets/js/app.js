@@ -167,8 +167,13 @@
         var loja = LOJAS_BUSCA.filter(function (l) { return l.nome === botao.getAttribute("data-loja-busca"); })[0];
         elModalTexto.textContent = "Separando as ofertas de \"" + termo + "\" na " + loja.nome + "…";
         elModal.hidden = false;
+        // Abrir a aba já no clique: abrir só depois do setTimeout é
+        // bloqueado como pop-up pela maioria dos navegadores.
+        var janela = window.open("", "_blank");
+        if (janela) janela.opener = null;
         setTimeout(function () {
-          window.open(loja.url(termo), "_blank", "noopener");
+          if (janela) { janela.location.href = loja.url(termo); }
+          else { window.location.href = loja.url(termo); }
           elModal.hidden = true;
         }, 1400);
       });
@@ -201,14 +206,18 @@
     });
   }
   if (window.MZN_SB) {
-    window.MZN_SB.from("ofertas").select("*").eq("ativa", true)
-      .order("comissao", { ascending: false, nullsFirst: false })
+    // Colunas explícitas, sem "comissao": o percentual que a loja paga
+    // ao Mario é interno e não vai para o navegador do visitante.
+    window.MZN_SB.from("ofertas")
+      .select("id,titulo,loja,categoria,preco_novo,preco_antigo,imagem_url,link_original,destaque")
+      .eq("ativa", true)
+      .order("destaque", { ascending: false })
       .then(function (r) {
         if (r.error || !r.data || !r.data.length) { carregarDoJson(); return; }
         usarOfertas(r.data.map(function (o) {
           return { id: o.id, titulo: o.titulo, loja: o.loja, categoria: o.categoria,
             preco: Number(o.preco_novo), precoAntigo: o.preco_antigo ? Number(o.preco_antigo) : null,
-            imagem: o.imagem_url, link: o.link_original, comissao: o.comissao, destaque: o.destaque };
+            imagem: o.imagem_url, link: o.link_original, destaque: o.destaque };
         }));
         // Realtime: vitrine atualiza sozinha quando uma oferta muda
         window.MZN_SB.channel("ofertas-mudancas")
