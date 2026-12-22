@@ -43,13 +43,13 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
   <div><h1>MZN <span>SADS</span></h1><p>MZN Sistems ADS — sua rede de anúncios</p></div>
   <div class="espaco"></div>
   <span id="usuario" style="font-size:13px;color:#c9d8f2"></span>
-  <button id="btn-sair" class="sec oculto">Sair</button>
+  <button id="btn-senha" class="sec oculto">Trocar senha</button><button id="btn-sair" class="sec oculto">Sair</button>
 </header>
 
 <main>
   <section id="login" class="card">
     <h2>Entrar</h2>
-    <p style="color:var(--muted);font-size:14px">Use o mesmo e-mail e senha da sua conta na MZN TECH Ofertas.</p>
+    <p style="color:var(--muted);font-size:14px">Entre com o e-mail do administrador e sua senha do MZN SADS.</p>
     <label>E-mail</label><input id="login-email" type="email" autocomplete="email">
     <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password">
     <div class="acoes"><button id="btn-entrar">Entrar</button></div>
@@ -154,12 +154,13 @@ $("btn-entrar").onclick = function(){
     else iniciar(r.data.user);
   });
 };
+$("btn-senha").onclick=function(){var n=prompt("Nova senha do MZN SADS (mínimo 6 caracteres):");if(!n)return;if(n.length<6){alert("Senha muito curta.");return;}sb.auth.updateUser({password:n}).then(function(r){alert(r.error?("Não foi possível trocar: "+r.error.message):"Senha trocada com sucesso.");});};
 $("btn-sair").onclick=function(){sb.auth.signOut().then(function(){location.reload()})};
 sb.auth.getSession().then(function(r){ if(r.data.session) iniciar(r.data.session.user); });
 
 function iniciar(user){
   $("login").classList.add("oculto"); $("painel").classList.remove("oculto");
-  $("btn-sair").classList.remove("oculto"); $("usuario").textContent=user.email;
+  $("btn-sair").classList.remove("oculto");$("btn-senha").classList.remove("oculto"); $("usuario").textContent=user.email;
   carregarProjetos();
 }
 function carregarProjetos(){
