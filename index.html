@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MZN TECH Ofertas — ofertas de tecnologia selecionadas</title>
+<meta name="description" content="Ofertas de tecnologia selecionadas pela MZN TECH Ofertas: Shopee, Mercado Livre, AliExpress e Amazon.">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b1e3a'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23f5c542' font-family='Arial' font-weight='bold'>M</text></svg>">
+</head>
+<body>
+<header class="topo">
+  <div class="container topo-interno">
+    <a class="logo" href="./" aria-label="MZN TECH Ofertas">
+      <span class="logo-marca">MZN</span>
+      <span class="logo-texto">TECH <strong>Ofertas</strong></span>
+    </a>
+    <p class="topo-slogan">Ofertas de tecnologia selecionadas, sem enrolação.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="busca" aria-label="Buscar e filtrar ofertas">
+    <input id="campo-busca" type="search" placeholder="Buscar oferta… (ex.: fone, SSD, smartwatch)" aria-label="Buscar oferta">
+    <div class="filtros">
+      <select id="filtro-loja" aria-label="Filtrar por loja">
+        <option value="">Todas as lojas</option>
+      </select>
+      <select id="filtro-categoria" aria-label="Filtrar por categoria">
+        <option value="">Todas as categorias</option>
+      </select>
+      <select id="ordenacao" aria-label="Ordenar ofertas">
+        <option value="destaque">Destaques primeiro</option>
+        <option value="desconto">Maior desconto</option>
+        <option value="preco-menor">Menor preço</option>
+        <option value="preco-maior">Maior preço</option>
+      </select>
+    </div>
+  </section>
+
+  <section id="secao-destaques" aria-label="Ofertas em destaque">
+    <h2>⭐ Destaques</h2>
+    <div id="grade-destaques" class="grade"></div>
+  </section>
+
+  <section aria-label="Todas as ofertas">
+    <h2>Todas as ofertas</h2>
+    <p id="contador" class="contador" role="status"></p>
+    <div id="grade-ofertas" class="grade"></div>
+    <p id="sem-resultados" class="sem-resultados" hidden>Nenhuma oferta encontrada com esses filtros. Tente outra busca.</p>
+    <p id="erro-carregamento" class="sem-resultados" hidden>Não consegui carregar as ofertas agora. Atualize a página em instantes.</p>
+  </section>
+
+  <section class="aviso-afiliado">
+    <h2>Como funciona</h2>
+    <p>Os links desta página são links de afiliado: se você comprar por eles, a MZN TECH Ofertas pode receber uma comissão da loja, <strong>sem custo extra para você</strong>. Preços e disponibilidade podem mudar a qualquer momento — confira sempre o valor final na loja antes de fechar a compra.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <p><strong>MZN TECH Ofertas</strong> · Shopee · Mercado Livre · AliExpress · Amazon</p>
+    <p class="rodape-nota">Preços consultados na data de cada oferta. Imagens meramente ilustrativas.</p>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — MZN TECH Ofertas</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="container topo-interno">
+    <a class="logo" href="./"><span class="logo-marca">MZN</span><span class="logo-texto">TECH <strong>Ofertas</strong></span></a>
+    <p class="topo-slogan">Painel admin — monte as ofertas e exporte o <code>ofertas.json</code>.</p>
+  </div>
+</header>
+
+<main class="container">
+  <p>O rascunho fica salvo neste navegador (localStorage). Quando terminar, clique em
+  <strong>Exportar ofertas.json</strong> e substitua o arquivo no repositório — é ele que o site lê.</p>
+
+  <form class="admin-form" id="form-oferta">
+    <input type="hidden" id="campo-id">
+    <label>Título do produto
+      <input id="campo-titulo" required placeholder="Ex.: Fone Bluetooth com cancelamento de ruído">
+    </label>
+    <label>Descrição curta (opcional)
+      <textarea id="campo-descricao" rows="2" placeholder="Um ou dois diferenciais do produto"></textarea>
+    </label>
+    <label>Preço atual (R$)
+      <input id="campo-preco" type="number" step="0.01" min="0" required placeholder="149.90">
+    </label>
+    <label>Preço antigo (R$, opcional — gera o selo de desconto)
+      <input id="campo-preco-antigo" type="number" step="0.01" min="0" placeholder="299.90">
+    </label>
+    <label>Loja
+      <select id="campo-loja">
+        <option>Shopee</option>
+        <option>Mercado Livre</option>
+        <option>AliExpress</option>
+        <option>Amazon</option>
+      </select>
+    </label>
+    <label>Categoria
+      <input id="campo-categoria" required placeholder="Ex.: Áudio, Informática, Games">
+    </label>
+    <label>URL da foto do produto
+      <input id="campo-imagem" required placeholder="https://…">
+    </label>
+    <label>Seu link de afiliado
+      <input id="campo-link" required placeholder="https://… (link gerado no painel de afiliados)">
+    </label>
+    <label><span><input type="checkbox" id="campo-destaque"> Mostrar nos Destaques</span></label>
+    <div class="admin-acoes">
+      <button type="submit" class="botao botao-principal" id="botao-salvar">Adicionar oferta</button>
+      <button type="button" class="botao" id="botao-cancelar" hidden>Cancelar edição</button>
+    </div>
+  </form>
+
+  <div class="admin-acoes">
+    <button type="button" class="botao botao-principal" id="botao-exportar">⬇ Exportar ofertas.json</button>
+    <button type="button" class="botao" id="botao-importar">Importar ofertas.json</button>
+    <input type="file" id="arquivo-importar" accept=".json,application/json" hidden>
+    <button type="button" class="botao" id="botao-carregar-site">Carregar ofertas atuais do site</button>
+    <button type="button" class="botao botao-perigo" id="botao-limpar">Limpar rascunho</button>
+  </div>
+  <p id="admin-status" role="status"></p>
+
+  <h2>Ofertas no rascunho (<span id="admin-contador">0</span>)</h2>
+  <div class="lista-admin" id="lista-admin"></div>
+</main>
+
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

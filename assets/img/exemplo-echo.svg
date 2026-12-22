@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#0d2242"/>
+  <rect x="40" y="40" width="520" height="520" rx="32" fill="none" stroke="#f5c542" stroke-width="6"/>
+  <text x="300" y="300" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f5c542" text-anchor="middle">ECHO</text>
+  <text x="300" y="360" font-family="Arial, sans-serif" font-size="30" fill="#a9bcd8" text-anchor="middle">imagem de exemplo</text>
+  <text x="300" y="520" font-family="Arial, sans-serif" font-size="26" fill="#3d8bff" text-anchor="middle">MZN TECH Ofertas</text>
+</svg>

@@ -1,0 +1,142 @@
+// MZN TECH Ofertas — carrega ofertas.json e renderiza os cards.
+(function () {
+  "use strict";
+
+  var ofertas = [];
+
+  var elBusca = document.getElementById("campo-busca");
+  var elLoja = document.getElementById("filtro-loja");
+  var elCategoria = document.getElementById("filtro-categoria");
+  var elOrdem = document.getElementById("ordenacao");
+  var elGrade = document.getElementById("grade-ofertas");
+  var elDestaques = document.getElementById("grade-destaques");
+  var elSecaoDestaques = document.getElementById("secao-destaques");
+  var elContador = document.getElementById("contador");
+  var elSemResultados = document.getElementById("sem-resultados");
+  var elErro = document.getElementById("erro-carregamento");
+
+  function formatarPreco(valor) {
+    return Number(valor).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  }
+
+  function desconto(oferta) {
+    if (!oferta.preco_antigo || oferta.preco_antigo <= oferta.preco) return 0;
+    return Math.round((1 - oferta.preco / oferta.preco_antigo) * 100);
+  }
+
+  function escapar(texto) {
+    var div = document.createElement("div");
+    div.textContent = texto == null ? "" : String(texto);
+    return div.innerHTML;
+  }
+
+  function cardHTML(oferta) {
+    var desc = desconto(oferta);
+    var seloDesconto = desc > 0 ? '<span class="selo-desconto">-' + desc + "%</span>" : "";
+    var seloExemplo = oferta.exemplo ? '<span class="selo-exemplo">Exemplo</span>' : "";
+    var precoAntigo = desc > 0
+      ? '<span class="preco-antigo">' + formatarPreco(oferta.preco_antigo) + "</span>"
+      : "";
+    var descricao = oferta.descricao
+      ? '<p class="card-descricao">' + escapar(oferta.descricao) + "</p>"
+      : "";
+    return (
+      '<article class="card" data-loja="' + escapar(oferta.loja) + '">' +
+        '<div class="card-foto">' + seloDesconto + seloExemplo +
+          '<img src="' + escapar(oferta.imagem) + '" alt="' + escapar(oferta.titulo) + '" loading="lazy">' +
+        "</div>" +
+        '<div class="card-corpo">' +
+          '<div class="card-meta">' +
+            '<span class="etiqueta etiqueta-loja">' + escapar(oferta.loja) + "</span>" +
+            '<span class="etiqueta">' + escapar(oferta.categoria) + "</span>" +
+          "</div>" +
+          '<h3 class="card-titulo">' + escapar(oferta.titulo) + "</h3>" +
+          descricao +
+          "<div>" + precoAntigo +
+            '<div class="preco">' + formatarPreco(oferta.preco) + "</div>" +
+          "</div>" +
+          '<a class="botao-oferta" href="' + escapar(oferta.link) + '" target="_blank" rel="nofollow sponsored noopener">Ver oferta</a>' +
+        "</div>" +
+      "</article>"
+    );
+  }
+
+  function preencherFiltro(select, valores) {
+    valores.sort().forEach(function (valor) {
+      var opcao = document.createElement("option");
+      opcao.value = valor;
+      opcao.textContent = valor;
+      select.appendChild(opcao);
+    });
+  }
+
+  function unicos(campo) {
+    var vistos = {};
+    ofertas.forEach(function (o) { if (o[campo]) vistos[o[campo]] = true; });
+    return Object.keys(vistos);
+  }
+
+  function aplicarFiltros() {
+    var termo = elBusca.value.trim().toLowerCase();
+    var loja = elLoja.value;
+    if (loja) { document.body.setAttribute("data-loja", loja); } else { document.body.removeAttribute("data-loja"); }
+    var categoria = elCategoria.value;
+
+    var filtradas = ofertas.filter(function (o) {
+      if (loja && o.loja !== loja) return false;
+      if (categoria && o.categoria !== categoria) return false;
+      if (termo) {
+        var texto = (o.titulo + " " + (o.descricao || "") + " " + o.loja + " " + o.categoria).toLowerCase();
+        if (texto.indexOf(termo) === -1) return false;
+      }
+      return true;
+    });
+
+    switch (elOrdem.value) {
+      case "desconto":
+        filtradas.sort(function (a, b) { return desconto(b) - desconto(a); });
+        break;
+      case "preco-menor":
+        filtradas.sort(function (a, b) { return a.preco - b.preco; });
+        break;
+      case "preco-maior":
+        filtradas.sort(function (a, b) { return b.preco - a.preco; });
+        break;
+      default:
+        filtradas.sort(function (a, b) { return (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0); });
+    }
+
+    elGrade.innerHTML = filtradas.map(cardHTML).join("");
+    elSemResultados.hidden = filtradas.length > 0;
+    elContador.textContent = filtradas.length + (filtradas.length === 1 ? " oferta" : " ofertas");
+
+    // Destaques só aparecem sem busca/filtro ativo, para não duplicar a grade.
+    var semFiltro = !termo && !loja && !categoria;
+    var destaques = ofertas.filter(function (o) { return o.destaque; });
+    elSecaoDestaques.hidden = !(semFiltro && destaques.length > 0);
+    if (!elSecaoDestaques.hidden) {
+      elDestaques.innerHTML = destaques.map(cardHTML).join("");
+    }
+  }
+
+  [elBusca, elLoja, elCategoria, elOrdem].forEach(function (el) {
+    el.addEventListener("input", aplicarFiltros);
+    el.addEventListener("change", aplicarFiltros);
+  });
+
+  fetch("ofertas.json", { cache: "no-cache" })
+    .then(function (resposta) {
+      if (!resposta.ok) throw new Error("HTTP " + resposta.status);
+      return resposta.json();
+    })
+    .then(function (dados) {
+      ofertas = Array.isArray(dados.ofertas) ? dados.ofertas : [];
+      preencherFiltro(elLoja, unicos("loja"));
+      preencherFiltro(elCategoria, unicos("categoria"));
+      aplicarFiltros();
+    })
+    .catch(function () {
+      elErro.hidden = false;
+      elSecaoDestaques.hidden = true;
+    });
+})();
