@@ -134,6 +134,17 @@
       "precoAntigo": 74.9
     },
     {
+      "titulo": "Creatina Monohidratada Pura 600g Dark Lab",
+      "categoria": "Saúde e fitness",
+      "loja": "Shopee",
+      "preco": 56.7,
+      "precoAntigo": 119.9,
+      "comissao": 31,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820l4-ms0d4wq8sj5x7b",
+      "link": "https://s.shopee.com.br/9fNQJFXTRG",
+      "destaque": false
+    },
+    {
       "titulo": "Suporte de Botijão de Gás de Parede com Trava",
       "loja": "Shopee",
       "categoria": "Casa",
@@ -143,6 +154,17 @@
       "comissao": 23,
       "destaque": false,
       "precoAntigo": 58.0
+    },
+    {
+      "titulo": "Macaquinho Fitness Alcinha Zero Transparência",
+      "categoria": "Moda",
+      "loja": "Shopee",
+      "preco": 29.99,
+      "precoAntigo": 229.99,
+      "comissao": 23,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lm-mmj2atq4ltdz52",
+      "link": "https://s.shopee.com.br/W9BOPSMue",
+      "destaque": false
     },
     {
       "id": "ml-base-ps5",
@@ -293,6 +315,17 @@
       "precoAntigo": 199.98
     },
     {
+      "titulo": "Kit Chave Catraca 40 Peças com Maleta",
+      "categoria": "Ferramentas",
+      "loja": "Shopee",
+      "preco": 30.99,
+      "precoAntigo": 80.33,
+      "comissao": 19,
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-825ad-mwv5o6ey7g9h3c",
+      "link": "https://s.shopee.com.br/6fjokEWN6J",
+      "destaque": false
+    },
+    {
       "titulo": "Capa de Sofá para Bebê Cadeira de Pelúcia",
       "loja": "Shopee",
       "categoria": "Mãe e Bebê",
@@ -379,6 +412,61 @@
       "precoAntigo": 449.99
     },
     {
+      "titulo": "Gloss Fran by Franciny Ehlke Lip Honey",
+      "categoria": "Beleza",
+      "loja": "Mercado Livre",
+      "preco": 18.99,
+      "precoAntigo": 78.9,
+      "comissao": 16,
+      "imagem": "https://product-data.raiadrogasil.io/images/13666072.webp",
+      "link": "https://meli.la/1rTQ9VX",
+      "destaque": false
+    },
+    {
+      "titulo": "Tapete de Banheiro Antiderrapante 60x40",
+      "categoria": "Casa e cozinha",
+      "loja": "Mercado Livre",
+      "preco": 18.99,
+      "precoAntigo": 39.9,
+      "comissao": 16,
+      "imagem": "https://lenogue.com/cdn/shop/files/tapete-antiderrapante-absorvente-para-banheiro-de-algodao-lenogue-444.webp?v=1774676297&width=800",
+      "link": "https://meli.la/2zsMiMx",
+      "destaque": false
+    },
+    {
+      "titulo": "Barbeador Kemei 3 em 1 KM-6558",
+      "categoria": "Beleza",
+      "loja": "Shopee",
+      "preco": 48.99,
+      "precoAntigo": 150.0,
+      "comissao": 14,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2chpoq0kjbqcd",
+      "link": "https://s.shopee.com.br/6L6yLdoM2a",
+      "destaque": false
+    },
+    {
+      "titulo": "Fone Bluetooth Xiaomi Redmi Airdots com Estojo",
+      "categoria": "Áudio",
+      "loja": "Shopee",
+      "preco": 21.47,
+      "precoAntigo": 50.0,
+      "comissao": 12,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820la-mltkawis4qo439",
+      "link": "https://s.shopee.com.br/2gDfyOg7RH",
+      "destaque": false
+    },
+    {
+      "titulo": "Kit 48 Canetas Coloridas Ponta Fina",
+      "categoria": "Papelaria",
+      "loja": "Mercado Livre",
+      "preco": 14.99,
+      "precoAntigo": 70.0,
+      "comissao": 12,
+      "imagem": "https://www.lumivale.com.br/media/catalog/product/cache/1/image/1200x/040ec09b1e35df139433887a97daa66f/I/M/IMG_39.jpg",
+      "link": "https://meli.la/1yBYJVX",
+      "destaque": false
+    },
+    {
       "titulo": "Pen Drive USB 3.0 Tipo C OTG Wansenda",
       "loja": "AliExpress",
       "categoria": "Informática",
@@ -423,6 +511,17 @@
       "destaque": false
     },
     {
+      "titulo": "Copo Térmico Inox 1200ml com Tampa e Canudo",
+      "categoria": "Casa e cozinha",
+      "loja": "Shopee",
+      "preco": 34.99,
+      "precoAntigo": 70.0,
+      "comissao": 8,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mi59t0ifxfk25c",
+      "link": "https://s.shopee.com.br/9KkZv9Gw1z",
+      "destaque": false
+    },
+    {
       "titulo": "Sérum PDRN Vitamina C Skincare Coreano",
       "loja": "AliExpress",
       "categoria": "Beleza",
@@ -442,6 +541,138 @@
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lssp1xubdfrhb2",
       "link": "https://s.click.aliexpress.com/e/_c3DDz3OV",
       "comissao": 7,
+      "destaque": false
+    },
+    {
+      "titulo": "Projetor de Luz USB Céu Estrelado",
+      "categoria": "Casa e cozinha",
+      "loja": "AliExpress",
+      "preco": 16.89,
+      "precoAntigo": 51.18,
+      "comissao": 7,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S5f3f5aee4a8f435d8ae1de63c5bff6e4T.jpg_220x220q75.jpg_.avif",
+      "link": "https://s.click.aliexpress.com/e/_c3gMEuvP",
+      "destaque": false
+    },
+    {
+      "titulo": "Creme para Olhos Celimax Retinal Vita A",
+      "categoria": "Beleza",
+      "loja": "AliExpress",
+      "preco": 19.99,
+      "precoAntigo": 50.64,
+      "comissao": 7,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S0fdbf0b2ca2a48b09cf7b2a09f7f5e73z.jpg_220x220q75.jpg_.avif",
+      "link": "https://s.click.aliexpress.com/e/_c2JORQTT",
+      "destaque": false
+    },
+    {
+      "titulo": "Camiseta Esportiva Masculina Dry Fit",
+      "categoria": "Moda",
+      "loja": "AliExpress",
+      "preco": 19.99,
+      "precoAntigo": 50.58,
+      "comissao": 7,
+      "imagem": "https://www.lojamirante.com.br/uploads/produtos/camiseta-dry-fit-preta-protecao-uv-30-617d737bcf1fa.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c4nwK6Pb",
+      "destaque": false
+    },
+    {
+      "titulo": "Kit Mini Chaves de Precisão 25 em 1",
+      "categoria": "Ferramentas",
+      "loja": "AliExpress",
+      "preco": 19.99,
+      "precoAntigo": 46.78,
+      "comissao": 7,
+      "imagem": "https://img.joomcdn.net/954b8d24094abb2715c9cbfdda24618bc5831d5a_original.jpeg",
+      "link": "https://s.click.aliexpress.com/e/_c3BENahP",
+      "destaque": false
+    },
+    {
+      "titulo": "Fita Adesiva Dupla Face Extra Forte",
+      "categoria": "Casa e cozinha",
+      "loja": "AliExpress",
+      "preco": 7.52,
+      "precoAntigo": 16.72,
+      "comissao": 7,
+      "imagem": "https://m.media-amazon.com/images/I/51s9fMyEaTL.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c3mgLYhr",
+      "destaque": false
+    },
+    {
+      "titulo": "Pulseira de Silicone para Apple Watch",
+      "categoria": "Acessórios",
+      "loja": "AliExpress",
+      "preco": 12.64,
+      "precoAntigo": 28.08,
+      "comissao": 7,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S8793ad70630c4dc29673608045138800S.jpg_220x220q75.jpg_.avif",
+      "link": "https://s.click.aliexpress.com/e/_c4pCViF3",
+      "destaque": false
+    },
+    {
+      "titulo": "Termômetro Infravermelho de Testa sem Contato",
+      "categoria": "Saúde e fitness",
+      "loja": "AliExpress",
+      "preco": 13.59,
+      "precoAntigo": 28.3,
+      "comissao": 7,
+      "imagem": "https://www.worten.pt/i/b3f53e0dfe8637f980e6260cbded2193bd73c1c0",
+      "link": "https://s.click.aliexpress.com/e/_c3etduiv",
+      "destaque": false
+    },
+    {
+      "titulo": "Dispensador de Sacolas Plásticas de Parede",
+      "categoria": "Casa e cozinha",
+      "loja": "AliExpress",
+      "preco": 8.3,
+      "precoAntigo": 16.61,
+      "comissao": 7,
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rd6i-lukoi1tarhrh70",
+      "link": "https://s.click.aliexpress.com/e/_c4bdpk0d",
+      "destaque": false
+    },
+    {
+      "titulo": "Mixer Elétrico Portátil 2 em 1 Recarregável USB",
+      "categoria": "Casa e cozinha",
+      "loja": "Mercado Livre",
+      "preco": 18.0,
+      "precoAntigo": 89.99,
+      "comissao": 5,
+      "imagem": "https://www.drinkbartenders.com.br/wp-content/uploads/2025/11/mixer-misturador-de-bebidas-2-em-1-inox-branco-8.webp",
+      "link": "https://meli.la/1xcPokG",
+      "destaque": false
+    },
+    {
+      "titulo": "Fone de Ouvido Sem Fio Bluetooth com Cancelamento de Ruído",
+      "categoria": "Áudio",
+      "loja": "Shopee",
+      "preco": 42.89,
+      "precoAntigo": 199.0,
+      "comissao": 3,
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
+      "link": "https://s.shopee.com.br/9fNQJDGCXO",
+      "destaque": false
+    },
+    {
+      "titulo": "Máquina de Cortar Cabelo Dragão Sem Fio USB",
+      "categoria": "Beleza",
+      "loja": "Shopee",
+      "preco": 20.98,
+      "precoAntigo": 50.0,
+      "comissao": 3,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m9-mnqfxvmmdwjo82",
+      "link": "https://s.shopee.com.br/3LTMlaR7aO",
+      "destaque": false
+    },
+    {
+      "titulo": "Fone Bluetooth para Capacete de Moto à Prova d’Água",
+      "categoria": "Acessórios",
+      "loja": "Shopee",
+      "preco": 35.54,
+      "precoAntigo": 150.2,
+      "comissao": 3,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-may7srwp8l8v25",
+      "link": "https://s.shopee.com.br/9AR9iJrF75",
       "destaque": false
     }
   ]

@@ -48,7 +48,7 @@
     var precoAntigo = desc > 0
       ? '<span class="preco-antigo">' + formatarPreco(precoAntigoDe(oferta)) + "</span>"
       : "";
-    var comissao = oferta.comissao ? '<span class="etiqueta etiqueta-comissao">Destaque MZN</span>' : "";
+    var comissao = oferta.destaque ? '<span class="etiqueta etiqueta-comissao">Destaque MZN</span>' : "";
     var descricao = oferta.descricao
       ? '<p class="card-descricao">' + escapar(oferta.descricao) + "</p>"
       : "";
