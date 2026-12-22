@@ -139,14 +139,27 @@
 
   // Busca nas lojas parceiras: mesmo sem o produto na vitrine, a pessoa
   // continua a busca na loja pelo link de afiliado do Mario.
+  var LINKS_BUSCA = {"fone bluetooth": {"Shopee": "https://s.shopee.com.br/30qWPIICqv", "Mercado Livre": "https://meli.la/1QCGvHL", "AliExpress": "https://s.click.aliexpress.com/e/_c2zd2gT3"}, "smartwatch": {"Shopee": "https://s.shopee.com.br/2qX6CzIqBu", "Mercado Livre": "https://meli.la/1d92mXG", "AliExpress": "https://s.click.aliexpress.com/e/_c3IdOdMh"}, "teclado gamer": {"Shopee": "https://s.shopee.com.br/2gDg0gJTWt", "Mercado Livre": "https://meli.la/1BxMHzz", "AliExpress": "https://s.click.aliexpress.com/e/_c4rFXKcH"}, "mouse gamer": {"Shopee": "https://s.shopee.com.br/3qPdOpF2A8", "Mercado Livre": "https://meli.la/1kgRsP1", "AliExpress": "https://s.click.aliexpress.com/e/_c4e85BVb"}, "ssd": {"Shopee": "https://s.shopee.com.br/3g6DCWFfV7", "Mercado Livre": "https://meli.la/16g5rBX", "AliExpress": "https://s.click.aliexpress.com/e/_c35HjTmV"}, "celular": {"Shopee": "https://s.shopee.com.br/2BHPPn3JcY", "Mercado Livre": "https://meli.la/2jUyVkY", "AliExpress": "https://s.click.aliexpress.com/e/_c4mjuhWd"}, "tv": {"Shopee": "https://s.shopee.com.br/20xzDU3wxX", "Mercado Livre": "https://meli.la/1UN8gCX", "AliExpress": "https://s.click.aliexpress.com/e/_c3ILIv6N"}, "notebook": {"Shopee": "https://s.shopee.com.br/1qeZ1B4aIW", "Mercado Livre": "https://meli.la/1niYGjj", "AliExpress": "https://s.click.aliexpress.com/e/_c3PS8w9R"}, "air fryer": {"Shopee": "https://s.shopee.com.br/1gL8os5DdV", "Mercado Livre": "https://meli.la/1EfcCn2", "AliExpress": "https://s.click.aliexpress.com/e/_c4DBK61B"}, "geladeira": {"Shopee": "https://s.shopee.com.br/1W1icZ5qyU", "Mercado Livre": "https://meli.la/1aCdsNn", "AliExpress": "https://s.click.aliexpress.com/e/_c3GoV4Mz"}, "tenis": {"Shopee": "https://s.shopee.com.br/6AnYBAVKxs", "Mercado Livre": "https://meli.la/1S6Q5ca", "AliExpress": "https://s.click.aliexpress.com/e/_c4SZa7Nx"}, "perfume": {"Shopee": "https://s.shopee.com.br/60U7yrVyIr", "Mercado Livre": "https://meli.la/2P6Pzvt", "AliExpress": "https://s.click.aliexpress.com/e/_c30xSpYt"}, "relogio": {"Shopee": "https://s.shopee.com.br/6VQOZmU4Hy", "Mercado Livre": "https://meli.la/1CaSieq", "AliExpress": "https://s.click.aliexpress.com/e/_c4DNDT2N"}, "cadeira gamer": {"Shopee": "https://s.shopee.com.br/6L6yNTUhcx", "Mercado Livre": "https://meli.la/2MuN71Z", "AliExpress": "https://s.click.aliexpress.com/e/_c3X26nuh"}, "monitor": {"Shopee": "https://s.shopee.com.br/5VXrNwXsJo", "Mercado Livre": "https://meli.la/1vPCFqS", "AliExpress": "https://s.click.aliexpress.com/e/_c3sHs87b"}, "controle ps5": {"Shopee": "https://s.shopee.com.br/A00GkF3DcG", "Mercado Livre": "https://meli.la/2pSn1TN", "AliExpress": "https://s.click.aliexpress.com/e/_c3Fs51BR"}, "xbox": {"Shopee": "https://s.shopee.com.br/AAJgwY2aHJ", "Mercado Livre": "https://meli.la/17SB4Vd", "AliExpress": "https://s.click.aliexpress.com/e/_c3J3WNqd"}, "iphone": {"Shopee": "https://s.shopee.com.br/AKd78r1wwM", "Mercado Livre": "https://meli.la/1aouer9", "AliExpress": "https://s.click.aliexpress.com/e/_c33Zwk7j"}, "capinha celular": {"Shopee": "https://s.shopee.com.br/AUwXLA1JbP", "Mercado Livre": "https://meli.la/1SrbCbp", "AliExpress": "https://s.click.aliexpress.com/e/_c4dIXM2t"}, "carregador": {"Shopee": "https://s.shopee.com.br/9KkZx15kyC", "Mercado Livre": "https://meli.la/2hjfus1", "AliExpress": "https://s.click.aliexpress.com/e/_c4mS9MWh"}};
   var LOJAS_BUSCA = [
-    { nome: "Shopee", cor: "#ee4d2d", url: function (t) {
-        return "https://shopee.com.br/search?keyword=" + encodeURIComponent(t) + "&af_id=18382610048"; } },
-    { nome: "Mercado Livre", cor: "#ffe600", url: function (t) {
-        return "https://lista.mercadolivre.com.br/" + encodeURIComponent(t.replace(/\s+/g, "-")) + "?matt_tool=mznshop"; } },
-    { nome: "AliExpress", cor: "#e62e04", url: function (t) {
-        return "https://pt.aliexpress.com/wholesale?SearchText=" + encodeURIComponent(t) + "&aff_platform=api-new-link-generate&aff_trace_key=default"; } }
+    { nome: "Shopee", cor: "#ee4d2d" },
+    { nome: "Mercado Livre", cor: "#ffe600" },
+    { nome: "AliExpress", cor: "#e62e04" }
   ];
+  function linkBusca(loja, termo) {
+    var chave = termo.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+    if (LINKS_BUSCA[chave] && LINKS_BUSCA[chave][loja]) return LINKS_BUSCA[chave][loja];
+    var achado = Object.keys(LINKS_BUSCA).filter(function (k) { return chave.indexOf(k) !== -1 || k.indexOf(chave) !== -1; })[0];
+    if (achado && LINKS_BUSCA[achado][loja]) return LINKS_BUSCA[achado][loja];
+    return null;
+  }
+  function destinoBusca(loja, termo) {
+    var oficial = linkBusca(loja, termo);
+    if (oficial) return oficial;
+    if (window.MZN_SB) window.MZN_SB.from("buscas_lojas").insert({ termo: termo, loja: loja }).then(function () {});
+    if (loja === "Shopee") return "https://shopee.com.br/search?keyword=" + encodeURIComponent(termo);
+    if (loja === "Mercado Livre") return "https://lista.mercadolivre.com.br/" + encodeURIComponent(termo.replace(/\s+/g, "-"));
+    return "https://pt.aliexpress.com/wholesale?SearchText=" + encodeURIComponent(termo);
+  }
   var elBuscaLojas = document.getElementById("busca-lojas");
   var elBuscaLojasTexto = document.getElementById("busca-lojas-texto");
   var elBuscaLojasGrade = document.getElementById("busca-lojas-grade");
@@ -172,8 +185,8 @@
         var janela = window.open("", "_blank");
         if (janela) janela.opener = null;
         setTimeout(function () {
-          if (janela) { janela.location.href = loja.url(termo); }
-          else { window.location.href = loja.url(termo); }
+          if (janela) { janela.location.href = destinoBusca(loja.nome, termo); }
+          else { window.location.href = destinoBusca(loja.nome, termo); }
           elModal.hidden = true;
         }, 1400);
       });
