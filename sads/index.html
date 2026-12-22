@@ -211,10 +211,11 @@ function carregarCampanhas(){
         '<td><span class="badge tipo">'+(c.tipo==="ofertas"?"Ofertas MZN":"Personalizado")+"</span></td>"+
         "<td>"+(c.inicio||"—")+" a "+(c.fim||"—")+"</td>"+
         '<td><span class="badge '+(c.ativo?"on":"off")+'">'+(c.ativo?"Ativa":"Pausada")+"</span></td>"+
-        '<td><button class="sec" onclick="editarCampanha(\''+c.id+'\')">Editar</button> '+
-        '<button class="perigo" onclick="excluirCampanha(\''+c.id+'\')">Excluir</button></td></tr>"}).join("")+"</table>";
+        '<td><button class="sec" data-editar="'+c.id+'">Editar</button> '+
+        '<button class="perigo" data-excluir="'+c.id+'">Excluir</button></td></tr>';}).join("")+"</table>";
   });
 }
+document.addEventListener("click",function(ev){var e=ev.target.closest("[data-editar]");if(e)window.editarCampanha(e.getAttribute("data-editar"));var x=ev.target.closest("[data-excluir]");if(x)window.excluirCampanha(x.getAttribute("data-excluir"));});
 window.editarCampanha=function(id){
   var c=campanhas.filter(function(x){return x.id===id})[0]; if(!c)return;
   $("camp-id").value=c.id; $("camp-nome").value=c.nome; $("camp-cliente").value=c.cliente||"";
