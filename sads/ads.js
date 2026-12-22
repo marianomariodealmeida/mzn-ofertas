@@ -3,8 +3,10 @@
         <div class="mzn-ad" data-tamanho="728x90"></div> */
 (function () {
   "use strict";
-  var SB = "https://kqzvzjxbfwygympksnwa.supabase.co";
-  var KEY = "sb_publishable_hEB2D5_cnetTh5Sh4X2onw_KTXr8psz";
+  var SB = "https://plpqxdwtnabnogxizzuf.supabase.co";
+  var KEY = "sb_publishable_Bav0tCusP4-bd-GHqfsYAg_MbP8L17Y";
+  var SB_OFERTAS = "https://kqzvzjxbfwygympksnwa.supabase.co";
+  var KEY_OFERTAS = "sb_publishable_hEB2D5_cnetTh5Sh4X2onw_KTXr8psz";
   var VITRINE = "https://marianomariodealmeida.github.io/mzn-ofertas/";
   var script = document.currentScript;
   var slug = (script && script.getAttribute("data-projeto")) || "chromeagenda";
@@ -12,6 +14,10 @@
 
   function get(path) {
     return fetch(SB + "/rest/v1/" + path, { headers: H }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
+  }
+  function getOfertas(path) {
+    var h = { apikey: KEY_OFERTAS, Authorization: "Bearer " + KEY_OFERTAS };
+    return fetch(SB_OFERTAS + "/rest/v1/" + path, { headers: h }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
   }
   function evento(projetoId, campanhaId, titulo, tipo) {
     fetch(SB + "/rest/v1/ads_eventos", {
@@ -81,7 +87,7 @@
       get("ads_campanhas?projeto_id=eq." + projeto.id + "&select=*&order=peso.desc").then(function (campanhas) {
         var personalizadas = campanhas.filter(function (c) { return c.tipo === "personalizado"; });
         var padrao = campanhas.filter(function (c) { return c.tipo === "ofertas"; })[0] || null;
-        get("ofertas?ativa=eq.true&select=titulo,preco_novo,preco_antigo,imagem_url,destaque,categoria&order=destaque.desc&limit=60").then(function (ofertas) {
+        getOfertas("ofertas?ativa=eq.true&select=titulo,preco_novo,preco_antigo,imagem_url,destaque,categoria&order=destaque.desc&limit=60").then(function (ofertas) {
           slots.forEach(function (el, i) {
             var tamanho = el.getAttribute("data-tamanho") || "728x90";
             var compativeis = personalizadas.filter(function (c) { return !c.tamanhos || c.tamanhos.indexOf(tamanho) !== -1; });

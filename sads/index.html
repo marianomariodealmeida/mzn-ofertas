@@ -52,7 +52,8 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
     <p style="color:var(--muted);font-size:14px">Use o mesmo e-mail e senha da sua conta na MZN TECH Ofertas.</p>
     <label>E-mail</label><input id="login-email" type="email" autocomplete="email">
     <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password">
-    <div class="acoes"><button id="btn-entrar">Entrar</button></div>
+    <div class="acoes"><button id="btn-entrar">Entrar</button><button id="btn-criar" class="sec">Primeira vez: criar meu login</button></div>
+    <p style="color:var(--muted);font-size:13px">Na primeira entrada, use o e-mail mariano.mariodealmeida@gmail.com, escolha uma senha e toque em "criar meu login". Depois é só entrar.</p>
     <div id="login-erro" class="erro"></div>
   </section>
 
@@ -138,8 +139,8 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
 </main>
 
 <script>
-var SB_URL = "https://kqzvzjxbfwygympksnwa.supabase.co";
-var SB_KEY = "sb_publishable_hEB2D5_cnetTh5Sh4X2onw_KTXr8psz";
+var SB_URL = "https://plpqxdwtnabnogxizzuf.supabase.co";
+var SB_KEY = "sb_publishable_Bav0tCusP4-bd-GHqfsYAg_MbP8L17Y";
 var sb = window.supabase.createClient(SB_URL, SB_KEY);
 var projetos = [], campanhas = [];
 function $(id){return document.getElementById(id)}
@@ -151,6 +152,13 @@ $("btn-entrar").onclick = function(){
   sb.auth.signInWithPassword({email:$("login-email").value.trim(),password:$("login-senha").value}).then(function(r){
     if(r.error){var e=$("login-erro");e.textContent="Não foi possível entrar: "+r.error.message;e.style.display="block";}
     else iniciar(r.data.user);
+  });
+};
+$("btn-criar").onclick = function(){
+  sb.auth.signUp({email:$("login-email").value.trim(),password:$("login-senha").value}).then(function(r){
+    if(r.error){var e=$("login-erro");e.textContent="Não foi possível criar: "+r.error.message;e.style.display="block";}
+    else if(r.data.session){iniciar(r.data.session.user);}
+    else{var e=$("login-erro");e.textContent="Conta criada. Agora toque em Entrar.";e.style.display="block";}
   });
 };
 $("btn-sair").onclick=function(){sb.auth.signOut().then(function(){location.reload()})};
