@@ -119,8 +119,9 @@ def gerar_arte(oferta: dict) -> Path:
         aviso = "foto ilustrativa"
         d.text(((1080 - d.textlength(aviso, font=f2)) / 2, 460), aviso, font=f2, fill=(90, 110, 140))
 
-    # Selo de desconto
-    preco, antigo = float(oferta["preco"]), oferta.get("preco_antigo")
+    # Selo de desconto (ofertas.json usa precoAntigo; aceita preco_antigo)
+    preco = float(oferta["preco"])
+    antigo = oferta.get("precoAntigo", oferta.get("preco_antigo"))
     if antigo and float(antigo) > preco:
         desconto = round((1 - preco / float(antigo)) * 100)
         selo = f"-{desconto}%"
@@ -151,7 +152,8 @@ def gerar_arte(oferta: dict) -> Path:
     d.text((1016 - d.textlength(rodape, font=f), 986), rodape, font=f, fill=BRANCO)
 
     SAIDA.mkdir(exist_ok=True)
-    nome = re.sub(r"[^a-z0-9-]+", "-", oferta.get("id", "oferta").lower()).strip("-")
+    base = oferta.get("id") or oferta.get("titulo", "oferta")
+    nome = re.sub(r"[^a-z0-9-]+", "-", base.lower()).strip("-")[:60].strip("-") or "oferta"
     caminho = SAIDA / f"{nome}.png"
     img.save(caminho, "PNG")
     return caminho
@@ -163,8 +165,10 @@ def main() -> None:
     argumento = sys.argv[1] if len(sys.argv) > 1 else None
     if argumento == "--todas":
         escolhidas = ofertas
+    elif argumento == "--destaques":
+        escolhidas = [o for o in ofertas if o.get("destaque")]
     elif argumento:
-        escolhidas = [o for o in ofertas if o["id"] == argumento]
+        escolhidas = [o for o in ofertas if o.get("id") == argumento]
         if not escolhidas:
             raise SystemExit(f"Oferta com id '{argumento}' nao encontrada no ofertas.json.")
     else:

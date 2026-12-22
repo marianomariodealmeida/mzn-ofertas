@@ -19,9 +19,20 @@
     return Number(valor).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
   }
 
+  function precoAntigoDe(oferta) {
+    return oferta.precoAntigo || oferta.preco_antigo || null;
+  }
+
   function desconto(oferta) {
-    if (!oferta.preco_antigo || oferta.preco_antigo <= oferta.preco) return 0;
-    return Math.round((1 - oferta.preco / oferta.preco_antigo) * 100);
+    var antigo = precoAntigoDe(oferta);
+    if (!antigo || antigo <= oferta.preco) return 0;
+    return Math.round((1 - oferta.preco / antigo) * 100);
+  }
+
+  function placeholderLoja(loja) {
+    if (loja === "Shopee") return "assets/img/placeholder-shopee.svg";
+    if (loja === "AliExpress") return "assets/img/placeholder-aliexpress.svg";
+    return "assets/img/placeholder-ml.svg";
   }
 
   function escapar(texto) {
@@ -35,7 +46,7 @@
     var seloDesconto = desc > 0 ? '<span class="selo-desconto">-' + desc + "%</span>" : "";
     var seloExemplo = oferta.exemplo ? '<span class="selo-exemplo">Exemplo</span>' : "";
     var precoAntigo = desc > 0
-      ? '<span class="preco-antigo">' + formatarPreco(oferta.preco_antigo) + "</span>"
+      ? '<span class="preco-antigo">' + formatarPreco(precoAntigoDe(oferta)) + "</span>"
       : "";
     var comissao = oferta.comissao ? '<span class="etiqueta etiqueta-comissao">Destaque MZN</span>' : "";
     var descricao = oferta.descricao
@@ -44,7 +55,7 @@
     return (
       '<article class="card" data-loja="' + escapar(oferta.loja) + '">' +
         '<div class="card-foto">' + seloDesconto + seloExemplo +
-          '<img src="' + escapar(oferta.imagem) + '" alt="' + escapar(oferta.titulo) + '" loading="lazy">' +
+          '<img src="' + escapar(oferta.imagem) + '" alt="' + escapar(oferta.titulo) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + placeholderLoja(oferta.loja) + '\'">' +
         "</div>" +
         '<div class="card-corpo">' +
           '<div class="card-meta">' +
