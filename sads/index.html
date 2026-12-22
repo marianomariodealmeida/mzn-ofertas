@@ -51,7 +51,7 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
     <h2>Entrar</h2>
     <p style="color:var(--muted);font-size:14px">Entre com o e-mail do administrador e sua senha do MZN SADS.</p>
     <label>E-mail</label><input id="login-email" type="email" autocomplete="email" value="mariano.mariodealmeida@gmail.com">
-    <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password"><label style="font-weight:400"><input type="checkbox" id="mostrar-senha" style="width:auto"> Mostrar senha</label>
+    <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password"><label style="font-weight:400"><input type="checkbox" id="mostrar-senha" style="width:auto" onchange="document.getElementById('login-senha').type=this.checked?'text':'password'"> Mostrar senha</label>
     <div class="acoes"><button id="btn-entrar">Entrar</button></div>
     <p style="color:var(--muted);font-size:13px">Acesso restrito ao administrador.</p>
     <div id="login-erro" class="erro"></div>
@@ -152,10 +152,14 @@ $("mostrar-senha").onchange=function(){$("login-senha").type=this.checked?"text"
 $("login-senha").addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-entrar").click();});
 $("login-email").addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-entrar").click();});
 $("btn-entrar").onclick = function(){
+  var e=$("login-erro");e.textContent="Entrando...";e.style.display="block";
+  var feito=false;
+  setTimeout(function(){if(!feito){e.textContent="O servidor de login demorou demais para responder. Tente de novo em instantes.";}},20000);
   sb.auth.signInWithPassword({email:$("login-email").value.trim(),password:$("login-senha").value}).then(function(r){
-    if(r.error){var e=$("login-erro");e.textContent="Não foi possível entrar: "+r.error.message;e.style.display="block";}
-    else iniciar(r.data.user);
-  });
+    feito=true;
+    if(r.error){e.textContent="Não foi possível entrar: "+r.error.message;}
+    else{e.style.display="none";iniciar(r.data.user);}
+  }).catch(function(err){feito=true;e.textContent="Erro de conexão: "+err.message;});
 };
 $("btn-senha").onclick=function(){var n=prompt("Nova senha do MZN SADS (mínimo 6 caracteres):");if(!n)return;if(n.length<6){alert("Senha muito curta.");return;}sb.auth.updateUser({password:n}).then(function(r){alert(r.error?("Não foi possível trocar: "+r.error.message):"Senha trocada com sucesso.");});};
 $("btn-sair").onclick=function(){sb.auth.signOut().then(function(){location.reload()})};
