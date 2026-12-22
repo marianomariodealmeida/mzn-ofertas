@@ -50,8 +50,8 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
   <section id="login" class="card">
     <h2>Entrar</h2>
     <p style="color:var(--muted);font-size:14px">Entre com o e-mail do administrador e sua senha do MZN SADS.</p>
-    <label>E-mail</label><input id="login-email" type="email" autocomplete="email">
-    <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password">
+    <label>E-mail</label><input id="login-email" type="email" autocomplete="email" value="mariano.mariodealmeida@gmail.com">
+    <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password"><label style="font-weight:400"><input type="checkbox" id="mostrar-senha" style="width:auto"> Mostrar senha</label>
     <div class="acoes"><button id="btn-entrar">Entrar</button></div>
     <p style="color:var(--muted);font-size:13px">Acesso restrito ao administrador.</p>
     <div id="login-erro" class="erro"></div>
@@ -148,6 +148,9 @@ function esc(t){var d=document.createElement("div");d.textContent=t==null?"":t;r
 function msg(id,texto){var e=$(id);e.textContent=texto;e.style.display="block";setTimeout(function(){e.style.display="none"},4000)}
 function projetoAtual(){return projetos.filter(function(p){return p.id===$("sel-projeto").value})[0]}
 
+$("mostrar-senha").onchange=function(){$("login-senha").type=this.checked?"text":"password";};
+$("login-senha").addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-entrar").click();});
+$("login-email").addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-entrar").click();});
 $("btn-entrar").onclick = function(){
   sb.auth.signInWithPassword({email:$("login-email").value.trim(),password:$("login-senha").value}).then(function(r){
     if(r.error){var e=$("login-erro");e.textContent="Não foi possível entrar: "+r.error.message;e.style.display="block";}
