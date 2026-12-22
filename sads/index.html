@@ -51,7 +51,7 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
     <h2>Entrar</h2>
     <p style="color:var(--muted);font-size:14px">Entre com o e-mail do administrador e sua senha do MZN SADS.</p>
     <label>E-mail</label><input id="login-email" type="email" autocomplete="email" value="mariano.mariodealmeida@gmail.com">
-    <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password"><label style="font-weight:400"><input type="checkbox" id="mostrar-senha" style="width:auto" onchange="document.getElementById('login-senha').type=this.checked?'text':'password'"> Mostrar senha</label>
+    <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password"><div style="margin-top:8px"><input type="checkbox" id="mostrar-senha" style="width:auto"> <label for="mostrar-senha" style="display:inline;font-weight:400">Mostrar senha</label></div>
     <div class="acoes"><button id="btn-entrar">Entrar</button></div>
     <p style="color:var(--muted);font-size:13px">Acesso restrito ao administrador.</p>
     <div id="login-erro" class="erro"></div>
@@ -141,7 +141,7 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
 <script>
 var SB_URL = "https://plpqxdwtnabnogxizzuf.supabase.co";
 var SB_KEY = "sb_publishable_Bav0tCusP4-bd-GHqfsYAg_MbP8L17Y";
-var sb = window.supabase.createClient(SB_URL, SB_KEY);
+var sb = null; try{ sb = window.supabase.createClient(SB_URL, SB_KEY); }catch(err){ document.getElementById("login-erro").textContent="Falha ao carregar o sistema de login: "+err.message; document.getElementById("login-erro").style.display="block"; }
 var projetos = [], campanhas = [];
 function $(id){return document.getElementById(id)}
 function esc(t){var d=document.createElement("div");d.textContent=t==null?"":t;return d.innerHTML}
