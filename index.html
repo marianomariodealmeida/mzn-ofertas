@@ -49,6 +49,11 @@
     <p id="contador" class="contador" role="status"></p>
     <div id="grade-ofertas" class="grade"></div>
     <p id="sem-resultados" class="sem-resultados" hidden>Nenhuma oferta encontrada com esses filtros. Tente outra busca.</p>
+    <section id="busca-lojas" class="busca-lojas" hidden>
+      <h2>Buscar nas lojas parceiras</h2>
+      <p id="busca-lojas-texto"></p>
+      <div class="busca-lojas-grade" id="busca-lojas-grade"></div>
+    </section>
     <p id="erro-carregamento" class="sem-resultados" hidden>Não consegui carregar as ofertas agora. Atualize a página em instantes.</p>
   </section>
 
@@ -57,6 +62,13 @@
     <p>Os links desta página são links de afiliado: se você comprar por eles, a MZN TECH Ofertas pode receber uma comissão da loja, <strong>sem custo extra para você</strong>. Preços e disponibilidade podem mudar a qualquer momento — confira sempre o valor final na loja antes de fechar a compra.</p>
   </section>
 </main>
+  <div id="modal-oferta" class="modal-oferta" hidden role="dialog" aria-live="polite">
+    <div class="modal-oferta-caixa">
+      <div class="modal-oferta-spinner" aria-hidden="true"></div>
+      <p class="modal-oferta-titulo">Construindo a melhor oferta para você…</p>
+      <p class="modal-oferta-texto" id="modal-oferta-texto"></p>
+    </div>
+  </div>
 
 <footer class="rodape">
   <div class="container">

@@ -124,6 +124,7 @@
     elGrade.innerHTML = filtradas.map(cardHTML).join("");
     if (window.MZN_MARCAR_CORACOES) window.MZN_MARCAR_CORACOES();
     elSemResultados.hidden = filtradas.length > 0;
+    mostrarBuscaLojas(termo);
     elContador.textContent = filtradas.length + (filtradas.length === 1 ? " oferta" : " ofertas");
 
     // Destaques só aparecem sem busca/filtro ativo, para não duplicar a grade.
@@ -133,6 +134,45 @@
     if (!elSecaoDestaques.hidden) {
       elDestaques.innerHTML = destaques.map(cardHTML).join("");
     }
+  }
+
+
+  // Busca nas lojas parceiras: mesmo sem o produto na vitrine, a pessoa
+  // continua a busca na loja pelo link de afiliado do Mario.
+  var LOJAS_BUSCA = [
+    { nome: "Shopee", cor: "#ee4d2d", url: function (t) {
+        return "https://shopee.com.br/search?keyword=" + encodeURIComponent(t) + "&af_id=18382610048"; } },
+    { nome: "Mercado Livre", cor: "#ffe600", url: function (t) {
+        return "https://lista.mercadolivre.com.br/" + encodeURIComponent(t.replace(/\s+/g, "-")) + "?matt_tool=mznshop"; } },
+    { nome: "AliExpress", cor: "#e62e04", url: function (t) {
+        return "https://pt.aliexpress.com/wholesale?SearchText=" + encodeURIComponent(t) + "&aff_platform=api-new-link-generate&aff_trace_key=default"; } }
+  ];
+  var elBuscaLojas = document.getElementById("busca-lojas");
+  var elBuscaLojasTexto = document.getElementById("busca-lojas-texto");
+  var elBuscaLojasGrade = document.getElementById("busca-lojas-grade");
+  var elModal = document.getElementById("modal-oferta");
+  var elModalTexto = document.getElementById("modal-oferta-texto");
+
+  function mostrarBuscaLojas(termo) {
+    if (!termo || termo.length < 2) { elBuscaLojas.hidden = true; return; }
+    elBuscaLojas.hidden = false;
+    elBuscaLojasTexto.textContent = 'Não achou "' + termo + '" na vitrine? Veja as ofertas direto nas lojas parceiras:';
+    elBuscaLojasGrade.innerHTML = LOJAS_BUSCA.map(function (loja) {
+      return '<button class="busca-loja-card" data-loja-busca="' + loja.nome + '" style="--cor-loja:' + loja.cor + '">' +
+        '<span class="busca-loja-nome">' + loja.nome + '</span>' +
+        '<span class="busca-loja-acao">Ver ofertas de "' + escapar(termo) + '"</span></button>';
+    }).join("");
+    elBuscaLojasGrade.querySelectorAll("[data-loja-busca]").forEach(function (botao) {
+      botao.addEventListener("click", function () {
+        var loja = LOJAS_BUSCA.filter(function (l) { return l.nome === botao.getAttribute("data-loja-busca"); })[0];
+        elModalTexto.textContent = "Separando as ofertas de \"" + termo + "\" na " + loja.nome + "…";
+        elModal.hidden = false;
+        setTimeout(function () {
+          window.open(loja.url(termo), "_blank", "noopener");
+          elModal.hidden = true;
+        }, 1400);
+      });
+    });
   }
 
   [elBusca, elLoja, elCategoria, elOrdem].forEach(function (el) {
