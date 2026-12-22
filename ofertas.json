@@ -52,7 +52,8 @@
       "categoria": "Periféricos",
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfgs-m3gqpyhl3m07eb",
       "link": "https://s.shopee.com.br/6VQOSA5UMy",
-      "comissao": 43
+      "comissao": 43,
+      "destaque": true
     },
     {
       "id": "ml-headset-forceone",
@@ -64,7 +65,7 @@
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_933823-MLA112410456039_052026-O.webp",
       "link": "https://meli.la/2Ftk5Dy",
       "comissao": 42,
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "shopee-pelicula-iphone",
@@ -75,7 +76,8 @@
       "categoria": "Celular",
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lt-mvmvmkng934325",
       "link": "https://s.shopee.com.br/115Ru4CtQx",
-      "comissao": 38
+      "comissao": 38,
+      "destaque": false
     },
     {
       "id": "shopee-suporte-pokebola",
@@ -85,7 +87,8 @@
       "categoria": "Games",
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ld-mr7zumm11zpg98",
       "link": "https://s.shopee.com.br/2gDft8S8MC",
-      "comissao": 38
+      "comissao": 38,
+      "destaque": false
     },
     {
       "id": "shopee-cabo-hdmi",
@@ -95,7 +98,8 @@
       "categoria": "Games",
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lwioaf84ck8mad",
       "link": "https://s.shopee.com.br/9pgqQ9rli7",
-      "comissao": 38
+      "comissao": 38,
+      "destaque": false
     },
     {
       "id": "ml-base-ps5",
@@ -106,7 +110,8 @@
       "categoria": "Games",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/13VEPas",
-      "comissao": 22
+      "comissao": 22,
+      "destaque": false
     },
     {
       "id": "ml-controle-switch",
@@ -117,7 +122,8 @@
       "categoria": "Games",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/1EWaihk",
-      "comissao": 20
+      "comissao": 20,
+      "destaque": false
     },
     {
       "id": "ml-cabo-ps4",
@@ -128,7 +134,8 @@
       "categoria": "Games",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/1TtKRmg",
-      "comissao": 20
+      "comissao": 20,
+      "destaque": false
     },
     {
       "id": "ml-fone-aiwa-anc",
@@ -139,7 +146,8 @@
       "categoria": "Áudio",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/25wcNSw",
-      "comissao": 19
+      "comissao": 19,
+      "destaque": false
     },
     {
       "id": "ml-joycon-aolion",
@@ -150,7 +158,8 @@
       "categoria": "Games",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/1P2xQfC",
-      "comissao": 19
+      "comissao": 19,
+      "destaque": false
     },
     {
       "id": "ml-fone-aiwa-eb04",
@@ -161,7 +170,8 @@
       "categoria": "Áudio",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/1daJtq7",
-      "comissao": 19
+      "comissao": 19,
+      "destaque": false
     },
     {
       "id": "ml-baterias-xbox360",
@@ -172,7 +182,8 @@
       "categoria": "Games",
       "imagem": "assets/img/placeholder-ml.svg",
       "link": "https://meli.la/1tTiaQD",
-      "comissao": 18
+      "comissao": 18,
+      "destaque": false
     }
   ]
 }
