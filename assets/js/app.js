@@ -45,35 +45,129 @@
     return div.innerHTML;
   }
 
+  // Cupons exibidos na seção logo após os destaques.
+  // Para adicionar outro cupom, basta incluir um item nesta lista.
+  var CUPONS = [
+    {
+      loja: "Mercado Livre",
+      percentual: "15%",
+      titulo: "15% OFF no Mercado Livre comprando pelo link da MZN TECH Ofertas",
+      codigo: "MELHORDOMELI",
+      regras: [
+        "Compra mínima de R$ 1",
+        "Desconto máximo de R$ 500",
+        "Só produtos participantes",
+        "Válido enquanto durarem os estoques"
+      ],
+      nota: "Como usar: copie o código, abra a oferta do Mercado Livre aqui pelo site e aplique o cupom ao fechar a compra. Vale apenas nos produtos participantes da promoção."
+    }
+  ];
+
+  function copiarTexto(texto) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(texto);
+    }
+    return new Promise(function (resolve, reject) {
+      var area = document.createElement("textarea");
+      area.value = texto;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      try {
+        if (document.execCommand("copy")) resolve();
+        else reject(new Error("copy"));
+      } catch (e) { reject(e); }
+      document.body.removeChild(area);
+    });
+  }
+
+  function renderizarCupons() {
+    var grade = document.getElementById("grade-cupons");
+    var secao = document.getElementById("secao-cupons");
+    if (!grade || !CUPONS.length) { if (secao) secao.hidden = true; return; }
+    CUPONS.forEach(function (cupom) {
+      var artigo = document.createElement("article");
+      artigo.className = "cupom";
+      artigo.innerHTML =
+        '<div class="cupom-oferta">' +
+          '<span class="cupom-percentual">' + escapar(cupom.percentual) + "</span>" +
+          '<span class="cupom-off">OFF</span>' +
+          '<span class="cupom-loja">' + escapar(cupom.loja) + "</span>" +
+        "</div>" +
+        '<div class="cupom-corpo">' +
+          '<h3 class="cupom-titulo">' + escapar(cupom.titulo) + "</h3>" +
+          '<div class="cupom-codigo-linha">' +
+            '<span class="cupom-codigo" aria-label="Código do cupom">' + escapar(cupom.codigo) + "</span>" +
+            '<button type="button" class="botao-copiar-cupom">Copiar código</button>' +
+          "</div>" +
+          '<ul class="cupom-regras">' +
+            cupom.regras.map(function (regra) { return "<li>" + escapar(regra) + "</li>"; }).join("") +
+          "</ul>" +
+          '<p class="cupom-nota">' + escapar(cupom.nota) + "</p>" +
+        "</div>";
+      var botao = artigo.querySelector(".botao-copiar-cupom");
+      botao.addEventListener("click", function () {
+        copiarTexto(cupom.codigo).then(function () {
+          botao.textContent = "✓ Código copiado!";
+          botao.classList.add("copiado");
+          setTimeout(function () {
+            botao.textContent = "Copiar código";
+            botao.classList.remove("copiado");
+          }, 2500);
+        }).catch(function () {
+          botao.textContent = "Copie o código acima";
+          setTimeout(function () { botao.textContent = "Copiar código"; }, 2500);
+        });
+      });
+      grade.appendChild(artigo);
+    });
+  }
+  renderizarCupons();
+
+  // Preço com hierarquia de marketplace: R$ e centavos menores.
+  function precoHTML(valor) {
+    var partes = Number(valor).toFixed(2).split(".");
+    var inteiro = Number(partes[0]).toLocaleString("pt-BR");
+    return '<span class="preco-rs">R$</span>' + inteiro +
+      '<span class="preco-cent">,' + partes[1] + "</span>";
+  }
+
   function cardHTML(oferta) {
     var desc = desconto(oferta);
     var seloDesconto = desc > 0 ? '<span class="selo-desconto">-' + desc + "%</span>" : "";
     var seloExemplo = oferta.exemplo ? '<span class="selo-exemplo">Exemplo</span>' : "";
+    var fitaDestaque = oferta.destaque ? '<span class="fita-destaque">★ Destaque MZN</span>' : "";
     var precoAntigo = desc > 0
       ? '<span class="preco-antigo">' + formatarPreco(precoAntigoDe(oferta)) + "</span>"
       : "";
-    var comissao = oferta.destaque ? '<span class="etiqueta etiqueta-comissao">Destaque MZN</span>' : "";
+    var economia = desc > 0
+      ? '<span class="economia">Você economiza ' + formatarPreco(precoAntigoDe(oferta) - oferta.preco) + "</span>"
+      : "";
     var descricao = oferta.descricao
       ? '<p class="card-descricao">' + escapar(oferta.descricao) + "</p>"
       : "";
+    var desejo = oferta.id
+      ? '<button class="botao-desejo" data-oferta-id="' + escapar(oferta.id) + '" aria-label="Salvar na lista de desejos" title="Salvar na lista de desejos">♡</button>'
+      : "";
     return (
       '<article class="card" data-loja="' + escapar(oferta.loja) + '">' +
-        '<div class="card-foto">' + seloDesconto + seloExemplo +
+        '<div class="card-foto">' + seloDesconto + seloExemplo + fitaDestaque + desejo +
           '<img src="' + escapar(oferta.imagem) + '" alt="' + escapar(oferta.titulo) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + placeholderLoja(oferta.loja) + '\'">' +
         "</div>" +
         '<div class="card-corpo">' +
           '<div class="card-meta">' +
             '<span class="etiqueta etiqueta-loja">' + escapar(oferta.loja) + "</span>" +
-             '<span class="etiqueta">' + escapar(oferta.categoria) + "</span>" + comissao +
           "</div>" +
           '<h3 class="card-titulo">' + escapar(oferta.titulo) + "</h3>" +
           descricao +
-          "<div>" + precoAntigo +
-            '<div class="preco">' + formatarPreco(oferta.preco) + "</div>" +
+          '<div class="preco-bloco">' + precoAntigo +
+            '<div class="preco">' + precoHTML(oferta.preco) + "</div>" +
+            economia +
           "</div>" +
           '<div class="card-acoes">' +
-            '<a class="botao-oferta" data-oferta-id="' + escapar(oferta.id || "") + '" href="' + escapar(oferta.link) + '" target="_blank" rel="nofollow sponsored noopener">Ver oferta</a>' +
-            (oferta.id ? '<button class="botao-desejo" data-oferta-id="' + escapar(oferta.id) + '" aria-label="Lista de desejos">♡</button>' : '') +
+            '<a class="botao-oferta" data-oferta-id="' + escapar(oferta.id || "") + '" href="' + escapar(oferta.link) + '" target="_blank" rel="nofollow sponsored noopener">Ver na ' + escapar(oferta.loja) + ' →</a>' +
           '</div>' +
         "</div>" +
       "</article>"
@@ -198,6 +292,20 @@
     });
   }
 
+  var elAtalhoDesconto = document.getElementById("atalho-desconto");
+  if (elAtalhoDesconto) elAtalhoDesconto.addEventListener("click", function () {
+    elOrdem.value = "desconto";
+    aplicarFiltros();
+    elGrade.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  var elLimpar = document.getElementById("limpar-filtros");
+  if (elLimpar) elLimpar.addEventListener("click", function () {
+    elBusca.value = ""; elLoja.value = ""; elCategoria.value = ""; elOrdem.value = "destaque";
+    var chips = document.querySelectorAll("#chips-categorias .chip");
+    Array.prototype.forEach.call(chips, function (c, i) { c.classList.toggle("ativo", i === 0); });
+    aplicarFiltros();
+  });
+
   [elBusca, elLoja, elCategoria, elOrdem].forEach(function (el) {
     el.addEventListener("input", aplicarFiltros);
     el.addEventListener("change", aplicarFiltros);
@@ -211,7 +319,9 @@
       if (elChips && !elChips.children.length) {
         ["Todas"].concat(unicos("categoria").sort()).forEach(function (cat, i) {
           var b = document.createElement("button");
-          b.className = "chip" + (i === 0 ? " ativo" : ""); b.textContent = cat;
+          b.className = "chip" + (i === 0 ? " ativo" : "");
+          var qtd = cat === "Todas" ? ofertas.length : ofertas.filter(function (o) { return o.categoria === cat; }).length;
+          b.innerHTML = escapar(cat) + '<span class="chip-conta">' + qtd + "</span>";
           b.addEventListener("click", function () {
             elCategoria.value = cat === "Todas" ? "" : cat;
             Array.prototype.forEach.call(elChips.children, function (c) { c.classList.remove("ativo"); });
@@ -220,6 +330,8 @@
           elChips.appendChild(b);
         });
       }
+      var elStat = document.getElementById("stat-ofertas");
+      if (elStat) elStat.textContent = ofertas.length;
       aplicarFiltros();
   }
   function carregarDoJson() {

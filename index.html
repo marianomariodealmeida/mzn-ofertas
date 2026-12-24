@@ -15,45 +15,102 @@
       <span class="logo-marca">MZN</span>
       <span class="logo-texto">TECH <strong>Ofertas</strong></span>
     </a>
-    <p class="topo-slogan">Ofertas selecionadas, sem enrolação.</p>
-    <nav class="topo-nav"><a href="conta.html">♥ Lista de desejos</a><button id="botao-conta" type="button">Entrar</button></nav>
+    <div class="topo-busca">
+      <input id="campo-busca" type="search" placeholder="Buscar oferta… (ex.: fone, SSD, smartwatch)" aria-label="Buscar oferta">
+    </div>
+    <nav class="topo-nav"><a href="conta.html">♥ <span class="topo-nav-rotulo">Lista de desejos</span></a><button id="botao-conta" type="button">Entrar</button></nav>
   </div>
 </header>
 
 <main class="container">
   <section class="hero"><div class="hero-interno">
+    <p class="hero-eyebrow">Shopee · Mercado Livre · AliExpress</p>
     <h1>Ofertas de verdade, <span>selecionadas a dedo</span></h1>
-    <p>Os melhores preços da Shopee, Mercado Livre e AliExpress reunidos num lugar só — com desconto real e link direto para a loja.</p>
+    <p class="hero-sub">Os melhores preços das três lojas reunidos num lugar só — desconto real, foto do produto e link direto para a loja. Sem enrolação.</p>
+    <div class="hero-acoes">
+      <a class="hero-cta" href="#secao-destaques">★ Ver os destaques</a>
+      <button class="hero-cta hero-cta-claro" id="atalho-desconto" type="button">% Maiores descontos</button>
+    </div>
+    <ul class="hero-stats">
+      <li><strong id="stat-ofertas">…</strong><span>ofertas na vitrine</span></li>
+      <li><strong>9</strong><span>categorias</span></li>
+      <li><strong>3</strong><span>lojas parceiras</span></li>
+      <li><strong>Semanal</strong><span>preços reconferidos</span></li>
+    </ul>
   </div></section>
-  <section class="busca" aria-label="Buscar e filtrar ofertas">
-    <input id="campo-busca" type="search" placeholder="Buscar oferta… (ex.: fone, SSD, smartwatch)" aria-label="Buscar oferta">
+
+  <ul class="confianca" aria-label="Por que confiar">
+    <li>✓ Links oficiais das lojas</li>
+    <li>✓ Sem custo extra para você</li>
+    <li>✓ Preço final sempre conferido na loja</li>
+  </ul>
+
+  <section class="busca" aria-label="Filtrar ofertas">
     <div class="filtros">
-      <select id="filtro-loja" aria-label="Filtrar por loja">
-        <option value="">Todas as lojas</option>
-      </select>
-      <select id="filtro-categoria" aria-label="Filtrar por categoria">
-        <option value="">Todas as categorias</option>
-      </select>
-      <select id="ordenacao" aria-label="Ordenar ofertas">
-        <option value="destaque">Destaques primeiro</option>
-        <option value="desconto">Maior desconto</option>
-        <option value="preco-menor">Menor preço</option>
-        <option value="preco-maior">Maior preço</option>
-      </select>
+      <label>Loja
+        <select id="filtro-loja" aria-label="Filtrar por loja">
+          <option value="">Todas as lojas</option>
+        </select>
+      </label>
+      <label>Categoria
+        <select id="filtro-categoria" aria-label="Filtrar por categoria">
+          <option value="">Todas as categorias</option>
+        </select>
+      </label>
+      <label>Ordenar por
+        <select id="ordenacao" aria-label="Ordenar ofertas">
+          <option value="destaque">Destaques primeiro</option>
+          <option value="desconto">Maior desconto</option>
+          <option value="preco-menor">Menor preço</option>
+          <option value="preco-maior">Maior preço</option>
+        </select>
+      </label>
     </div>
   </section>
   <nav class="chips" id="chips-categorias" aria-label="Categorias"></nav>
 
-  <section id="secao-destaques" aria-label="Ofertas em destaque">
-    <h2>Ofertas em destaque</h2>
-    <div id="grade-destaques" class="grade"></div>
+  <section id="secao-destaques" class="faixa-destaques" aria-label="Ofertas em destaque">
+    <div class="secao-cabecalho">
+      <div>
+        <h2>★ Destaques MZN</h2>
+        <p class="secao-sub">A seleção especial da semana, escolhida a dedo.</p>
+      </div>
+      <span class="secao-dica" aria-hidden="true">arraste →</span>
+    </div>
+    <div id="grade-destaques" class="grade">
+      <div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="secao-cupons" class="secao-cupons" aria-label="Cupons de desconto">
+    <div class="secao-cabecalho">
+      <div>
+        <h2>🎟️ Cupons para economizar mais</h2>
+        <p class="secao-sub">Copie o código e aplique na loja ao fechar a compra pelo link daqui.</p>
+      </div>
+      <span class="cupons-selo-geral">em destaque</span>
+    </div>
+    <div id="grade-cupons" class="grade-cupons"></div>
   </section>
 
   <section aria-label="Todas as ofertas">
-    <h2>Todas as ofertas</h2>
-    <p id="contador" class="contador" role="status"></p>
-    <div id="grade-ofertas" class="grade"></div>
-    <p id="sem-resultados" class="sem-resultados" hidden>Nenhuma oferta encontrada com esses filtros. Tente outra busca.</p>
+    <div class="secao-cabecalho">
+      <div>
+        <h2>Todas as ofertas</h2>
+        <p class="secao-sub">Use a busca e os filtros para achar o que você quer.</p>
+      </div>
+      <p id="contador" class="contador" role="status"></p>
+    </div>
+    <div id="grade-ofertas" class="grade">
+      <div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div>
+      <div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div><div class="card esqueleto" aria-hidden="true"></div>
+    </div>
+    <div id="sem-resultados" class="sem-resultados" hidden>
+      <p class="sem-resultados-icone" aria-hidden="true">🔍</p>
+      <p><strong>Nenhuma oferta encontrada com esses filtros.</strong></p>
+      <p>Tente outra palavra — ou veja a busca direto nas lojas parceiras, logo abaixo.</p>
+      <button id="limpar-filtros" type="button" class="botao-oferta botao-limpar">Limpar filtros</button>
+    </div>
     <section id="busca-lojas" class="busca-lojas" hidden>
       <h2>Buscar nas lojas parceiras</h2>
       <p id="busca-lojas-texto"></p>
@@ -64,7 +121,12 @@
 
   <section class="aviso-afiliado">
     <h2>Como funciona</h2>
-    <p>Os links desta página são links de afiliado: se você comprar por eles, a MZN TECH Ofertas pode receber uma comissão da loja, <strong>sem custo extra para você</strong>. Preços e disponibilidade podem mudar a qualquer momento — confira sempre o valor final na loja antes de fechar a compra.</p>
+    <ol class="passos">
+      <li><strong>1. Você escolhe</strong><span>Ache a oferta aqui na vitrine, com foto e preço.</span></li>
+      <li><strong>2. Compra na loja</strong><span>O botão leva direto para Shopee, Mercado Livre ou AliExpress, onde você fecha a compra com segurança.</span></li>
+      <li><strong>3. Sem custo extra</strong><span>A loja pode pagar uma comissão à MZN TECH Ofertas — o preço para você é o mesmo.</span></li>
+    </ol>
+    <p class="aviso-nota">Preços e disponibilidade podem mudar a qualquer momento — confira sempre o valor final na loja antes de fechar a compra.</p>
   </section>
 </main>
   <div id="modal-oferta" class="modal-oferta" hidden role="dialog" aria-live="polite">
@@ -76,10 +138,19 @@
   </div>
 
 <footer class="rodape">
-  <div class="container">
-    <p><strong>MZN TECH Ofertas</strong> · Shopee · Mercado Livre · AliExpress</p>
-    <p class="rodape-nota">Preços consultados na data de cada oferta. Imagens meramente ilustrativas.</p>
-    <p class="rodape-nota">© 2026 MZN TECH Ofertas feito por MZN Sistems. Todos os direitos reservados.</p>
+  <div class="container rodape-interno">
+    <div>
+      <p class="rodape-marca"><span class="logo-marca">MZN</span> TECH <strong>Ofertas</strong></p>
+      <p class="rodape-nota">Ofertas selecionadas da Shopee, Mercado Livre e AliExpress, reconferidas toda semana.</p>
+    </div>
+    <div>
+      <p class="rodape-titulo">Navegue</p>
+      <p class="rodape-links"><a href="#secao-destaques">Destaques</a> · <a href="conta.html">Lista de desejos</a></p>
+    </div>
+    <div>
+      <p class="rodape-nota">Preços consultados na data de cada oferta. Imagens meramente ilustrativas.</p>
+      <p class="rodape-nota">© 2026 MZN TECH Ofertas feito por MZN Sistems. Todos os direitos reservados.</p>
+    </div>
   </div>
 </footer>
 
