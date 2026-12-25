@@ -17,7 +17,58 @@
     area.innerHTML = "<p>Não consegui carregar a verificação de acesso. Recarregue a página.</p>";
     return;
   }
+  // Captura o retorno do link de redefinição ANTES de o Supabase consumir o hash.
+  var hashInicial = new URLSearchParams((location.hash || "").replace(/^#/, ""));
+  var ehRecuperacao = hashInicial.get("type") === "recovery";
+  var erroHash = hashInicial.get("error_description") || hashInicial.get("error");
   var sb = window.supabase.createClient(window.MZN_SUPABASE.url, window.MZN_SUPABASE.chavePublica);
+
+  function pedirLink(email, status) {
+    status.textContent = "Enviando o link de redefinição…";
+    sb.auth.resetPasswordForEmail(email, {
+      redirectTo: new URL("admin.html", location.href).href
+    }).then(function (r) {
+      status.textContent = r.error
+        ? "Não consegui enviar agora. Confira o e-mail e tente de novo."
+        : "Link enviado! Abra seu e-mail e toque no link para definir a nova senha.";
+    });
+  }
+
+  function mostrarDefinirSenha() {
+    area.innerHTML =
+      '<form class="admin-form" id="form-nova-senha">' +
+      "<h2>🔑 Definir nova senha</h2>" +
+      "<p>Você chegou pelo link de redefinição. Crie a nova senha da conta administradora:</p>" +
+      '<label>Nova senha<input id="nova-senha" type="password" autocomplete="new-password" minlength="6" required></label>' +
+      '<label>Confirmar nova senha<input id="nova-senha-2" type="password" autocomplete="new-password" minlength="6" required></label>' +
+      '<label><span><input type="checkbox" id="mostrar-nova-senha"> Mostrar senha</span></label>' +
+      '<div class="admin-acoes"><button type="submit" class="botao botao-principal">Salvar nova senha</button></div>' +
+      '<p id="nova-senha-status" role="status"></p></form>';
+    var s1 = document.getElementById("nova-senha"), s2 = document.getElementById("nova-senha-2");
+    document.getElementById("mostrar-nova-senha").addEventListener("change", function (ev) {
+      s1.type = s2.type = ev.target.checked ? "text" : "password";
+    });
+    document.getElementById("form-nova-senha").addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var status = document.getElementById("nova-senha-status");
+      if (s1.value.length < 6) { status.textContent = "A senha precisa ter pelo menos 6 caracteres."; return; }
+      if (s1.value !== s2.value) { status.textContent = "As senhas não são iguais. Confira e tente de novo."; return; }
+      status.textContent = "Salvando…";
+      sb.auth.updateUser({ password: s1.value }).then(function (r) {
+        if (r.error) {
+          status.textContent = "Não consegui salvar. O link pode ter expirado — volte ao login e peça um novo link em \u201cEsqueci minha senha\u201d.";
+          return;
+        }
+        ehRecuperacao = false;
+        history.replaceState(null, "", location.pathname);
+        area.innerHTML =
+          '<div class="admin-form"><h2>✅ Senha redefinida!</h2>' +
+          "<p>Sua nova senha já está valendo.</p>" +
+          '<div class="admin-acoes"><button type="button" class="botao botao-principal" id="admin-abrir-painel">Abrir o painel admin</button></div></div>';
+        document.getElementById("admin-abrir-painel").addEventListener("click", verificarAcesso);
+      });
+    });
+  }
 
   function mostrarLogin(mensagem) {
     area.innerHTML =
@@ -29,8 +80,20 @@
       '<label>Senha<input id="admin-senha" type="password" autocomplete="current-password" required></label>' +
       '<label><span><input type="checkbox" id="admin-mostrar-senha"> Mostrar senha</span></label>' +
       '<div class="admin-acoes"><button type="submit" class="botao" id="admin-entrar">Entrar</button></div>' +
+      '<p><a href="#" id="admin-esqueci">Esqueci minha senha</a></p>' +
       '<p id="admin-login-status" role="status"></p>' +
       "</form>";
+    document.getElementById("admin-esqueci").addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var email = document.getElementById("admin-email").value.trim();
+      var status = document.getElementById("admin-login-status");
+      if (!email) {
+        status.textContent = "Digite seu e-mail acima e toque em \u201cEsqueci minha senha\u201d de novo.";
+        document.getElementById("admin-email").focus();
+        return;
+      }
+      pedirLink(email, status);
+    });
     var senha = document.getElementById("admin-senha");
     document.getElementById("admin-mostrar-senha").addEventListener("change", function (ev) {
       senha.type = ev.target.checked ? "text" : "password";
@@ -64,6 +127,12 @@
   }
 
   function verificarAcesso() {
+    if (ehRecuperacao) { mostrarDefinirSenha(); return; }
+    if (erroHash) {
+      erroHash = null;
+      mostrarLogin("Esse link de redefinição expirou ou já foi usado. Peça um novo em \u201cEsqueci minha senha\u201d.");
+      return;
+    }
     area.innerHTML = "<p>Verificando acesso…</p>";
     sb.auth.getSession().then(function (r) {
       var usuario = r.data.session ? r.data.session.user : null;
@@ -274,6 +343,13 @@
 
     renderizar();
   }
+
+  sb.auth.onAuthStateChange(function (evento) {
+    if (evento === "PASSWORD_RECOVERY" && !document.getElementById("form-nova-senha")) {
+      ehRecuperacao = true;
+      mostrarDefinirSenha();
+    }
+  });
 
   verificarAcesso();
 })();

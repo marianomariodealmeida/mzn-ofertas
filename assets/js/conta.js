@@ -1,6 +1,13 @@
 // Conta do usuário via Supabase: login, lista de desejos, histórico, alertas.
 (function () {
   "use strict";
+  // Link de redefinição de senha caindo na home: manda para conta.html,
+  // que é quem mostra o formulário "Definir nova senha" (hash preservado).
+  var hashInicial = new URLSearchParams((location.hash || "").replace(/^#/, ""));
+  if (hashInicial.get("type") === "recovery" || hashInicial.get("error")) {
+    location.replace("conta.html" + location.hash);
+    return;
+  }
   if (!window.MZN_SUPABASE || !window.supabase) return;
   var sb = window.supabase.createClient(window.MZN_SUPABASE.url, window.MZN_SUPABASE.chavePublica);
   window.MZN_SB = sb;
@@ -102,6 +109,21 @@
         if (r.error) { msg.textContent = traduzirErro(r.error.message); return; }
         msg.textContent = modo === "cadastrar" ? "Conta criada! Você já está logado." : "Login feito!";
         setTimeout(function () { var d = el("dialogo-login"); if (d) d.close(); }, 600);
+      });
+    });
+    var esqueci = el("login-esqueci");
+    if (esqueci) esqueci.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var email = el("login-email").value.trim();
+      var msg = el("login-msg");
+      if (!email) { msg.textContent = "Digite seu e-mail acima e toque em \u201cEsqueci minha senha\u201d de novo."; el("login-email").focus(); return; }
+      msg.textContent = "Enviando o link de redefinição…";
+      sb.auth.resetPasswordForEmail(email, {
+        redirectTo: new URL("conta.html", location.href).href
+      }).then(function (r) {
+        msg.textContent = r.error
+          ? "Não consegui enviar agora. Confira o e-mail e tente de novo."
+          : "Link enviado! Abra seu e-mail e toque no link para definir a nova senha.";
       });
     });
     var alternar = el("login-alternar");
