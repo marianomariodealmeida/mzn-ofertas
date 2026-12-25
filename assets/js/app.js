@@ -83,11 +83,14 @@
     });
   }
 
-  function renderizarCupons() {
+  function renderizarCupons(lista) {
     var grade = document.getElementById("grade-cupons");
     var secao = document.getElementById("secao-cupons");
-    if (!grade || !CUPONS.length) { if (secao) secao.hidden = true; return; }
-    CUPONS.forEach(function (cupom) {
+    if (!grade) return;
+    grade.innerHTML = "";
+    if (!lista.length) { if (secao) secao.hidden = true; return; }
+    if (secao && !window.MZN_OCULTAR_CUPONS) secao.hidden = false;
+    lista.forEach(function (cupom) {
       var artigo = document.createElement("article");
       artigo.className = "cupom";
       artigo.innerHTML =
@@ -124,7 +127,41 @@
       grade.appendChild(artigo);
     });
   }
-  renderizarCupons();
+  renderizarCupons(CUPONS);
+  // Cupons e configurações vêm do banco (editáveis no painel admin);
+  // a lista acima é só a reserva se o banco não responder.
+  if (window.MZN_SB) {
+    window.MZN_SB.from("cupons")
+      .select("codigo,loja,titulo,percentual,regras,nota,ordem")
+      .eq("ativo", true).order("ordem")
+      .then(function (r) {
+        if (r.error || !r.data) return;
+        renderizarCupons(r.data.map(function (c) {
+          return { loja: c.loja, percentual: c.percentual || "", titulo: c.titulo || c.codigo,
+            codigo: c.codigo, regras: (c.regras || "").split("\n").filter(Boolean), nota: c.nota || "" };
+        }));
+      });
+    window.MZN_SB.from("configuracoes").select("chave,valor").then(function (r) {
+      if (r.error || !r.data) return;
+      var cfg = {};
+      r.data.forEach(function (c) { cfg[c.chave] = c.valor; });
+      var aviso = document.getElementById("aviso-topo");
+      if (aviso && cfg.aviso_topo) { aviso.textContent = cfg.aviso_topo; aviso.hidden = false; }
+      var titulo = document.getElementById("hero-titulo");
+      if (titulo && cfg.hero_titulo) titulo.textContent = cfg.hero_titulo;
+      var sub = document.getElementById("hero-subtitulo");
+      if (sub && cfg.hero_subtitulo) sub.textContent = cfg.hero_subtitulo;
+      if (cfg.mostrar_cupons === "nao") {
+        window.MZN_OCULTAR_CUPONS = true;
+        var secaoCupons = document.getElementById("secao-cupons");
+        if (secaoCupons) secaoCupons.hidden = true;
+      }
+      if (cfg.mostrar_destaques === "nao") {
+        window.MZN_OCULTAR_DESTAQUES = true;
+        if (elSecaoDestaques) elSecaoDestaques.hidden = true;
+      }
+    });
+  }
 
   // Preço com hierarquia de marketplace: R$ e centavos menores.
   function precoHTML(valor) {
@@ -229,7 +266,7 @@
     // Destaques só aparecem sem busca/filtro ativo, para não duplicar a grade.
     var semFiltro = !termo && !loja && !categoria;
     var destaques = ofertas.filter(function (o) { return o.destaque; });
-    elSecaoDestaques.hidden = !(semFiltro && destaques.length > 0);
+    elSecaoDestaques.hidden = window.MZN_OCULTAR_DESTAQUES || !(semFiltro && destaques.length > 0);
     if (!elSecaoDestaques.hidden) {
       elDestaques.innerHTML = destaques.map(cardHTML).join("");
     }
