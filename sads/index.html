@@ -52,9 +52,20 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
     <p style="color:var(--muted);font-size:14px">Entre com o e-mail do administrador e sua senha do MZN SADS.</p>
     <label>E-mail</label><input id="login-email" type="email" autocomplete="email" value="mariano.mariodealmeida@gmail.com">
     <label>Senha</label><input id="login-senha" type="password" autocomplete="current-password"><div style="margin-top:8px"><input type="checkbox" id="mostrar-senha" style="width:auto"> <label for="mostrar-senha" style="display:inline;font-weight:400">Mostrar senha</label></div>
-    <div class="acoes"><button id="btn-entrar">Entrar</button></div>
-    <p style="color:var(--muted);font-size:13px">Acesso restrito ao administrador.</p>
+    <div class="acoes"><button id="btn-entrar">Entrar</button><button id="btn-esqueci" class="sec">Esqueci minha senha</button></div>
+    <p style="color:var(--muted);font-size:13px">Acesso restrito ao administrador. Se a senha não entrar, toque em “Esqueci minha senha” e abra o link que chega no e-mail acima.</p>
     <div id="login-erro" class="erro"></div>
+    <div id="login-ok" class="ok"></div>
+  </section>
+
+  <section id="nova-senha" class="card oculto" style="max-width:420px;margin:60px auto">
+    <h2>Definir nova senha</h2>
+    <p style="color:var(--muted);font-size:14px">Você chegou pelo link de redefinição. Escolha a nova senha do MZN SADS (mínimo 6 caracteres).</p>
+    <label>Nova senha</label><input id="nova-senha-campo" type="password" autocomplete="new-password">
+    <div style="margin-top:8px"><input type="checkbox" id="mostrar-nova-senha" style="width:auto"> <label for="mostrar-nova-senha" style="display:inline;font-weight:400">Mostrar senha</label></div>
+    <label>Confirmar nova senha</label><input id="nova-senha-confirma" type="password" autocomplete="new-password">
+    <div class="acoes"><button id="btn-nova-senha">Salvar nova senha e entrar</button></div>
+    <div id="nova-senha-erro" class="erro"></div>
   </section>
 
   <div id="painel" class="oculto">
@@ -148,25 +159,76 @@ function esc(t){var d=document.createElement("div");d.textContent=t==null?"":t;r
 function msg(id,texto){var e=$(id);e.textContent=texto;e.style.display="block";setTimeout(function(){e.style.display="none"},4000)}
 function projetoAtual(){return projetos.filter(function(p){return p.id===$("sel-projeto").value})[0]}
 
+function traduzErro(m){
+  if(/invalid login credentials/i.test(m))return "E-mail ou senha não conferem. Confira a senha com “Mostrar senha” ou toque em “Esqueci minha senha” para redefinir pelo e-mail.";
+  if(/email not confirmed/i.test(m))return "Este e-mail ainda não foi confirmado.";
+  if(/rate limit|too many/i.test(m))return "Muitas tentativas seguidas. Espere alguns minutos e tente de novo.";
+  return m;
+}
 $("mostrar-senha").onchange=function(){$("login-senha").type=this.checked?"text":"password";};
+$("mostrar-nova-senha").onchange=function(){var t=this.checked?"text":"password";$("nova-senha-campo").type=t;$("nova-senha-confirma").type=t;};
 $("login-senha").addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-entrar").click();});
 $("login-email").addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-entrar").click();});
 $("btn-entrar").onclick = function(){
-  var e=$("login-erro");e.textContent="Entrando...";e.style.display="block";
+  var e=$("login-erro");$("login-ok").style.display="none";
+  if(!sb){e.textContent="O sistema de login não carregou. Recarregue a página e tente de novo.";e.style.display="block";return;}
+  if(!$("login-senha").value){e.textContent="Digite a senha para entrar.";e.style.display="block";return;}
+  e.textContent="Entrando...";e.style.display="block";$("btn-entrar").disabled=true;
   var feito=false;
-  setTimeout(function(){if(!feito){e.textContent="O servidor de login demorou demais para responder. Tente de novo em instantes.";}},20000);
+  setTimeout(function(){if(!feito){$("btn-entrar").disabled=false;e.textContent="O servidor de login demorou demais para responder. Tente de novo em instantes.";}},20000);
   sb.auth.signInWithPassword({email:$("login-email").value.trim(),password:$("login-senha").value}).then(function(r){
-    feito=true;
-    if(r.error){e.textContent="Não foi possível entrar: "+r.error.message;}
+    feito=true;$("btn-entrar").disabled=false;
+    if(r.error){e.textContent="Não foi possível entrar: "+traduzErro(r.error.message);}
     else{e.style.display="none";iniciar(r.data.user);}
-  }).catch(function(err){feito=true;e.textContent="Erro de conexão: "+err.message;});
+  }).catch(function(err){feito=true;$("btn-entrar").disabled=false;e.textContent="Erro de conexão: "+err.message;});
+};
+$("btn-esqueci").onclick=function(){
+  var e=$("login-erro"),ok=$("login-ok");e.style.display="none";ok.style.display="none";
+  if(!sb){e.textContent="O sistema de login não carregou. Recarregue a página e tente de novo.";e.style.display="block";return;}
+  var email=$("login-email").value.trim();
+  $("btn-esqueci").disabled=true;ok.textContent="Enviando o link de redefinição...";ok.style.display="block";
+  sb.auth.resetPasswordForEmail(email,{redirectTo:"https://marianomariodealmeida.github.io/mzn-ofertas/sads/"}).then(function(r){
+    $("btn-esqueci").disabled=false;
+    if(r.error){ok.style.display="none";e.textContent="Não foi possível enviar: "+traduzErro(r.error.message);e.style.display="block";}
+    else{ok.textContent="Link enviado para "+email+". Abra o e-mail, toque no link e defina a nova senha aqui nesta página.";}
+  }).catch(function(err){$("btn-esqueci").disabled=false;ok.style.display="none";e.textContent="Erro de conexão: "+err.message;e.style.display="block";});
+};
+var emRecuperacao=/type=recovery/.test(location.hash);
+if(/error/.test(location.hash)&&/expired|invalid/i.test(decodeURIComponent(location.hash))){
+  var le=$("login-erro");le.textContent="Esse link de redefinição expirou ou já foi usado. Toque em “Esqueci minha senha” para receber um novo.";le.style.display="block";
+  history.replaceState(null,"",location.pathname);
+}
+function mostrarNovaSenha(){
+  emRecuperacao=true;
+  $("login").classList.add("oculto");$("painel").classList.add("oculto");
+  $("nova-senha").classList.remove("oculto");
+}
+$("btn-nova-senha").onclick=function(){
+  var e=$("nova-senha-erro");e.style.display="none";
+  var n=$("nova-senha-campo").value;
+  if(n.length<6){e.textContent="A nova senha precisa de pelo menos 6 caracteres.";e.style.display="block";return;}
+  if(n!==$("nova-senha-confirma").value){e.textContent="As duas senhas não são iguais. Confira com “Mostrar senha”.";e.style.display="block";return;}
+  $("btn-nova-senha").disabled=true;
+  sb.auth.updateUser({password:n}).then(function(r){
+    $("btn-nova-senha").disabled=false;
+    if(r.error){e.textContent="Não foi possível salvar: "+traduzErro(r.error.message);e.style.display="block";return;}
+    emRecuperacao=false;history.replaceState(null,"",location.pathname);
+    $("nova-senha").classList.add("oculto");
+    sb.auth.getSession().then(function(s){if(s.data.session)iniciar(s.data.session.user);else $("login").classList.remove("oculto");});
+  }).catch(function(err){$("btn-nova-senha").disabled=false;e.textContent="Erro de conexão: "+err.message;e.style.display="block";});
 };
 $("btn-senha").onclick=function(){var n=prompt("Nova senha do MZN SADS (mínimo 6 caracteres):");if(!n)return;if(n.length<6){alert("Senha muito curta.");return;}sb.auth.updateUser({password:n}).then(function(r){alert(r.error?("Não foi possível trocar: "+r.error.message):"Senha trocada com sucesso.");});};
 $("btn-sair").onclick=function(){sb.auth.signOut().then(function(){location.reload()})};
-sb.auth.getSession().then(function(r){ if(r.data.session) iniciar(r.data.session.user); });
+if(sb){
+  sb.auth.onAuthStateChange(function(evento){ if(evento==="PASSWORD_RECOVERY") mostrarNovaSenha(); });
+  sb.auth.getSession().then(function(r){
+    if(emRecuperacao&&r.data.session) mostrarNovaSenha();
+    else if(r.data.session) iniciar(r.data.session.user);
+  });
+}
 
 function iniciar(user){
-  $("login").classList.add("oculto"); $("painel").classList.remove("oculto");
+  $("login").classList.add("oculto"); $("nova-senha").classList.add("oculto"); $("painel").classList.remove("oculto");
   $("btn-sair").classList.remove("oculto");$("btn-senha").classList.remove("oculto"); $("usuario").textContent=user.email;
   carregarProjetos();
 }
