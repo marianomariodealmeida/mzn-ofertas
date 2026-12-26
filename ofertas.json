@@ -47,7 +47,7 @@
       "categoria": "Informática",
       "imagem": "https://down-br.img.susercontent.com/file/8aeb06f6389de2794b95c8730d0a62d0",
       "link": "https://s.shopee.com.br/3LTMgKe110",
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "shopee-combo-xblack",
@@ -623,7 +623,8 @@
       "preco_antigo": 599.99,
       "imagem": "https://grjlslbn8q6l.compat.objectstorage.sa-saopaulo-1.oraclecloud.com/testeipravoce/47cb9a69-11fa-4c93-b79e-924c4de800aa/coibeu-fritadeira-air-fryer-antiaderente-preta-6-5l-espacosa-material-inox-1700w-1-320w.webp",
       "link": "https://s.shopee.com.br/3LTMqcjrt5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "airfryer-oven-bak-10l-5-em-1",
@@ -634,7 +635,8 @@
       "preco_antigo": 697.94,
       "imagem": "https://www.skiftselv.dk/upload_dir/shop/pictures/Action/Icecat/_thumbs/L3J6M0C0P0y0S1N7H4W2y8C4U8W6U7Q8.w900.jpg",
       "link": "https://s.shopee.com.br/7Ag5PgDgTP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "liquidificador-industrial-metvisa-6-litros",
@@ -645,7 +647,8 @@
       "preco_antigo": 765.2,
       "imagem": "https://maquisul.agilecdn.com.br/2550600016_1.jpg",
       "link": "https://s.shopee.com.br/1LiISyLsLH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "liquidificador-industrial-vitalex-10-litros-alta-rotacao",
@@ -656,7 +659,8 @@
       "preco_antigo": 1099.59,
       "imagem": "https://redeunilar.com.br/storage/produtos/Bzg87HkLfK5KzE1VrRKnUKTz.jpg",
       "link": "https://s.shopee.com.br/AKd7BWEM6G",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "aspirador-robo-wap-w90",
@@ -667,7 +671,8 @@
       "preco_antigo": null,
       "imagem": "https://sipolatti.vtexassets.com/arquivos/ids/206408/ro2.png?v=639003669083470000",
       "link": "https://s.shopee.com.br/A00Gmv21Oy",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "aspirador-robo-inteligente-1800pa",
@@ -678,7 +683,8 @@
       "preco_antigo": 327.35,
       "imagem": "https://img.diylooks.com/upload/store/product_raw/TBD0603927701C.jpg",
       "link": "https://s.shopee.com.br/7fcM0dSVEW",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ventilador-de-coluna-mondial-40cm",
@@ -689,7 +695,8 @@
       "preco_antigo": 421.39,
       "imagem": "https://multicanalatacado.agilecdn.com.br/484131.png?v=485-3443169813",
       "link": "https://s.shopee.com.br/4VfKEq0DoF",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ventilador-de-coluna-mondial-110v",
@@ -700,7 +707,8 @@
       "preco_antigo": null,
       "imagem": "https://carrefourbr.vtexassets.com/arquivos/ids/166831572-848-848/ventilador-mondial-cln-nvt40c-tb-pt-110v-1.jpg?v=638574376802370000",
       "link": "https://s.shopee.com.br/4qIAdSKXTh",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cafeteira-espresso-wap-barista-20-bar",
@@ -711,7 +719,8 @@
       "preco_antigo": 2563.97,
       "imagem": "https://www.grupolauxenpf.com.br/upload/produto/imagem/b_cafeteira-espresso-wap-barista-wcb20-inox-1200w-220v-10144-1.jpg",
       "link": "https://s.shopee.com.br/7VIvoMxCFE",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cafeteira-arno-nescafe-dolce-gusto",
@@ -722,7 +731,8 @@
       "preco_antigo": 1372.53,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/147876/Cafeteira-Nescaf-Dolce-Gusto-Mini-Me-Autom-tica-220V-Preto-DMM0_1653676567_gg.jpg",
       "link": "https://s.shopee.com.br/6VQOcXN0Ap",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "panela-de-pressao-eletrica-5-6-litros",
@@ -733,7 +743,8 @@
       "preco_antigo": 896.88,
       "imagem": "https://ecletiq.com/storage/media/ECTQS/C2/ECTQSC2WLYP80B_0_1000x1000.webp",
       "link": "https://s.shopee.com.br/A00Gmz4Sgv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "panela-de-pressao-eletrica-midea-ppa72",
@@ -744,7 +755,8 @@
       "preco_antigo": null,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/348316/Panela-De-Press-o-El-trica-Digital-Midea-Ppa72-Inox-Capacidade-De-6-Litros-220-V_1669993710_gg.jpg",
       "link": "https://s.shopee.com.br/LplHDwrPd",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "teclado-mecanico-titorion-rgb",
@@ -755,7 +767,8 @@
       "preco_antigo": 297.31,
       "imagem": "https://acdn-us.mitiendanube.com/stores/006/043/301/products/6-6f1a102841d4a1ea7717738634731078-1024-1024.webp",
       "link": "https://s.shopee.com.br/AKd7BcFzKl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "teclado-mecanico-redragon-alcor",
@@ -766,7 +779,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.awsli.com.br/600x1000/2865/2865727/produto/398776381/c9e682334ea0d0f0c78d2e27e0946190-21wihyhhl3.png",
       "link": "https://s.shopee.com.br/7fcM0imYBL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mouse-logitech-g305-sem-fio",
@@ -777,7 +791,8 @@
       "preco_antigo": null,
       "imagem": "https://images.tcdn.com.br/img/img_prod/1265141/nao_ativar_mouse_gamer_sem_fio_logitech_g305_lightspeed_com_6_botoes_programaveis_e_ate_12_000_dpi_p_2055_2_b3419924b76cdb70f2d49765747d066c.png",
       "link": "https://s.shopee.com.br/2BHPScyLzs",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mouse-logitech-pebble-m350s-grafite",
@@ -788,7 +803,8 @@
       "preco_antigo": null,
       "imagem": "https://pauta.com.br/images/thumbs/0740865_360.png",
       "link": "https://s.shopee.com.br/60U81gA5eG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ssd-kingston-nv3-1tb-nvme-com-nf-e",
@@ -799,7 +815,8 @@
       "preco_antigo": null,
       "imagem": "https://www.neotronics.es/9636-thickbox_default/disco-ssd-kingston-nv3-m2-2280-pcie-nvme-1tb.jpg",
       "link": "https://s.shopee.com.br/1gL8rj8aGo",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ssd-kingston-nvme-1tb",
@@ -810,7 +827,8 @@
       "preco_antigo": null,
       "imagem": "https://img.terabyteshop.com.br/produto/g/ssd-kingston-nv3-1tb-m2-nvme-2280-pcie-40-leitura-6000mbs-e-gravacao-4000mbs-snv3s1000g_211588.jpg",
       "link": "https://s.shopee.com.br/6q3F1EAyyV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "suporte-controle-ps5-tentaculos",
@@ -821,7 +839,8 @@
       "preco_antigo": null,
       "imagem": "https://fibonacci3d.com/images/DSC_1608.JPG",
       "link": "https://s.shopee.com.br/5qAhpP0hnC",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "suporte-controle-ps5-homem-aranha",
@@ -832,7 +851,8 @@
       "preco_antigo": 34.91,
       "imagem": "https://outmaxshop.ru/components/com_jshopping/files/img_products/44135/-44135-1.jpg",
       "link": "https://s.shopee.com.br/8AYcbh9lT9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cadeira-gamer-reclinavel-ergonomica",
@@ -843,7 +863,8 @@
       "preco_antigo": 2003.09,
       "imagem": "https://img.terabyteshop.com.br/produto/g/cadeira-gamer-thunderx3-yama1-ergonomica-reclinavel-pretavermelha_164799.jpg",
       "link": "https://s.shopee.com.br/1CushROAY",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cadeira-gamer-xtreme-orion",
@@ -854,7 +875,8 @@
       "preco_antigo": 999.67,
       "imagem": "https://d3bkgvrq5dqryp.cloudfront.net/Custom/Content/Products/47/28/47283_cadeira-gamer-00086776_z2_639286216314307598.webp",
       "link": "https://s.shopee.com.br/6L6yQLKoDN",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "console-portatil-r36s",
@@ -865,7 +887,8 @@
       "preco_antigo": 334.22,
       "imagem": "https://pikzavo.com/wp-content/uploads/2026/12/pz096-r36s-retro-handheld.webp",
       "link": "https://s.shopee.com.br/4LLu2gJDfl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "console-portatil-m27-64gb",
@@ -876,7 +899,8 @@
       "preco_antigo": null,
       "imagem": "https://megabuy.sk/api/img/01d2e375dbe8854be45d0f3f77d7d29a.jpg",
       "link": "https://s.shopee.com.br/2BHPShnXEK",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-bluetooth-qcy-ht05-anc",
@@ -887,7 +911,8 @@
       "preco_antigo": 360.87,
       "imagem": "https://product-hub-prd.madeiramadeira.com.br/395650853/images/f50bcf02-59ec-4ed2-806d-3e7a09abf91be5a45493797f93feb6ecc17f2f.jpg",
       "link": "https://s.shopee.com.br/4qIAdcUBBV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-qcy-h3-anc",
@@ -898,7 +923,8 @@
       "preco_antigo": 391.07,
       "imagem": "https://m.media-amazon.com/images/I/61LRJL3l2fL.jpg",
       "link": "https://s.shopee.com.br/907jbHR2FS",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-jbl-wind-3",
@@ -909,7 +935,8 @@
       "preco_antigo": 592.39,
       "imagem": "https://static.hayapek.com.br/produtos/82441/2000/1.webp",
       "link": "https://s.shopee.com.br/3LTMqsZUBX",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-jbl-go-5",
@@ -920,7 +947,8 @@
       "preco_antigo": null,
       "imagem": "https://www.kjell.com/cdn-cgi/image/quality=80,width=848,format=auto/globalassets/productimages/933614_12153_02.jpg?ref=E36848467D",
       "link": "https://s.shopee.com.br/80FCPSZBKh",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "headset-hyperx-cloud-jet-sem-fio",
@@ -931,7 +959,8 @@
       "preco_antigo": null,
       "imagem": "https://catalog.cdn.bixoto.com/assets/es/B153TBK5KJ/images/f2aed75774d5/404db294-21321295_9.jpg?class=s700",
       "link": "https://s.shopee.com.br/6AnYE6SYf9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "headset-hyperx-cloudx-stinger-2-core-xbox",
@@ -942,7 +971,8 @@
       "preco_antigo": 491.03,
       "imagem": "https://img.terabyteshop.com.br/produto/g/headset-gamer-hyperx-cloudx-stinger-2-core-xbox-drivers-40mm-p3-preto-6h9b8aa_190332.jpg",
       "link": "https://s.shopee.com.br/1qeZ495BsT",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fritadeira-eletrica-sem-oleo-air-fryer-oven-12l-mondial",
@@ -953,7 +983,8 @@
       "preco_antigo": 899,
       "imagem": "https://blog.lebiscuit.com.br/wp-content/uploads/2025/05/fritadeiraairfryermondialfornoovenafon12lbibc220v.jpeg",
       "link": "https://meli.la/1ADwwHd",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fritadeira-air-fryer-quad-4-2l-elgin-1400w",
@@ -964,7 +995,8 @@
       "preco_antigo": 299,
       "imagem": "https://pechinche.s3.sa-east-1.amazonaws.com/production/products/4762/3fa3da76-88d1-4499-bc79-98f17443ec2c.png",
       "link": "https://meli.la/2prkzWU",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "aspirador-de-po-e-agua-wap-gtw-10-1400w-10-litros",
@@ -975,7 +1007,8 @@
       "preco_antigo": 529.9,
       "imagem": "https://gazin-marketplace.s3.amazonaws.com/midias/imagens/2023/12/aspirador-wap-gtw10-po-e-agua-10l-1400w-filtro-removivel-bocal-de-sopro-172312141844.jpg",
       "link": "https://meli.la/2h9SDBa",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ventilador-de-coluna-arno-turbo-force-40cm",
@@ -986,7 +1019,8 @@
       "preco_antigo": 459.99,
       "imagem": "https://gazin-marketplace.s3.amazonaws.com/midias/imagens/2022/06/ventilador-de-coluna-arno-turbo-force-40cm-6-pas-3-velocidades-126w-082206412025.jpg",
       "link": "https://meli.la/2TA2FSa",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "panela-de-pressao-eletrica-philco-ppp01p-6l",
@@ -997,7 +1031,8 @@
       "preco_antigo": 549.9,
       "imagem": "https://philco.vtexassets.com/arquivos/ids/178931/Panela-de-Pressao-Dig-Inox_2.jpg?v=638768901626370000",
       "link": "https://meli.la/2UAiLve",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cafeteira-espresso-lov-automatica-vermelha-3-coracoes",
@@ -1008,7 +1043,8 @@
       "preco_antigo": 630,
       "imagem": "https://gazin-marketplace.s3.amazonaws.com/midias/imagens/2024/04/cafeteira-espresso-tres-coracoes-lov-automatica-102404412912.jpg",
       "link": "https://meli.la/2spapDR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cafeteira-eletrica-dolce-arome-mondial-550w",
@@ -1019,7 +1055,8 @@
       "preco_antigo": 199.9,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rcez-ltwj90ahkliba8",
       "link": "https://meli.la/2G7Jo77",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "panela-de-pressao-eletrica-digital-5l-mondial-pe-38",
@@ -1030,7 +1067,8 @@
       "preco_antigo": 799.9,
       "imagem": "https://www.lgimportados.com.py/produtos_img/9/2/0/4/8/3/IMG_920483_2.JPG",
       "link": "https://meli.la/1gyCzuS",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "panela-de-pressao-eletrica-5-litros-kian-inox",
@@ -1041,7 +1079,8 @@
       "preco_antigo": 459.9,
       "imagem": "https://cdn.leroymerlin.com.br/products/panela_de_pressao_eletrica_kian_5l_display_digital_900w_ppe10_1572813033_f534_original.jpg",
       "link": "https://meli.la/32vQ5To",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "panela-de-pressao-eletrica-digital-6l-fmaxx-inox",
@@ -1052,7 +1091,8 @@
       "preco_antigo": 699,
       "imagem": "https://zepromo.com.br/api/site-images/314383026709717062925562171347989463548.jpg",
       "link": "https://meli.la/1WjNcce",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "panela-eletrica-de-pressao-4l-midea",
@@ -1063,7 +1103,8 @@
       "preco_antigo": 499,
       "imagem": "https://imgs.extra.com.br/1505122060/1xg.jpg",
       "link": "https://meli.la/2bKmBhG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "conjunto-panelas-antiaderente-10-pecas-teflon",
@@ -1074,7 +1115,8 @@
       "preco_antigo": 299,
       "imagem": "https://lapromotion.com.br/uploads/offers/a084283023ccc06f7d5e6021.webp",
       "link": "https://meli.la/14PqVTA",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "conjunto-panelas-8-pecas-ceramic-life-brinox",
@@ -1085,7 +1127,8 @@
       "preco_antigo": 1099,
       "imagem": "https://images.tcdn.com.br/img/img_prod/1179561/jogo_de_panelas_ceramic_life_brinox_magnolia_8_pecas_vermelho_39_1_b7e182d9bc0546ddc10d331ed05ddc95.jpg",
       "link": "https://meli.la/33Kbkyt",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jogo-de-panelas-3-pecas-aco-inox",
@@ -1096,7 +1139,8 @@
       "preco_antigo": 299.99,
       "imagem": "https://global.cdn.magazord.com.br/expresso10/img/2020/11/produto/20109/65920286-a.jpg?ims=fit-in/800x800/filters:fill(white)",
       "link": "https://meli.la/1WVJGcj",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "garrafa-termica-800ml-inox-com-canudo",
@@ -1107,7 +1151,8 @@
       "preco_antigo": 99.99,
       "imagem": "https://brindestar.com.br/wp-content/uploads/2026/09/Garrafa-Termica-800ml-24226d1-1758203247.jpg",
       "link": "https://meli.la/1YbS5WC",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "garrafa-termica-termolar-lumina-1l",
@@ -1118,7 +1163,8 @@
       "preco_antigo": null,
       "imagem": "https://gazin-marketplace.s3.amazonaws.com/midias/imagens/2020/11/garrafa-termica-termolar-lumina-1l-bomba-de-pressao-inox-142011240652.jpg",
       "link": "https://meli.la/2AaSuaj",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "garrafa-termica-quick-flip-stanley-710ml",
@@ -1129,7 +1175,8 @@
       "preco_antigo": 349,
       "imagem": "https://images.tcdn.com.br/img/img_prod/1337522/garrafa_termica_stanley_quickflip_710ml_203_1_90313c9f8aa87b34d28507d24c2f8f57.png",
       "link": "https://meli.la/2gNz4qX",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-secadora-britania-soft-bec07r-4-em-1",
@@ -1140,7 +1187,8 @@
       "preco_antigo": 139.9,
       "imagem": "https://www.meliuz.com.br/blog/wp-content/uploads/2023/03/11-1.jpg",
       "link": "https://meli.la/2uZ7jP5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-secadora-philco-pes19sg-bivolt",
@@ -1151,7 +1199,8 @@
       "preco_antigo": 193.48,
       "imagem": "https://imgs.pontofrio.com.br/55064178/1g.jpg",
       "link": "https://meli.la/1TaFgW1",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-secadora-britania-bec02pr-4-em-1",
@@ -1162,7 +1211,8 @@
       "preco_antigo": 139.9,
       "imagem": "https://qnswfcynouklfajkdpyu.supabase.co/storage/v1/object/sign/stores/88748b3c-7937-43d3-8065-5566feb8ba66/products/1790789291636-Captura-de-Tela-2026-09-30-a-s-14-27-20-produto.jpg?token=eyJraWQiOiI2OWQyY2IyMy0zOWYzLTQwMjQtOGU5NC0wNzNiOTMwMTM3ODIiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJzdG9yZXMvODg3NDhiM2MtNzkzNy00M2QzLTgwNjUtNTU2NmZlYjhiYTY2L3Byb2R1Y3RzLzE3OTA3ODkyOTE2MzYtQ2FwdHVyYS1kZS1UZWxhLTIwMjYtMDktMzAtYS1zLTE0LTI3LTIwLXByb2R1dG8uanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5MDc4OTI5MiwiZXhwIjoxODIyMzI1MjkyfQ.tKnyl_DbDHMoOLPRWQKo9Ag-RhlpW8i1tgSJlt72m1DKSRrVGtG1QBRStqHlvcoJ9-Rhhbi2okSdaT07KcvMUQ",
       "link": "https://meli.la/2R4B8EG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "perfume-idole-lancome-eau-de-parfum-100ml",
@@ -1173,7 +1223,8 @@
       "preco_antigo": 1209,
       "imagem": "https://media.falabella.com/falabellaCL/50118912_2/w=1200,h=1200,fit=cover",
       "link": "https://meli.la/1WuubKP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "perfume-arabe-sabah-al-ward-100ml",
@@ -1184,7 +1235,8 @@
       "preco_antigo": 209,
       "imagem": "https://www.blog-perfumes.pt/wp-content/uploads/2025/06/Screenshot_2-2.jpg",
       "link": "https://meli.la/1dGkkMd",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "perfume-club-de-nuit-intense-armaf-105ml",
@@ -1195,7 +1247,8 @@
       "preco_antigo": 319,
       "imagem": "https://img203.dreamshop.com.my/App_ClientFile/0ED1FEBB-62A8-4F9C-90FE-86AAC844204A/General/c4df043c-bd4c-4510-b78c-9540f306a839_l.png?v=1",
       "link": "https://meli.la/16QtbcN",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-mizuno-energy-5-corrida-masculino",
@@ -1206,7 +1259,8 @@
       "preco_antigo": 399.99,
       "imagem": "https://cdn.sportsshoes.com/product/M/MIZ5307/MIZ5307_1000_1.jpg",
       "link": "https://meli.la/19atWxr",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-nike-downshifter-14-masculino",
@@ -1217,7 +1271,8 @@
       "preco_antigo": 349.99,
       "imagem": "https://imgnike-a.akamaihd.net/1300x1300/097816IGA2.jpg",
       "link": "https://meli.la/1r3oPaE",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-casual-feminino-chunky",
@@ -1228,7 +1283,8 @@
       "preco_antigo": 229.99,
       "imagem": "https://images.tcdn.com.br/img/img_prod/770541/tenis_ramarim_casual_feminino_chunky_mocca_75886_1_c242e5cb29e415c2d64812a925bc1262.jpg",
       "link": "https://meli.la/2Sc5tYU",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-3-camisetas-algodao-sandrini",
@@ -1239,7 +1295,8 @@
       "preco_antigo": 95.72,
       "imagem": "https://static.dafiti.com.br/p/Sandrini-Kit-3-Camisetas-Algodao-Dia-Dia-Sandrini-Basica-Conforto-2788-77502741-1-product.jpg",
       "link": "https://meli.la/112QoLo",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "camisa-social-gola-padre-masculina-linho",
@@ -1250,7 +1307,8 @@
       "preco_antigo": 89.9,
       "imagem": "https://acdn-us.mitiendanube.com/stores/603/916/products/phiphi-camisa-de-linho-gola-padre-masculina-branca-02-frente-68d725982c76689a8b17948429153527-1024-1024.webp",
       "link": "https://meli.la/2hQPy5T",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "blusa-feminina-muscle-tee-algodao",
@@ -1261,7 +1319,8 @@
       "preco_antigo": 39.9,
       "imagem": "https://adaptive-images.uooucdn.com.br/ik-seo/tr:w-1100,h-1594,c-at_max,pr-true,q-90/a22498-ogxytngymd0/pv/ac/61/ef/aef1effe2bee2bf2f770ef1fbb/blusa-feminina-algodao-regata-muscle-tee-basica-large-6.jpg",
       "link": "https://meli.la/2bnVqq9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-aspirador-de-mesa-portatil-usb-recarregavel",
@@ -1272,7 +1331,8 @@
       "preco_antigo": 64.28,
       "imagem": "https://www.worten.pt/i/89e81ae62dbc8b45b51619f1b453fd4bd1400f50",
       "link": "https://s.click.aliexpress.com/e/_c3bMhMzR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-aspirador-de-mao-sem-fio-para-carro-recarregavel",
@@ -1283,7 +1343,8 @@
       "preco_antigo": 130.15,
       "imagem": "https://m.media-amazon.com/images/I/717Pc+in8xL.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3jl1iKp",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-umidificador-380ml-com-luz-colorida",
@@ -1294,7 +1355,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.shopify.com/s/files/1/0652/3132/3385/products/Sad954deb6d864be6ac4012cc1ba94fd4l.jpg?v=1656429363",
       "link": "https://s.click.aliexpress.com/e/_c3nBXGRT",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "difusor-de-oleo-essencial-e-umidificador-300ml-com-controle",
@@ -1305,7 +1367,8 @@
       "preco_antigo": 182.42,
       "imagem": "https://cdn.avaliado.com.br/media/p/difusor-aromatizador-eletrico-com-controle-remoto-300ml-cor-marrom-cla_6LZN3DJ.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3iowEo5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "luminaria-de-mesa-led-3-cabecas-ajustavel",
@@ -1316,7 +1379,8 @@
       "preco_antigo": 379.04,
       "imagem": "https://cdn.qukasoft.com/f/627248/cG96WmFtNG0vcUp3ZUdGckg4OG5icmdQYmNFPQ/p/shopytech-klipsli-led-masa-lambasi-usb-sarjli-3-kademeli-dokunmatik-goz-yormaz-isik-4000-mah--5984297-sw2000sh2000.webp",
       "link": "https://s.click.aliexpress.com/e/_c34SbZkv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "luminaria-cogumelo-touch-recarregavel-3-cores",
@@ -1327,7 +1391,8 @@
       "preco_antigo": 99.98,
       "imagem": "https://okadecor.com.br/cdn/shop/files/Sb10f7bdce1994c3f966a6622e34905593.webp?v=1794946245&width=416",
       "link": "https://s.click.aliexpress.com/e/_c32waBJn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-climatizador-recarregavel-900ml-3-velocidades",
@@ -1338,7 +1403,8 @@
       "preco_antigo": 454.15,
       "imagem": "https://m.media-amazon.com/images/I/51eWxJENaoL._AC_UL960_FMwebp_QL65_.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3Tt4Krb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-ventilador-de-mesa-portatil-recarregavel-5-velocidades",
@@ -1349,7 +1415,8 @@
       "preco_antigo": 283.18,
       "imagem": "https://i.etsystatic.com/63587943/r/il/6d0c97/8237211097/il_340x270.8237211097_2s5p.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3OiO3lF",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "copo-eletrico-portatil-usb-para-viagem",
@@ -1360,7 +1427,8 @@
       "preco_antigo": 172.88,
       "imagem": "https://down-my.img.susercontent.com/file/my-11134207-7r98r-lx3foruxr6289d@resize_w1200_nl",
       "link": "https://s.click.aliexpress.com/e/_c3Ih4FjJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-chaleira-eletrica-portatil-para-viagem",
@@ -1371,7 +1439,8 @@
       "preco_antigo": null,
       "imagem": "https://www.worten.pt/i/40bed108e495100e4974d3710241db7a0c5272a9",
       "link": "https://s.click.aliexpress.com/e/_c2vdMTbr",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-pilates-portatil-com-faixas-de-resistencia-e-anel",
@@ -1382,7 +1451,8 @@
       "preco_antigo": 279.99,
       "imagem": "https://nivostore.shop/cdn/shop/files/Super_kit_14_pzs_2.webp?v=1777609069&width=1100",
       "link": "https://s.click.aliexpress.com/e/_c3TALxjR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tapete-de-pilates-antiderrapante-multifuncional",
@@ -1393,7 +1463,8 @@
       "preco_antigo": 120.16,
       "imagem": "https://m.media-amazon.com/images/I/61ufwycy2WL._AC_UL960_FMwebp_QL65_.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3QM1git",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "top-esportivo-de-yoga-alta-sustentacao",
@@ -1404,7 +1475,8 @@
       "preco_antigo": 131.48,
       "imagem": "https://i5.walmartimages.com/asr/04018fdb-6040-4f44-94b8-ef625ba38cb6.5fd97936ed3d2cacc4cdb8aca369e58d.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c3QpgXYp",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jaqueta-esportiva-feminina-com-capuz",
@@ -1415,7 +1487,8 @@
       "preco_antigo": 189.4,
       "imagem": "https://cea.vtexassets.com/arquivos/ids/59335804/Foto-2.jpg?v=639092670343400000",
       "link": "https://s.click.aliexpress.com/e/_c3z3SpzT",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "calca-impermeavel-termica-feminina-para-pesca",
@@ -1426,7 +1499,8 @@
       "preco_antigo": 267.73,
       "imagem": "https://cdn.shopify.com/s/files/1/0779/5123/8429/files/calca-unissex-outdoor-nuoneko-vestuario-calcas-calcas-02-calca-unissex-outdoor-nuoneko-pescamping-792980.png?v=1721938835",
       "link": "https://s.click.aliexpress.com/e/_c4avS8k5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "macacao-de-pesca-masculino-impermeavel",
@@ -1437,7 +1511,8 @@
       "preco_antigo": 291.98,
       "imagem": "https://m.media-amazon.com/images/I/61Wu3TYuHTL.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3zwhuOp",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mochila-de-trilha-65l-impermeavel",
@@ -1448,7 +1523,8 @@
       "preco_antigo": 477.07,
       "imagem": "https://m.media-amazon.com/images/I/51SwE+C8+bL.jpg",
       "link": "https://s.click.aliexpress.com/e/_c2QqV1p3",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pochete-tatica",
@@ -1459,7 +1535,8 @@
       "preco_antigo": 60.03,
       "imagem": "https://www.worten.pt/i/316d5ed2127095330bf2bcc62b89a0d73e2d4f15",
       "link": "https://s.click.aliexpress.com/e/_c3bheY8V",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-chaves-de-precisao",
@@ -1470,7 +1547,8 @@
       "preco_antigo": 109.43,
       "imagem": "https://cdn.dropidigital.com.br/products/401858/prod_6aab700d558ba7.18825092.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4BkyRSH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "alicate-de-crimpar",
@@ -1481,7 +1559,8 @@
       "preco_antigo": 159.98,
       "imagem": "https://product-hub-prd.madeiramadeira.com.br/520911781/images/3f44a8de-ac2a-4fb4-800b-4452b46c48f3a94ee3df33e82b3b30aeb03f1f.png",
       "link": "https://s.click.aliexpress.com/e/_c37tBzYp",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-ferramentas-portatil-33-pecas",
@@ -1492,7 +1571,8 @@
       "preco_antigo": 181.83,
       "imagem": "https://consultaprodutos.com.br/assets/produtos-ml/7790774343214.webp",
       "link": "https://s.click.aliexpress.com/e/_c4sEZpMD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "compressor-de-ar-eletrico-para-pneu-de-carro",
@@ -1503,7 +1583,8 @@
       "preco_antigo": 376.57,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rena-m2v77k9ry2kp59",
       "link": "https://s.click.aliexpress.com/e/_c3AzmvgD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "compressor-portatil-sem-fio-para-pneu",
@@ -1514,7 +1595,8 @@
       "preco_antigo": 88.53,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rena-m2v77k9ry2kp59",
       "link": "https://s.click.aliexpress.com/e/_c4CAE6VR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "calibrador-digital-de-pneu",
@@ -1525,7 +1607,8 @@
       "preco_antigo": null,
       "imagem": "https://www.worten.pt/i/88a63fb5f774e3e67654f0861a0cb59f584d0d1e",
       "link": "https://s.click.aliexpress.com/e/_c2ISvMdf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-qcy-tws-bluetooth",
@@ -1536,7 +1619,8 @@
       "preco_antigo": null,
       "imagem": "https://product-hub-prd.madeiramadeira.com.br/219454765/images/506d8c4d-714b-42fb-b3d3-d9646a7a1c0620220805181446385463158.jpg",
       "link": "https://s.click.aliexpress.com/e/_c37TR1eN",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-znp-tws-bluetooth",
@@ -1547,7 +1631,8 @@
       "preco_antigo": 129.36,
       "imagem": "https://images.nexusapp.co/assets/3c/5c/f2/171701375.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3mkFxqd",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-lenovo-tws-bluetooth",
@@ -1558,7 +1643,8 @@
       "preco_antigo": null,
       "imagem": "https://myseller.com.br/wp-content/uploads/2023/03/31880825_1.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c2zxd6qD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-portatil-deep-bass-vermelha",
@@ -1569,7 +1655,8 @@
       "preco_antigo": 143.08,
       "imagem": "https://m.media-amazon.com/images/I/81vQy7WfipL.jpg",
       "link": "https://s.click.aliexpress.com/e/_c38B3ug5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-bluetooth-com-relogio-e-tela-led-rgb",
@@ -1580,7 +1667,8 @@
       "preco_antigo": 353.98,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m54dqyh12n5ee9",
       "link": "https://s.click.aliexpress.com/e/_c4C4xUkl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-bluetooth-rgb-com-relogio-despertador",
@@ -1591,7 +1679,8 @@
       "preco_antigo": 179.45,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98r-llmia7o44gybb4_tn.webp",
       "link": "https://s.click.aliexpress.com/e/_c2w5IYLL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "vestido-midi-plissado-manga-curta",
@@ -1602,7 +1691,8 @@
       "preco_antigo": null,
       "imagem": "https://www.netideals.com/cdn/shop/files/a0c521bc1c77a7db71c316cd83e4c5e3.jpg?v=1788232226&width=416",
       "link": "https://s.shopee.com.br/40j3em2mbW",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "vestido-feminino-longo-elegante-saia-tres-marias",
@@ -1613,7 +1703,8 @@
       "preco_antigo": null,
       "imagem": "https://images.tcdn.com.br/img/img_prod/1480630/vestido_3_marias_tam_38_cor_preto_1_20260405120618_1a04799b9b89.jpeg",
       "link": "https://s.shopee.com.br/4B2Tr5xHB6",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-2-blusas-bicolor-manga-curta-feminina",
@@ -1624,7 +1715,8 @@
       "preco_antigo": 49.98,
       "imagem": "https://s3-sa-east-1.amazonaws.com/paralelo21.img/untyped/7759/11.webp",
       "link": "https://s.shopee.com.br/5VXrRYEGea",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "corset-floral-vintage-top-espartilho",
@@ -1635,7 +1727,8 @@
       "preco_antigo": 85.0,
       "imagem": "https://www.ss-69.com/cdn/shop/files/Sd469e408f75e4930bb891678a36e937ay.webp?v=1794392769&width=3840",
       "link": "https://s.shopee.com.br/50baqdbgk7",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "conjunto-camisola-seda-5-pecas-pijama-cetim",
@@ -1646,7 +1739,8 @@
       "preco_antigo": 165.68,
       "imagem": "https://cdn.pddmoonstatic.com/uploads/162096/cart/resources/20251216/8B53B43D-47A0-3C74-76E6-62CBEC2773AB.jpg",
       "link": "https://s.shopee.com.br/7VIvpEkBMm",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "vestido-midi-suplex-alca-regulavel",
@@ -1657,7 +1751,8 @@
       "preco_antigo": 120.43,
       "imagem": "https://cdn.dooca.store/156761/products/5bcbf5ff-f50e-41bf-8cd6-2737f634af72.jpeg?v=1740170145",
       "link": "https://s.shopee.com.br/5LERFG9cJw",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "conjunto-cropped-e-short-saia-feminino",
@@ -1668,7 +1763,8 @@
       "preco_antigo": 66.33,
       "imagem": "https://cdn.awsli.com.br/2500x2500/403/403155/produto/398853589/produto-1755259776689f2380aad24-7syaymim15.jpg",
       "link": "https://s.shopee.com.br/9Kka0cYOoq",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-2-calcas-legging-academia-e-short-fitness",
@@ -1679,7 +1775,8 @@
       "preco_antigo": 129.8,
       "imagem": "https://imgs.casasbahia.com.br/1526488067/1xg.jpg?imwidth=500",
       "link": "https://s.shopee.com.br/3B9wfMyBdA",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "short-academia-feminino-cintura-alta",
@@ -1690,7 +1787,8 @@
       "preco_antigo": null,
       "imagem": "https://assets.sistemawbuy.com.br/arquivos/83e056f0bbd0e1721c97ddc1ca0c37a6/produtos/6a792c5cd3c26/preto_short-elastra_01-6a8bafea82871.jpg",
       "link": "https://s.shopee.com.br/8Ks2orwBYD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-2-bermudas-academia-masculina-com-ziper",
@@ -1701,7 +1799,8 @@
       "preco_antigo": 53.9,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lzz7hdvqqce962",
       "link": "https://s.shopee.com.br/qm1t5fvJa",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-2-bermudas-academia-2-em-1-fitness",
@@ -1712,7 +1811,8 @@
       "preco_antigo": 156.09,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lqksilrzw5rbb5",
       "link": "https://s.shopee.com.br/5VXrRfkZNZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "shorts-bermuda-2-em-1-academia-dry-fit",
@@ -1723,7 +1823,8 @@
       "preco_antigo": 49.82,
       "imagem": "https://galvstore4.com.br/wp-content/uploads/2025/09/Capa-Bermuda-Dry-Fit-Com-Forro-Termico-Bolso-Lateral.png",
       "link": "https://s.shopee.com.br/30qWT5BGzR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "short-academia-feminino-com-bolso-corrida-ciclismo",
@@ -1734,7 +1835,8 @@
       "preco_antigo": 49.98,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7qukw-lilzaoctgywgce",
       "link": "https://s.shopee.com.br/1W1igKYvRf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-shorts-academia-feminino-yoga-ciclismo",
@@ -1745,7 +1847,8 @@
       "preco_antigo": 111.56,
       "imagem": "https://jbfit.com.br/cdn/shop/files/br-11134207-820lp-moqursbhf4zp56.webp?v=1784578146&width=3840",
       "link": "https://s.shopee.com.br/2qX6GmpqfD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "calca-legging-esporte-com-bolso-fitness-yoga",
@@ -1756,7 +1859,8 @@
       "preco_antigo": null,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-8262p-mjrozlhmzgg48e",
       "link": "https://s.shopee.com.br/40j3ew34g1",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "short-masculino-dry-fit-compressao-2-em-1-corrida",
@@ -1767,7 +1871,8 @@
       "preco_antigo": 49.9,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lvtk08jw1qeed6",
       "link": "https://s.shopee.com.br/8AYccb8nYm",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-2-shorts-masculino-esporte-futebol-dryfit",
@@ -1778,7 +1883,8 @@
       "preco_antigo": 49.94,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lqksilrzw5rbb5",
       "link": "https://s.shopee.com.br/4LLu3YfKn9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "creme-redutor-de-medidas-200g",
@@ -1789,7 +1895,8 @@
       "preco_antigo": 117.0,
       "imagem": "https://d16w7cuzwgzfcy.cloudfront.net/Custom/Content/Products/17/33/173347_hidrabene-gel-creme-redutor-de-medidas-e-celulite-200gr-p558374_z4_639036430080157744.webp",
       "link": "https://s.shopee.com.br/1W1igEswrL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "conjunto-canetas-para-unhas-ponta-dupla-flores-3d",
@@ -1800,7 +1907,8 @@
       "preco_antigo": 61.06,
       "imagem": "https://www.livarostore.net/cdn/shop/files/1783502848397-4qtmchogfg.webp?v=1783502972&width=1000",
       "link": "https://s.shopee.com.br/7KzVcxoL8p",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "linha-muse-ciclo-essencias",
@@ -1811,7 +1919,8 @@
       "preco_antigo": 84.69,
       "imagem": "https://ciclocosmeticos.com.br/cdn/shop/files/7.jpg?v=1788371723&width=1500",
       "link": "https://s.shopee.com.br/A00GnrvvP4",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "base-bb-cream-cogumelo-almofada-de-ar",
@@ -1822,7 +1931,8 @@
       "preco_antigo": 69.3,
       "imagem": "https://img.joomcdn.net/faf0d6dc23ad7d6ef95c17abdef353e01c991e6c_original.jpeg",
       "link": "https://s.shopee.com.br/1W1igFsXnf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mascara-tonalizante-capilar-colorante",
@@ -1833,7 +1943,8 @@
       "preco_antigo": 80.87,
       "imagem": "https://product-data.raiadrogasil.io/images/10855460.webp",
       "link": "https://s.shopee.com.br/LplI7Idlg",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-6-po-cromo-brilhante-para-unhas",
@@ -1844,7 +1955,8 @@
       "preco_antigo": 122.67,
       "imagem": "https://img.joomprocdn.net/d1/8v/3eqwjdygvxdx1ss71ekq2dkpptju_original.webp",
       "link": "https://s.shopee.com.br/6L6yR9IHLA",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-2-body-splash-deleite-200ml",
@@ -1855,7 +1967,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.dooca.store/157871/products/kit-deleite_495x495+fill_ffffff+crop_center.png?v=1728666597&amp;webp=0",
       "link": "https://s.shopee.com.br/6VQOdSYlIY",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lip-gloss-3d-glitter-brilho-labial",
@@ -1866,7 +1979,8 @@
       "preco_antigo": 174.92,
       "imagem": "https://venlume.com.br/_next/image?url=https%3A%2F%2Fdown-br.img.susercontent.com%2Ffile%2Fbr-11134207-7r98o-lqdy36lixvz32c&w=3840&q=78",
       "link": "https://s.shopee.com.br/3B9wfL3X1u",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cilios-posticos-naturais-6-pares",
@@ -1877,7 +1991,8 @@
       "preco_antigo": 19.98,
       "imagem": "https://hanaes.com/cdn/shop/products/O1CN01C4Gd2w1lykfRjWrxN__2063644888.jpg?v=1646299823&width=3840",
       "link": "https://s.shopee.com.br/8VBT190LVu",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "adesivos-de-unhas-metalicos-dourado-e-prata",
@@ -1888,7 +2003,8 @@
       "preco_antigo": 50.0,
       "imagem": "https://img.kwcdn.com/product/fancy/6db2c23a-2049-4b90-90ac-cf49da939fc2.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp",
       "link": "https://s.shopee.com.br/5LERFKYOqv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tablet-samsung-galaxy-tab-a11-8-7-android-64gb-4gb-ram",
@@ -1899,7 +2015,8 @@
       "preco_antigo": null,
       "imagem": "https://gadgetcentral.co.ke/wp-content/uploads/2026/12/Samsung-Galaxy-Tab-A11-4GB-RAM-64GB-Storage.jpg",
       "link": "https://meli.la/1F7QM2G",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pc-completo-intel-i5-16gb-ram-ssd-240gb-monitor-19",
@@ -1910,7 +2027,8 @@
       "preco_antigo": null,
       "imagem": "https://img.terabyteshop.com.br/produto/g/pc-gamer-soldier-intel-core-i5-amd-radeon-rx-550-16gb-ddr3-2x8gb-ssd-240gb-monitor-19-pol-combo-teclado-e-mouse_278927.jpg",
       "link": "https://meli.la/32LPKSV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "notebook-acer-aspire-go-15-intel-core-i5-ssd-256gb-8gb-ram",
@@ -1921,7 +2039,8 @@
       "preco_antigo": 5999,
       "imagem": "https://boletando.com/wp-content/uploads/2025/11/notebook-acer-aspire-go-15-i5-13420h-8gb-ram-256gb-ssd-156-fhd-led-tn-win-11-ag15-71p-5939-1763403194595-1024x748.webp",
       "link": "https://meli.la/1FbrVZP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "projetor-smart-portatil-full-hd-android-wi-fi-bluetooth",
@@ -1932,7 +2051,8 @@
       "preco_antigo": 419.9,
       "imagem": "https://dcdn-us.mitiendanube.com/stores/008/086/077/products/41jiemlhzul-9a60120187af27406317869949521882-1024-1024.jpg",
       "link": "https://meli.la/2MDDF8j",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "impressora-3d-easythreed-x1-fdm",
@@ -1943,7 +2063,8 @@
       "preco_antigo": null,
       "imagem": "https://m.media-amazon.com/images/I/61eG+4pOWHL._AC_SL1500_.jpg",
       "link": "https://meli.la/2SNWSWs",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cabo-adaptador-displayport-para-hdmi-4k-1-8m",
@@ -1954,7 +2075,8 @@
       "preco_antigo": 49.99,
       "imagem": "https://dcdn-us.mitiendanube.com/stores/004/462/099/products/cable-display-port-a-hdmi-1-8-m-f603efbfcc673a540417217958084237-1024-1024.webp",
       "link": "https://meli.la/1HdhDdZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "monitor-led-19-brazil-pc-hdmi-vga",
@@ -1965,7 +2087,8 @@
       "preco_antigo": 339,
       "imagem": "https://img.terabyteshop.com.br/produto/g/monitor-brazil-pc-19-pol-led-60hz-hdmivga-vesa-com-inclinacao-bpc-19we02-b_148283.jpg",
       "link": "https://meli.la/1ZxUhN2",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mouse-gamer-attack-shark-x11-22000-dpi-bluetooth",
@@ -1976,7 +2099,8 @@
       "preco_antigo": 329,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbiquy2vrkag51",
       "link": "https://meli.la/2WZo16a",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "starlink-mini-internet-via-satelite-wi-fi-6",
@@ -1987,7 +2111,8 @@
       "preco_antigo": 799,
       "imagem": "https://ofertastech.com.br/wp-content/uploads/2026/07/D_NQ_NP_2X_607302-MLA110946584985_042026-F.webp",
       "link": "https://meli.la/2VeFMZv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "power-bank-pocket-5000mah-portatil",
@@ -1998,7 +2123,8 @@
       "preco_antigo": 120,
       "imagem": "https://i2go.fbitsstatic.net/img/p/carregador-portatil-power-bank-pocket-i2go-5000mah-lightning-90622/277112-9.jpg?w=800&h=800&v=202610231715",
       "link": "https://meli.la/2fHfZv8",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "headset-gamer-led-com-microfone-pc",
@@ -2009,7 +2135,8 @@
       "preco_antigo": 159,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lsmz7t3ywj0b0e",
       "link": "https://meli.la/1hqbjHf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "console-portatil-de-videogame-x7",
@@ -2020,7 +2147,8 @@
       "preco_antigo": null,
       "imagem": "https://i5.walmartimages.com/asr/94fbe7b2-e52a-484e-8484-fb1a87ae8125.9fa44c0cd5f2ce3ff1cd02d802637dac.jpeg",
       "link": "https://meli.la/1qoxR7x",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "console-xbox-series-s-512gb-branco",
@@ -2031,7 +2159,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.awsli.com.br/800x800/775/775875/produto/84797581/32c76737f1.jpg",
       "link": "https://meli.la/1tUV22u",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "case-nintendo-switch-oled-com-pelicula-de-vidro",
@@ -2042,7 +2171,8 @@
       "preco_antigo": null,
       "imagem": "https://images0.kabum.com.br/produtos/fotos/sync_mirakl/568750/Case-Nintendo-Switch-Oled-Azul-4-Grips-Pel-cula-Vidro_1713824596_gg.jpg",
       "link": "https://meli.la/2rS79JV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "console-nintendo-switch-neon-mario-wonder",
@@ -2053,7 +2183,8 @@
       "preco_antigo": 2899,
       "imagem": "https://backoffice.max.com.gt/media/catalog/product/H/R/HRDSKAB1C_1_15042026144626_1.jpg",
       "link": "https://meli.la/1196mYS",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-dualsense-ps5-galactic-purple",
@@ -2064,7 +2195,8 @@
       "preco_antigo": 698.99,
       "imagem": "https://catalog.livelo.com.br/KBM%2FPRD5248026%2FSKU6645797%2FLARGE%2F1588449475%2FControle-Sem-Fio-Sony-DualSense-PlayStation-5-Bluetooth-Galactic-Purple--CFIZCT1W.jpg",
       "link": "https://meli.la/1zdk4eo",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "headset-gamer-havit-fuxi-h3-bluetooth-7-1",
@@ -2075,7 +2207,8 @@
       "preco_antigo": 219,
       "imagem": "https://media.falabella.com/falabellaPE/131983981_05/w=1500,h=1500,fit=cover",
       "link": "https://meli.la/1tF7FsG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "headset-gamer-redragon-zeus-lite",
@@ -2086,7 +2219,8 @@
       "preco_antigo": 209,
       "imagem": "https://img.terabyteshop.com.br/produto/g/headset-gamer-redragon-zeus-lite-p3-drivers-de-53mm-microfone-destacavel-black-h510-lt_241839.jpg",
       "link": "https://meli.la/2saqHLH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "nintendo-switch-2-bundle-ea-sports-fc-27",
@@ -2097,7 +2231,8 @@
       "preco_antigo": 4699,
       "imagem": "https://m.media-amazon.com/images/I/61aJsKTHQoL._AC_UL320_.jpg",
       "link": "https://meli.la/241GXae",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-jbl-partybox-encore-2-100w",
@@ -2108,7 +2243,8 @@
       "preco_antigo": 2699,
       "imagem": "https://dam.elcorteingles.es/producto/www-001011445206383-12.jpg",
       "link": "https://meli.la/2hgYTYj",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-inteligente-comando-de-voz-bluetooth",
@@ -2119,7 +2255,8 @@
       "preco_antigo": null,
       "imagem": "https://bandbrindes.com.br/imagem/caixa-de-som-portatil-com-microfone-em-abs-100-reciclado-personalizada-bnd97176-pa7891-5.webp",
       "link": "https://meli.la/1m2yyWR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-inteligente-portatil-sem-fio",
@@ -2130,7 +2267,8 @@
       "preco_antigo": 129.9,
       "imagem": "https://bandbrindes.com.br/imagem/caixa-de-som-portatil-com-microfone-em-abs-100-reciclado-personalizada-bnd97176-pa7891-5.webp",
       "link": "https://meli.la/1fx8pq3",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-led-portatil-usb-com-microfone-sem-fio",
@@ -2141,7 +2279,8 @@
       "preco_antigo": 889.97,
       "imagem": "https://product-hub-prd.madeiramadeira.com.br/701218791/images/121b03d3-5abc-42bb-bf6b-8ea3547cb7e4f049771136d68a91901cf8e180.jpg",
       "link": "https://meli.la/1mciM1d",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-bluetooth-tws-esportivo-com-gancho",
@@ -2152,7 +2291,8 @@
       "preco_antigo": 94.9,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-22110-akwbxswkf8jv71",
       "link": "https://meli.la/1aNeyFa",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "speaker-philco-connection-bluetooth-50w",
@@ -2163,7 +2303,8 @@
       "preco_antigo": 299,
       "imagem": "https://carrefourbr.vtexassets.com/arquivos/ids/214931277-848-848/image-0.jpg?v=639149910568430000",
       "link": "https://meli.la/2JP8fBf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-jbl-boombox-4-preta",
@@ -2174,7 +2315,8 @@
       "preco_antigo": 3099,
       "imagem": "https://testeipravoce.com.br/wp-content/uploads/2026/01/D_NQ_NP_2X_673676-MLA89829711846_082025-F.webp",
       "link": "https://meli.la/1RAFFgA",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-sem-fio-bluetooth-5-1-cancelamento-de-ruido",
@@ -2185,7 +2327,8 @@
       "preco_antigo": 258,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1046714/xlarge/Fone-De-Ouvido-Bluetooth-5-1-Tws-Premium-Wireless-Com-Luz-LED-Som-Hi-fi-Est-reo-Cancelamento-De-Ru-do-Toque-Inteligente-Bateria-Longa-Microfone_1780662229.jpg",
       "link": "https://meli.la/12BBP1k",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-de-som-jbl-go-5-azul-bluetooth",
@@ -2196,7 +2339,8 @@
       "preco_antigo": 359,
       "imagem": "https://precosnoparaguai.s3.amazonaws.com/product_images/55e52d70-47f8-4294-ab5b-dbe132c22a2f.png",
       "link": "https://meli.la/1gawo3L",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "toalha-de-banho-grande-70x140cm-bordada",
@@ -2207,7 +2351,8 @@
       "preco_antigo": null,
       "imagem": "https://atacahub.com/ata/img/79655e05-5b1a-4eda-2223-788adea8e500",
       "link": "https://s.click.aliexpress.com/e/_c3QyXeNJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "isqueiro-eletronico-usb-recarregavel-para-velas",
@@ -2218,7 +2363,8 @@
       "preco_antigo": null,
       "imagem": "https://s.alicdn.com/@sc04/kf/H5f9891f906ad4a2a8d683381bda788855.jpg",
       "link": "https://s.click.aliexpress.com/e/_c359EBEH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-4-pratos-plasticos-23-5cm-coloridos",
@@ -2229,7 +2375,8 @@
       "preco_antigo": null,
       "imagem": "https://i1.adis.ws/i/jpl/bl_702248_z?w=1200&h=630",
       "link": "https://s.click.aliexpress.com/e/_c33TEm8z",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-3-tapetes-de-banheiro-antiderrapante-3d",
@@ -2240,7 +2387,8 @@
       "preco_antigo": null,
       "imagem": "https://viorenna.com/cdn/shop/files/kit-3-tapetes-banheiro-veludo-antiderrapante-capa-heroi.jpg?v=1797697263&width=850",
       "link": "https://s.click.aliexpress.com/e/_c4CJ5Sih",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mop-flat-de-limpeza-com-2-refis",
@@ -2251,7 +2399,8 @@
       "preco_antigo": null,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lxb5edtezkxr87",
       "link": "https://s.click.aliexpress.com/e/_c3TS65eV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "balanca-digital-portatil-50kg-para-malas",
@@ -2262,7 +2411,8 @@
       "preco_antigo": null,
       "imagem": "https://www.worten.pt/i/34c0d8513c9dee6d3714b5763611c0ddc066b807",
       "link": "https://s.click.aliexpress.com/e/_c39wROC9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-10-panos-de-prato-algodao-45x65cm",
@@ -2273,7 +2423,8 @@
       "preco_antigo": null,
       "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/14/2e/1781369074a8eb0309aaeae31f0d7ca2a0a196cb9c_thumbnail_900x.webp",
       "link": "https://s.click.aliexpress.com/e/_c40PuzPJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "processador-manual-de-alimentos-500ml-3-laminas",
@@ -2284,7 +2435,8 @@
       "preco_antigo": null,
       "imagem": "https://www.lojaogideao.com.br/wp-content/uploads/2026/10/532e619a636485f78111b412f44ba8f3.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3BVTU5P",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "organizador-de-guarda-roupa-dobravel-com-divisorias",
@@ -2295,7 +2447,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.shopify.com/s/files/1/0013/2802/1592/files/planet-gates-1pc-jeans-drawer-organizer-foldable-storage-box-fabric-wardrobe-organiser-clothes-storage-organizer-drawer-dividers-for-pants-shirts-blanket-home-storage-home-decor-space_bc7e8005-be36-44ea-ad93-1bb5cd621d09_250x@2x.jpg?v=1714733165",
       "link": "https://s.click.aliexpress.com/e/_c4OQVoX3",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "regata-feminina-canelada-alcas-finas-com-bojo",
@@ -2306,7 +2459,8 @@
       "preco_antigo": null,
       "imagem": "https://ciclochic.com.br/uploads/4286_Regata_Al_a_Canelada_1787604710_3.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4EZh6U5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "macacao-fitness-feminino-curto",
@@ -2317,7 +2471,8 @@
       "preco_antigo": null,
       "imagem": "https://down-br.img.susercontent.com/file/28079d11e3562e3e5822aa18dfde7f26",
       "link": "https://s.click.aliexpress.com/e/_c4S1wEgH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "body-modelador-com-bojo-removivel",
@@ -2328,7 +2483,8 @@
       "preco_antigo": null,
       "imagem": "https://www.fittclub.com.br/cdn/shop/files/ok_1_ab0799b9-515a-4ecb-94e4-99718c7ff801.png?v=1785587500&width=1200",
       "link": "https://s.click.aliexpress.com/e/_c4MUqrl7",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "short-modelador-feminino-cintura-alta",
@@ -2339,7 +2495,8 @@
       "preco_antigo": null,
       "imagem": "https://dam.elcorteingles.es/producto/por-3610863292862-00.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3H1Tzcv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "calca-ice-masculina-leve-e-respiravel",
@@ -2350,7 +2507,8 @@
       "preco_antigo": null,
       "imagem": "https://www.hotboluo.com/_next/image?url=https%3A%2F%2Fhotboruo.oss-cn-beijing.aliyuncs.com%2Fproducts%2F1688%2F1003427222162%2F9dcc29a0-478f-4d67-89a3-2e27741512c6.jpg&w=1080&q=75",
       "link": "https://s.click.aliexpress.com/e/_c3I6X6ah",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "shorts-masculino-secagem-rapida",
@@ -2361,7 +2519,8 @@
       "preco_antigo": null,
       "imagem": "https://www.costa-rio.com/cdn/shop/files/CalebMen_sQuickDryBeachShorts1.jpg?v=1789618670&width=1000",
       "link": "https://s.click.aliexpress.com/e/_c4lQR0ZB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "colete-redutor-sauna-masculino",
@@ -2372,7 +2531,8 @@
       "preco_antigo": null,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7qukw-lialeujsm9hbf4",
       "link": "https://s.click.aliexpress.com/e/_c3TpqVjn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "camisa-xadrez-masculina-manga-longa",
@@ -2383,7 +2543,8 @@
       "preco_antigo": null,
       "imagem": "https://davyjones.com.br/wp-content/uploads/2023/03/2702-camisa-xadrez-vinho-manga-longa-2-1400x1786.jpg.avif",
       "link": "https://s.click.aliexpress.com/e/_c4BvMVuD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "bermuda-cargo-masculina",
@@ -2394,7 +2555,8 @@
       "preco_antigo": null,
       "imagem": "https://storage.moovin.store/main/9aa7de6f-1647-468e-8b44-cac393fc8625/b6a88da1-f437-4e6f-b351-27309bd3cdc2-1p29660-0.jpg?v=1786739440",
       "link": "https://s.click.aliexpress.com/e/_c4BiWjFJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lixador-eletrico-de-pes-recarregavel-360",
@@ -2405,7 +2567,8 @@
       "preco_antigo": null,
       "imagem": "https://clubedoprecinho.com.br/static/uploads/e8ef52889da142b69ff30e935c999181.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3f0CRkv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-capas-de-unha-8-pecas",
@@ -2416,7 +2579,8 @@
       "preco_antigo": null,
       "imagem": "https://u-mercari-images.mercdn.net/photos/m42241787988_1.jpg?width=1280&quality=75&_=1772120379",
       "link": "https://s.click.aliexpress.com/e/_c3gBqf4Z",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-manicure-aco-inox-16-pecas-com-estojo",
@@ -2427,7 +2591,8 @@
       "preco_antigo": null,
       "imagem": "https://m.media-amazon.com/images/I/61cYUJJ+rlL._UL901_.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3JHF6lr",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lixador-de-unhas-eletrico-5-em-1-recarregavel",
@@ -2438,7 +2603,8 @@
       "preco_antigo": null,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7reol-m2keaeydezpyf8",
       "link": "https://s.click.aliexpress.com/e/_c3FFJ0vr",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-manicure-portatil-com-estojo-de-couro",
@@ -2449,7 +2615,8 @@
       "preco_antigo": null,
       "imagem": "https://shopsouthb.com/cdn/shop/collections/FlawlessMani-PediSetinBrown3_1296x.jpg?v=1731073410",
       "link": "https://s.click.aliexpress.com/e/_c2INF65B",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caneta-depiladora-de-sobrancelha-eletrica-usb",
@@ -2460,7 +2627,8 @@
       "preco_antigo": null,
       "imagem": "https://lojamorela.com/cdn/shop/files/caneta-aparadora-sobrancelha-recarregavel-loja-morela.webp?v=1772493451&width=1500",
       "link": "https://s.click.aliexpress.com/e/_c2JV7fC9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "suporte-giratorio-para-pinceis-de-maquiagem",
@@ -2471,7 +2639,8 @@
       "preco_antigo": null,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lswqz78pcm4t92",
       "link": "https://s.click.aliexpress.com/e/_c4VZ6RIl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lixador-de-pes-eletrico-removedor-de-calos",
@@ -2482,7 +2651,8 @@
       "preco_antigo": null,
       "imagem": "https://clubedoprecinho.com.br/static/uploads/e8ef52889da142b69ff30e935c999181.jpg",
       "link": "https://s.click.aliexpress.com/e/_c43KjT1F",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "corretor-de-postura-ajustavel-unissex",
@@ -2493,7 +2663,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.shopify.com/s/files/1/0662/3028/8465/files/D_NQ_NP_2X_930288-MLA92431177761_092025-F.webp?v=1776468748",
       "link": "https://s.click.aliexpress.com/e/_c4njT2vf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fio-dental-haste-200-unidades",
@@ -2504,7 +2675,8 @@
       "preco_antigo": null,
       "imagem": "https://brupa.com.br/wp-content/uploads/2026/05/brupa_58200644674.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3fitu1X",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-6-pontas-bits-magneticas-philips-para-chaves-eletricas",
@@ -2515,7 +2687,8 @@
       "preco_antigo": 97.32,
       "imagem": "https://uniqbuy.in/cdn/shop/products/73024784_2_image_1600x.jpg?v=1699257105",
       "link": "https://s.shopee.com.br/4B2Trvp3cw",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-chave-magnetica-precisao-24-pecas-celular-pc",
@@ -2526,7 +2699,8 @@
       "preco_antigo": 25.0,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-manl1o7wynbjd1",
       "link": "https://s.shopee.com.br/4fykSrE28i",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "adaptador-furadeira-para-serra-tico-tico",
@@ -2537,7 +2711,8 @@
       "preco_antigo": 43.27,
       "imagem": "https://product-hub-prd.madeiramadeira.com.br/772104112/images/42602eec-b49f-4b24-b390-45159cf11e21e39a74def6eefb17441417608.webp",
       "link": "https://s.shopee.com.br/115S67jSBa",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-alicates-corte-universal-bico-eletricista",
@@ -2548,7 +2723,8 @@
       "preco_antigo": 85.68,
       "imagem": "https://cdn.awsli.com.br/2264/2264565/produto/401616776/c82e2bb384853e571993eb5c26408927-kmay94hi4m.jpg",
       "link": "https://s.shopee.com.br/8Ks2pbdbTm",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jogo-soquetes-46-pecas-parafusadeira-com-maleta",
@@ -2559,7 +2735,8 @@
       "preco_antigo": 88.59,
       "imagem": "https://down-br.img.susercontent.com/file/cn-11134207-7ras8-m975b0eqqnjm6b",
       "link": "https://s.shopee.com.br/115S68N3Eo",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "carregador-celular-carro-retratil-4-em-1-120w",
@@ -2570,7 +2747,8 @@
       "preco_antigo": 153.3,
       "imagem": "https://goldenshield.in/cdn/shop/files/goldenshieldcarcharger_6.jpg?v=1764232395&width=1400",
       "link": "https://s.shopee.com.br/9Kka1TmFyE",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "suporte-celular-carro-magnetico-360",
@@ -2581,7 +2759,8 @@
       "preco_antigo": 47.33,
       "imagem": "https://m.media-amazon.com/images/I/616TLKN2noL.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_QL100_.jpg",
       "link": "https://s.shopee.com.br/3B9wg9VjPR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "aspirador-portatil-carro-sem-fio-usb",
@@ -2592,7 +2771,8 @@
       "preco_antigo": 59.5,
       "imagem": "https://assets.mycartpanda.com/inovatta/webp/Z7V9zW5yUr9xcqKbhF0VcvzdUsx3EsLoMdBGvzRI.webp",
       "link": "https://s.shopee.com.br/6AnYFgb1Yn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-compressor-ar-portatil-digital-pneu",
@@ -2603,7 +2783,8 @@
       "preco_antigo": 158.6,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7reo5-m2v738shh1nr88",
       "link": "https://s.shopee.com.br/4LLu4KqoNL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "suporte-celular-moto-bicicleta-a-prova-d-agua",
@@ -2614,7 +2795,8 @@
       "preco_antigo": 69.58,
       "imagem": "https://img-edg.joomcdn.net/47cc7c7cf295940393d04de8984691a005eedd03_original.jpeg",
       "link": "https://s.shopee.com.br/9V40Dqb8e9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "parafusadeira-eletrica-sem-fio-48-pecas-maleta",
@@ -2625,7 +2807,8 @@
       "preco_antigo": 81.23,
       "imagem": "http://alamedas.shop/cdn/shop/files/ChatGPTImage13dejul.de2026_14_01_26_1200x1200.png?v=1783965851",
       "link": "https://s.shopee.com.br/2VuFszwz1s",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "capa-banco-carro-tecido-conjunto-universal",
@@ -2636,7 +2819,8 @@
       "preco_antigo": 130.22,
       "imagem": "http://www.rogroup.ro/userfiles/66b78b57-3203-4b9e-949c-6f80829897d0/products/13483780_big.jpg",
       "link": "https://s.shopee.com.br/80FCR7XF11",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-luva-motoqueiro-e-touca-balaclava",
@@ -2647,7 +2831,8 @@
       "preco_antigo": 80.83,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9uiyct2jl15be",
       "link": "https://s.shopee.com.br/6q3F2zWSzJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-20-aromatizantes-veiculares-cheirinho-carro",
@@ -2658,7 +2843,8 @@
       "preco_antigo": 49.48,
       "imagem": "https://i5.walmartimages.com/asr/43f61f60-7f06-406e-9e42-1c3878f543d5.170fc383649c14dc73ec771671d0b6fe.jpeg",
       "link": "https://s.shopee.com.br/3g6DHBe3tP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "nivel-laser-profissional-com-trena-2-5m",
@@ -2669,7 +2855,8 @@
       "preco_antigo": 69.21,
       "imagem": "https://www.yepii.com.br/imagens/mp/F54B5502-C580-4AF1-B920-BCA94A080FBE/produtos/big/328992.jpg?v20260824161959",
       "link": "https://s.shopee.com.br/4B2Ts7SbxU",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "par-halteres-sextavados-emborrachados-academia",
@@ -2680,7 +2867,8 @@
       "preco_antigo": 211.9,
       "imagem": "https://images.tcdn.com.br/img/img_prod/664262/par_de_halteres_dumbbell_sextavado_hexagonal_borracha_7kg_417_1_20210104100820.jpg",
       "link": "https://s.shopee.com.br/3g6DHDLixd",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "corda-de-pular-profissional-rolamento-ajustavel",
@@ -2691,7 +2879,8 @@
       "preco_antigo": 29.77,
       "imagem": "https://m.media-amazon.com/images/I/61KUc2rf1IL._SL1500_.jpg",
       "link": "https://s.shopee.com.br/8Ks2pnz9dZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pochete-corrida-impermeavel-porta-celular",
@@ -2702,7 +2891,8 @@
       "preco_antigo": 49.5,
       "imagem": "https://m.media-amazon.com/images/I/61T7FiO3XKL._AC_UL960_FMwebp_QL65_.jpg",
       "link": "https://s.shopee.com.br/1W1ihGc24r",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "garrafa-termica-inox-750ml-esportiva-academia",
@@ -2713,7 +2903,8 @@
       "preco_antigo": 99.59,
       "imagem": "https://cdn.xbzbrindes.com.br/img/produtos/3/Garrafa-Termica-Inox-750ml-13831-1639759511.jpg",
       "link": "https://s.shopee.com.br/1W1ihH2MW1",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-farol-bike-led-recarregavel-e-luz-traseira",
@@ -2724,7 +2915,8 @@
       "preco_antigo": 39.02,
       "imagem": "https://m.media-amazon.com/images/I/61mvnRyY3pL._AC_SL1200_.jpg",
       "link": "https://s.shopee.com.br/qm1u4UpGE",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "extensor-elastico-treino-musculacao-com-alca",
@@ -2735,7 +2927,8 @@
       "preco_antigo": 60.0,
       "imagem": "https://m.media-amazon.com/images/I/613ghaoEc6L._AC_SL1208_.jpg",
       "link": "https://s.shopee.com.br/2qX6HlITeu",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "bola-pilates-yoga-mini-25cm-overball",
@@ -2746,7 +2939,8 @@
       "preco_antigo": 23.76,
       "imagem": "https://down-br.img.susercontent.com/file/b6d6116c77ccac099950a16fe783057f",
       "link": "https://s.shopee.com.br/7fcM2eM0TZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "colchonete-academia-eva-yoga-pilates",
@@ -2757,7 +2951,8 @@
       "preco_antigo": 30.85,
       "imagem": "https://down-br.img.susercontent.com/file/2e0c668da415ca9e75833437d4e3f7b7",
       "link": "https://s.shopee.com.br/4VfKGqcC9P",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "bola-futebol-de-campo-umbro-tracer",
@@ -2768,7 +2963,8 @@
       "preco_antigo": 99.82,
       "imagem": "https://images.tcdn.com.br/img/img_prod/311840/180_bola_umbro_tracer_campo_branca_154018_1_93038c4e3d26464ed2abf3fc5ee38726.jpg",
       "link": "https://s.shopee.com.br/3LTMsiotVp",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "luva-musculacao-grip-academia-crossfit",
@@ -2779,7 +2975,8 @@
       "preco_antigo": 59.96,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rd6r-lv4zqra5zhsba3",
       "link": "https://s.shopee.com.br/7KzVe5vKYd",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-manguito-e-joelheira-compressao-volei-futsal",
@@ -2790,7 +2987,8 @@
       "preco_antigo": 80.94,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m6e4e5uver1jc1",
       "link": "https://s.shopee.com.br/4qIAfWDArG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caneleira-tornozeleira-de-peso-academia-par",
@@ -2801,7 +2999,8 @@
       "preco_antigo": 42.83,
       "imagem": "https://grjlslbn8q6l.compat.objectstorage.sa-saopaulo-1.oraclecloud.com/testeipravoce/63502b1d-af10-40af-bdfd-af1be855a5bb/par-caneleira-tornozeleira-de-peso-2-kg-won-preto-fitness-academia-musculacao-treine-em-5.webp",
       "link": "https://s.shopee.com.br/4qIAfXLE57",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "bola-suica-pilates-yoga-com-bomba",
@@ -2812,7 +3011,8 @@
       "preco_antigo": 83.12,
       "imagem": "https://media.falabella.com/falabellaCO/143961778_01/w=1200,h=1200,fit=pad",
       "link": "https://s.shopee.com.br/1LiIV7TkLl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "trena-laser-100m-digital-recarregavel-usb",
@@ -2823,7 +3023,8 @@
       "preco_antigo": 199.9,
       "imagem": "https://consultaprodutos.com.br/assets/produtos-ml/757300934381.webp",
       "link": "https://meli.la/1f4ugAT",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "maquina-de-solda-inversora-150a-bivolt-mig-mma-tig",
@@ -2834,7 +3035,8 @@
       "preco_antigo": 399.9,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lzs2bjmb748509",
       "link": "https://meli.la/2Wt2Za9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "parafusadeira-e-furadeira-2-baterias-24v-maleta",
@@ -2845,7 +3047,8 @@
       "preco_antigo": 198.46,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m1zeiwmvw7vod4",
       "link": "https://meli.la/28UFmkM",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tesoura-de-poda-eletrica-sem-fio-21v",
@@ -2856,7 +3059,8 @@
       "preco_antigo": 213.85,
       "imagem": "https://www.worten.pt/i/d14e506f7cc7f7db94212cf3c0ffa4067a75ca0e",
       "link": "https://meli.la/2CGSZ1P",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "maleta-ferramentas-completa-200-pecas-cromo-vanadio",
@@ -2867,7 +3071,8 @@
       "preco_antigo": 160.0,
       "imagem": "https://rqmdmjsoslrtcmrmciad.supabase.co/storage/v1/object/public/products/products/maleta-200-pecas.png",
       "link": "https://meli.la/1mnUE1J",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-soquete-catraca-46-pecas-reversivel",
@@ -2878,7 +3083,8 @@
       "preco_antigo": 48.2,
       "imagem": "https://www.vivasp.com.br/wp-content/uploads/2026/07/sg-11134201-7rfi6-m96pnweedbdz0a.webp",
       "link": "https://meli.la/2bqgaXd",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pistola-fixacao-rebite-pinos-aco-concreto",
@@ -2889,7 +3095,8 @@
       "preco_antigo": 54.8,
       "imagem": "https://images.yampi.me/assets/stores/comprassacertadas/uploads/images/pistola-de-pino-fixacao-prego-acao-direta-finca-pinos-e-50-pinos-69a71844e5359-large.jpg",
       "link": "https://meli.la/1MiTefz",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lavadora-alta-pressao-wap-ousada-plus-2200",
@@ -2900,7 +3107,8 @@
       "preco_antigo": 575.0,
       "imagem": "https://m.media-amazon.com/images/I/71FGsbMhbfL._AC_SL1500_.jpg",
       "link": "https://meli.la/2FuPKgq",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-compressor-ar-portatil-digital-usb-pneus",
@@ -2911,7 +3119,8 @@
       "preco_antigo": 119.99,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rena-m2v77k9ry2kp59",
       "link": "https://meli.la/2iHMYhx",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "shampoo-automotivo-v-floc-vonixx-1-5l",
@@ -2922,7 +3131,8 @@
       "preco_antigo": 83.59,
       "imagem": "https://cdn.awsli.com.br/800x800/1204/1204193/produto/373394985/c2c2c7703768778d3f189af28c98cc4f-q9zfebcace.jpg",
       "link": "https://meli.la/2YhqhQ8",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "compressor-ar-portatil-auxiliar-partida-lanterna",
@@ -2933,7 +3143,8 @@
       "preco_antigo": 449.98,
       "imagem": "https://www.compreidireto.com.br/imagens/produtos/compressor-partida-de-a-rapida-led-veicular-e-lanterna-6000mah-partida-de-ar-auxiliar-a.jpg",
       "link": "https://meli.la/2csq3U1",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-lavagem-automotiva-4-produtos-vonixx",
@@ -2944,7 +3155,8 @@
       "preco_antigo": 134.9,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mea4r2op2vb5bd",
       "link": "https://meli.la/1hq4PV9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "central-multimidia-mp5-1-din-7-polegadas-touch-bluetooth",
@@ -2955,7 +3167,8 @@
       "preco_antigo": 397.45,
       "imagem": "https://images.tcdn.com.br/img/img_prod/232876/central_multimidia_mp5_1_din_jr8_tela_7_espelhamento_bluetooth_usb_sd_aux_28393_1_047ac4d8bc1adbfb4a3e57beae7d08ab.jpg",
       "link": "https://meli.la/155qjDR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "carregador-bateria-automotivo-inteligente-12v",
@@ -2966,7 +3179,8 @@
       "preco_antigo": 89.9,
       "imagem": "https://www.worten.pt/i/52e2088981363568eb383ceb5f81dc4c615ffa32",
       "link": "https://meli.la/2pypAT1",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cabo-chupeta-transferencia-carga-500a-2-5m",
@@ -2977,7 +3191,8 @@
       "preco_antigo": 129.89,
       "imagem": "https://img.lojadosom.com.br/imageshop/cabo-de-carga-bateria-chupeta-caminhao-carro-2-5m-500a-sls-D_632810-MLB78932297442_092024-O.webp",
       "link": "https://meli.la/1cr6RZn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-termica-cooler-alca-praia-pesca-camping",
@@ -2988,7 +3203,8 @@
       "preco_antigo": 88.9,
       "imagem": "https://m.media-amazon.com/images/I/61IIrabHb0L._AC_SL1430_.jpg",
       "link": "https://meli.la/23UwpzG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fogareiro-portatil-mesa-1-boca-com-maleta",
@@ -2999,7 +3215,8 @@
       "preco_antigo": 149.9,
       "imagem": "https://geladeira-quadrivolt.lovable.app/assets/fogareiro-3-C6Awswrc.jpg",
       "link": "https://meli.la/2qcsCz6",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "top-puma-feminino-alta-sustentacao-academia",
@@ -3010,7 +3227,8 @@
       "preco_antigo": 149.0,
       "imagem": "https://m.media-amazon.com/images/I/71FOrnPBCGL.jpg",
       "link": "https://meli.la/1TzRo5P",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "par-retrovisor-bicicleta-eletrica",
@@ -3021,7 +3239,8 @@
       "preco_antigo": 78.98,
       "imagem": "https://euybike.com/cdn/shop/files/Ebike-Mirrors.jpg?v=1715250037",
       "link": "https://meli.la/1eVdHhg",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "macacao-fitness-feminino-longo-suplex",
@@ -3032,7 +3251,8 @@
       "preco_antigo": 109.9,
       "imagem": "https://imgcentauro-a.akamaihd.net/660x660/M0YUR205A1.jpg",
       "link": "https://meli.la/1dpbm4Q",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-asics-gel-revelation-couro-academia",
@@ -3043,7 +3263,8 @@
       "preco_antigo": 333.0,
       "imagem": "https://iqkatvteyraiualwjrfq.supabase.co/storage/v1/object/public/product-images/9b5f9cc8-2a0f-4c49-86e2-c460ee5850a9.webp",
       "link": "https://meli.la/21HZzyz",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-4-camisetas-dry-fit-masculina-academia",
@@ -3054,7 +3275,8 @@
       "preco_antigo": 131.4,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m531y9uvk0j6e5",
       "link": "https://meli.la/1hBY2Vn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "patinete-infantil-3-rodas-dobravel-led",
@@ -3065,7 +3287,8 @@
       "preco_antigo": 78.99,
       "imagem": "https://m.media-amazon.com/images/I/41scObL6z7L._SS500__QL100_.jpg",
       "link": "https://meli.la/15ogSSQ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "patins-4-rodas-infantil-ajustavel-led-protecao",
@@ -3076,7 +3299,8 @@
       "preco_antigo": 499.99,
       "imagem": "https://m.media-amazon.com/images/I/71rbCJxn1rL._AC_UL960_FMwebp_QL65_.jpg",
       "link": "https://meli.la/2NxeE2i",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "hoverboard-500w-luzes-bluetooth",
@@ -3087,7 +3311,8 @@
       "preco_antigo": 999.0,
       "imagem": "https://cdn.staticsbb.com/uploads/80976/cart/resources/20241026/7B361CC2-DB23-0F4A-63A3-6474CBCB0D4E.jpg",
       "link": "https://meli.la/1GtL9gt",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "whey-protein-growth-basic-morango-1kg",
@@ -3098,7 +3323,8 @@
       "preco_antigo": 104.9,
       "imagem": "https://afilimais.com/_next/image?url=https%3A%2F%2Fcdn.afilimais.com%2Fdrafts%2Fimages%2F6475f8d4-c3c6-4cf4-8057-303ac73853f3_1f565825-948b-444b-9342-63a2e3a057c9.jpg&w=640&q=75",
       "link": "https://meli.la/2zxXVbu",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "garrafa-termica-1000ml-inox-esporte-academia",
@@ -3109,7 +3335,8 @@
       "preco_antigo": 59.9,
       "imagem": "https://cdn.shopify.com/s/files/1/0593/3898/1540/files/8433774759010_S2234041_P61_3d4b48b4-cd6e-4ccd-96e1-e0c30da00034.jpg?v=1750865788",
       "link": "https://meli.la/2BwSLim",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mesa-camping-aluminio-dobravel-90x60cm",
@@ -3120,7 +3347,8 @@
       "preco_antigo": 159.9,
       "imagem": "https://cdn.awsli.com.br/800x800/2786/2786326/produto/339910454/88efacfe56e8a539b4e6bacf363ba449-g5l0gbj6g3.png",
       "link": "https://meli.la/2aRvT2s",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-gamer-bluetooth-air5-com-microfone",
@@ -3131,7 +3359,8 @@
       "preco_antigo": 74.96,
       "imagem": "https://brupa.com.br/wp-content/uploads/2026/09/brupa_58251221606.jpg",
       "link": "https://s.click.aliexpress.com/e/_c32dAtwl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-8bitdo-ultimate-2c-sem-fio-hall-effect",
@@ -3142,7 +3371,8 @@
       "preco_antigo": 227.99,
       "imagem": "https://www.worten.pt/i/3dd3e53356ad228626864c2829d8315a853814ad",
       "link": "https://s.click.aliexpress.com/e/_c3IIRmLb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "case-transporte-8bitdo-ultimate-2c",
@@ -3153,7 +3383,8 @@
       "preco_antigo": 53.68,
       "imagem": "https://c1.neweggimages.com/productimage/nb1280/C73XD2606170K2CWPE2.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3I2nZI3",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "adaptador-8bitdo-bluetooth-usb-switch-pc-mac",
@@ -3164,7 +3395,8 @@
       "preco_antigo": 144.67,
       "imagem": "https://www.shopitree.com/cdn/shop/products/wireless-usb-adapter-2-1_990x.jpg?v=1642412346",
       "link": "https://s.click.aliexpress.com/e/_c3ag1EWZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-mini-8bitdo-zero-2-bluetooth",
@@ -3175,7 +3407,8 @@
       "preco_antigo": 155.83,
       "imagem": "https://i5.walmartimages.com/seo/8Bitdo-Zero-2-Bluetooth-Wireless-Gamepad-Keychain-Sized-Mini-Controller-Yellow_dd76f2cb-65d4-486e-a8ff-d6f3864f8384.ab249fb0ef60d1b5804c706704d3b384.jpeg?odnHeight=212&amp;odnWidth=212&amp;odnBg=FFFFFF",
       "link": "https://s.click.aliexpress.com/e/_c2QhqXNx",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-easysmx-x05-bluetooth-pc-switch-celular",
@@ -3186,7 +3419,8 @@
       "preco_antigo": 615.34,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1066541/xlarge/Controle-Sem-Fio-Easysmx-X05-Hall-Effect-RGB-Turbo-Vibra-o-Bluetooth-2-4ghz-E-Cabo-Para-PC-Switch-Steam-Ios-E-Android-Preto_1787327632.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3ZmAYzB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-mini-8bitdo-micro-bluetooth-bolso",
@@ -3197,7 +3431,8 @@
       "preco_antigo": 164.41,
       "imagem": "https://media.falabella.com/falabellaPE/127929131_01/w=1200,h=1200,fit=pad",
       "link": "https://s.click.aliexpress.com/e/_c35hL8sV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "adaptador-retroscaler-blueretro-dreamcast",
@@ -3208,7 +3443,8 @@
       "preco_antigo": 255.12,
       "imagem": "https://m.media-amazon.com/images/I/61q-MrkrHwL._SL1500_.jpg",
       "link": "https://s.click.aliexpress.com/e/_c2vci4nx",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-8bitdo-n64-sem-fio-com-adaptador",
@@ -3219,7 +3455,8 @@
       "preco_antigo": 299.68,
       "imagem": "https://m.media-amazon.com/images/I/61PdDkhrVqL.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3oO6aZJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "adaptador-bluetooth-retro-receiver-snes",
@@ -3230,7 +3467,8 @@
       "preco_antigo": 183.59,
       "imagem": "https://m.media-amazon.com/images/I/51cpPl5he8S.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4XpZlcZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "hub-usb-c-hagibis-docking-station-com-display-led",
@@ -3241,7 +3479,8 @@
       "preco_antigo": 379.92,
       "imagem": "https://ueeshop.ly200-cdn.com/u_file/UPBH/UPBH285/2311/products/17/d2ec26e864.png?x-oss-process=image/quality,q_100/resize,m_lfit,h_500,w_500",
       "link": "https://s.click.aliexpress.com/e/_c3uwItvL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cabo-displayport-ugreen-16k-8k-dp-2-1",
@@ -3252,7 +3491,8 @@
       "preco_antigo": 100.77,
       "imagem": "https://media.falabella.com/falabellaPE/132567353_01/w=1200,h=1200,fit=cover",
       "link": "https://s.click.aliexpress.com/e/_c3TIZsBj",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "carregador-ugreen-100w-gan-4-portas-usb-c",
@@ -3263,7 +3503,8 @@
       "preco_antigo": 325.7,
       "imagem": "https://us.ugreen.com/cdn/shop/files/ugreen-nexode-pro-100w-4-port-gan-charger-with-smart-display-1597877.png?v=1785922928&width=832",
       "link": "https://s.click.aliexpress.com/e/_c4tmCKzn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "bolsa-organizadora-ugreen-cabos-e-carregador",
@@ -3274,7 +3515,8 @@
       "preco_antigo": 143.38,
       "imagem": "https://b2c-contenthub.com/wp-content/uploads/2023/01/Ugreen-tech-case.jpg?quality=50&strip=all",
       "link": "https://s.click.aliexpress.com/e/_c2vtzXHb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "hub-usb-c-orico-com-case-ssd-docking",
@@ -3285,7 +3527,8 @@
       "preco_antigo": 522.33,
       "imagem": "https://m.media-amazon.com/images/I/41vatP4nJDL._AC_SL2000_SR1200,630_.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3b0lsxL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "leitor-cartao-ugreen-usb-3-0-tipo-c-sd-tf",
@@ -3296,7 +3539,8 @@
       "preco_antigo": 72.24,
       "imagem": "https://img.joomcdn.net/66d6d78fc03498e9d0df903a7a9293798b460ad0_original.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c3ofFGlf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "teclado-sem-fio-ugreen-bluetooth-pc-tablet",
@@ -3307,7 +3551,8 @@
       "preco_antigo": 343.7,
       "imagem": "https://m.media-amazon.com/images/I/61zlW8hc-KL.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3BglVop",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cabo-hdmi-ugreen-alta-velocidade-dourado",
@@ -3318,7 +3563,8 @@
       "preco_antigo": 63.27,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7qvfc-ljx4i6zgkkhg05",
       "link": "https://s.click.aliexpress.com/e/_c3KC0VWH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "switch-hdmi-ugreen-5-em-1-4k-ps5-xbox",
@@ -3329,7 +3575,8 @@
       "preco_antigo": 278.59,
       "imagem": "https://ugreendobrasil.com.br/wp-content/uploads/2025/12/10899_01.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3CvRLjP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "case-hd-externo-orico-ugreen-2-5-sata-usb-3-0",
@@ -3340,7 +3587,8 @@
       "preco_antigo": 154.94,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rbkc-lq23yhuhj0dm8a",
       "link": "https://s.click.aliexpress.com/e/_c4m9q6Bb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "chaleira-eletrica-mijia-n1-inox-1-5l-1500w",
@@ -3351,7 +3599,8 @@
       "preco_antigo": 511.68,
       "imagem": "https://www.picclickimg.com/MYwAAOSwQhtl1x~8/Xiaomi-15L-Constant-Temperature-Electric-Kettle-2-Boiling.webp",
       "link": "https://s.click.aliexpress.com/e/_c4s5aysz",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "garrafa-termica-eletrica-mijia-portatil-aquecedora",
@@ -3362,7 +3611,8 @@
       "preco_antigo": 582.89,
       "imagem": "https://buy2fix.co.uk/cdn/shop/files/EDA006509301B.jpg?v=1716401581",
       "link": "https://s.click.aliexpress.com/e/_c32QBR2z",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "chaleira-eletrica-portatil-mijia-2-copo-termico",
@@ -3373,7 +3623,8 @@
       "preco_antigo": 482.4,
       "imagem": "https://img-edg.joomcdn.net/535d4f317b9554c56c36ea87de19d2fcaf2e0a46_original.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c38Zh5UZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "liquidificador-portatil-recarregavel-copo-juicer",
@@ -3384,7 +3635,8 @@
       "preco_antigo": 303.97,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98r-llkyfwe6ak7n17",
       "link": "https://s.click.aliexpress.com/e/_c2INV7nB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "espumador-leite-eletrico-portatil-usb-cafe",
@@ -3395,7 +3647,8 @@
       "preco_antigo": 78.52,
       "imagem": "https://www.worten.pt/i/b76ba31d1b8c5af3d728c21e1d71d2f23329c60f",
       "link": "https://s.click.aliexpress.com/e/_c45B1Iwh",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cafeteira-espresso-portatil-sem-fio-3-em-1",
@@ -3406,7 +3659,8 @@
       "preco_antigo": 354.15,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/999946/xlarge/Cafeteira-Expresso-Port-til-3-Em-1-Caf-Capsula-P-Sem-Fio_1769453926.png",
       "link": "https://s.click.aliexpress.com/e/_c3lqMmUl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "moedor-cafe-eletrico-portatil-usb-recarregavel",
@@ -3417,7 +3671,8 @@
       "preco_antigo": 275.72,
       "imagem": "https://images.nexusapp.co/assets/4e/76/a4/711160416.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3V7WfpT",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-aspirador-mesa-usb-recarregavel-carro",
@@ -3428,7 +3683,8 @@
       "preco_antigo": 98.79,
       "imagem": "https://www.worten.pt/i/c4c6536e5505cd2f3698534035993305f46fed62",
       "link": "https://s.click.aliexpress.com/e/_c3SGzNbr",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "difusor-aromaterapia-madeira-300ml-umidificador-usb",
@@ -3439,7 +3695,8 @@
       "preco_antigo": 154.66,
       "imagem": "https://images.nexusapp.co/assets/a9/2e/fe/35484876.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3BbK4jj",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-bluetooth-monster-persona-anc",
@@ -3450,7 +3707,8 @@
       "preco_antigo": 296.0,
       "imagem": "https://depo.md/images/ab__webp/detailed/5293/72940ea3480801bf907cf4146d3dec6b_jpg.webp",
       "link": "https://s.shopee.com.br/1Cuv47bdX",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-bluetooth-p37-max-sem-fio",
@@ -3461,7 +3719,8 @@
       "preco_antigo": 187.0,
       "imagem": "http://preggo.com.br/cdn/shop/files/1730918558-2.png?v=1770083947&width=550",
       "link": "https://s.shopee.com.br/1LiIVWO30Y",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "headphone-bluetooth-dobravel-anc",
@@ -3472,7 +3731,8 @@
       "preco_antigo": 196.08,
       "imagem": "https://m.media-amazon.com/images/I/51VhdigHjiL._AC_SX679_.jpg",
       "link": "https://s.shopee.com.br/7VIvqrIaCB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-bluetooth-orelhas-de-gato",
@@ -3483,7 +3743,8 @@
       "preco_antigo": 240.0,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rbk7-lp0t3s8yuwi08a",
       "link": "https://s.shopee.com.br/4LLu52mAUS",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-bluetooth-orelhas-de-coelho",
@@ -3494,7 +3755,8 @@
       "preco_antigo": 238.0,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ll26qfx9awz607",
       "link": "https://s.shopee.com.br/2BHPV4C11D",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-over-ear-aoc-bluetooth",
@@ -3505,7 +3767,8 @@
       "preco_antigo": 230.0,
       "imagem": "https://down-sg.img.susercontent.com/file/sg-11134301-820nx-mnz47b784a2of9",
       "link": "https://s.shopee.com.br/AUwXQO2MIV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-dobravel-inova-bluetooth",
@@ -3516,7 +3779,8 @@
       "preco_antigo": 170.19,
       "imagem": "https://www.mirao.com.br/media/catalog/product/cache/8f0a4abb573d10d1a4c58443fb5f417c/f/o/fon-2263d_1.webp",
       "link": "https://s.shopee.com.br/6VQOf2qN5G",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-vintage-metal-bluetooth",
@@ -3527,7 +3791,8 @@
       "preco_antigo": 295.0,
       "imagem": "https://www.worten.pt/i/7578bf37ec47e845b102c08be6a9c8cc3aefe7ff",
       "link": "https://s.shopee.com.br/5LERGuCtQ0",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-som-bluetooth-oex-float-portatil",
@@ -3538,7 +3803,8 @@
       "preco_antigo": 220.65,
       "imagem": "https://cdn.leroymerlin.com.br/products/caixa_de_som_bluetooth_portatil_prova_d_agua_10w_oex_float_sk_1567596832_9649_600x600.jpg",
       "link": "https://s.shopee.com.br/5VXrTFAy9e",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-som-jbl-go-4-azul-bluetooth",
@@ -3549,7 +3815,8 @@
       "preco_antigo": 437.39,
       "imagem": "https://img.terabyteshop.com.br/produto/g/caixa-de-som-jbl-go-4-bluetooth-azul-jblgo4blu_226443.jpg",
       "link": "https://s.shopee.com.br/5frHfYRvyX",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-som-transparente-dk-m8-bluetooth",
@@ -3560,7 +3827,8 @@
       "preco_antigo": 383.96,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m1ckrjb4g6sg2a",
       "link": "https://s.shopee.com.br/BWL7SDkeJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-som-bluetooth-ka-8881-portatil",
@@ -3571,7 +3839,8 @@
       "preco_antigo": 119.78,
       "imagem": "https://cdn.sistemawbuy.com.br/arquivos/239692cd7bd57d07637ca8cafa75c906/produtos/6675e98940a3f/img20240621172159-6675e98a029a1_mini.jpg",
       "link": "https://s.shopee.com.br/30qWUfKQW1",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-som-boombox-plus-aiwa-bluetooth",
@@ -3582,7 +3851,8 @@
       "preco_antigo": 2109.08,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/617241/Caixa-De-Som-Boombox-Plus-Ip66-Aws-bbs-01-b-200w-Preto_1723143993_gg.jpg",
       "link": "https://s.shopee.com.br/3B9wgybOHp",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "caixa-som-ka-8881-electron-bluetooth",
@@ -3593,7 +3863,8 @@
       "preco_antigo": 75.0,
       "imagem": "https://multyshop.catalogo10.com.br/Assets/Imagens/2025/07/11//26768171fe4309474de6ab4a142f9ebb.png",
       "link": "https://s.shopee.com.br/W9BW57XcQ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "soundbar-2-1-bluetooth-tv-subwoofer",
@@ -3604,7 +3875,8 @@
       "preco_antigo": 712.86,
       "imagem": "https://m.media-amazon.com/images/I/61NxVCPJn0L.jpg",
       "link": "https://s.shopee.com.br/5LERGyxbaG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-chunky-plataforma-feminino",
@@ -3615,7 +3887,8 @@
       "preco_antigo": 300.42,
       "imagem": "https://cubshoes.com/cdn/shop/files/150_f581438e-c3bb-4d6a-b012-693b2fa4bcca.webp?v=1765510832",
       "link": "https://s.shopee.com.br/2qX6IOxzJB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-chunky-plataforma-feminino-casual",
@@ -3626,7 +3899,8 @@
       "preco_antigo": 267.02,
       "imagem": "https://cubshoes.com/cdn/shop/files/150_f581438e-c3bb-4d6a-b012-693b2fa4bcca.webp?v=1765510832",
       "link": "https://s.shopee.com.br/9Kka2LqqFv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "sapato-couro-plataforma-feminino",
@@ -3637,7 +3911,8 @@
       "preco_antigo": 460.87,
       "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/lojamzq/media/uploads/produtos/foto/nhvcsktp/skank-ref8655-napa-viking-preto.jpg",
       "link": "https://s.shopee.com.br/7fcM3IIhiP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-branco-tratorado-plataforma-feminino",
@@ -3648,7 +3923,8 @@
       "preco_antigo": 120.47,
       "imagem": "https://cea.vteximg.com.br/arquivos/ids/10528457-1000-1200/Tenis-Feminino-Vizzano-Tratorado-Branco-9702679-Branco_1.jpg",
       "link": "https://s.shopee.com.br/9AR9q3V0NY",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-plataforma-casual-feminino",
@@ -3659,7 +3935,8 @@
       "preco_antigo": 199.98,
       "imagem": "https://tiendanebula.net/cdn/shop/files/khaleesiblanco1.jpg?crop=center&format=webp&height=720&v=1780427249&width=720",
       "link": "https://s.shopee.com.br/70MfG4zFg4",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-branco-plataforma-feminino-conforto",
@@ -3670,7 +3947,8 @@
       "preco_antigo": 120.47,
       "imagem": "https://tiendanebula.net/cdn/shop/files/khaleesiblanco1.jpg?crop=center&format=webp&height=720&v=1780427249&width=720",
       "link": "https://s.shopee.com.br/BWL7WlGT5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-leve-plataforma-feminino",
@@ -3681,7 +3959,8 @@
       "preco_antigo": 130.34,
       "imagem": "https://cubshoes.com/cdn/shop/files/45.webp?v=1761927169",
       "link": "https://s.shopee.com.br/W9BW963xB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "tenis-buffalo-plataforma-feminino",
@@ -3692,7 +3971,8 @@
       "preco_antigo": 119.89,
       "imagem": "https://evashoes.pt/wp-content/uploads/2026/08/Buffalo-Bliss-Black-Gold-White-1.jpg",
       "link": "https://s.shopee.com.br/907jdlqp2Y",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jaqueta-jeans-feminina-longa-oversized-bolsos",
@@ -3703,7 +3983,8 @@
       "preco_antigo": 208.91,
       "imagem": "https://cdn.dooca.store/141372/products/21-ensaio-plato-01jun26-64-mfffl_1600x2000.jpg?v=1780429958&webp=0",
       "link": "https://s.shopee.com.br/5Av14k5M2s",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-jaqueta-feminina-maxxi-oversized-jeans-preto",
@@ -3714,7 +3995,8 @@
       "preco_antigo": 301.36,
       "imagem": "https://adictajeans.com.ar/wp-content/uploads/2026/01/JACKET-TEAL-2-scaled.jpg",
       "link": "https://s.shopee.com.br/5qAhryOTJ9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jaqueta-jeans-feminina-maxxi-oversized-azul",
@@ -3725,7 +4007,8 @@
       "preco_antigo": 201.38,
       "imagem": "https://static.dafiti.com.br/p/pthirillo-Jaqueta-Jeans-Feminina-Maxxi-Oversized-Azul-Jeans-Basica-Premium-Modelagem-Ampla-Casual-Com-Bolsos-Externos-e-Internos-0155-42727251-1-product.jpg",
       "link": "https://s.shopee.com.br/9V40EiWzcS",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jaqueta-feminina-oversized-jeans-curta-bolsos",
@@ -3736,7 +4019,8 @@
       "preco_antigo": 235.21,
       "imagem": "https://d3vnyi5j6ba1mc.cloudfront.net/Custom/Content/Products/28/37/2837425_jaqueta-feminina-jeans-oversized-com-bolsos-322200372_z1_639203958065920931.webp",
       "link": "https://s.shopee.com.br/9fNQR1wgjw",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "camisa-jaqueta-feminina-jeans-oversized",
@@ -3747,7 +4031,8 @@
       "preco_antigo": 220.0,
       "imagem": "https://palermoar.com/wp-content/uploads/2026/07/Camisa-Elli.png",
       "link": "https://s.shopee.com.br/1qeZ6dmVVs",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jaqueta-maxxi-oversized-feminina-jeans-preto",
@@ -3758,7 +4043,8 @@
       "preco_antigo": 150.67,
       "imagem": "https://images.tcdn.com.br/img/img_prod/1096001/jaqueta_maxxi_oversized_feminina_jeans_preto_com_d_1_20251001161725_55a671b37c3a.jpg",
       "link": "https://s.shopee.com.br/A00GpeZ150",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jaqueta-feminina-jeans-curta-oversized-elegante",
@@ -3769,7 +4055,8 @@
       "preco_antigo": 272.0,
       "imagem": "https://d16f2mtjdumxjp.cloudfront.net/Custom/Content/Products/54/12/54127_jaqueta-jeans-oversized-p-g_z4_639184996621692868.webp",
       "link": "https://s.shopee.com.br/907jdoyPQr",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "queijeira-com-tampa-acrilico-transparente-18cm",
@@ -3780,7 +4067,8 @@
       "preco_antigo": 52.9,
       "imagem": "https://pracasa.net/public/produtos/380/m/6.jpg",
       "link": "https://meli.la/123cbCY",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lixeira-smart-automatica-sensor-16l-inox-usb",
@@ -3791,7 +4079,8 @@
       "preco_antigo": 199.98,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rdwa-lzy773o1weaidd",
       "link": "https://meli.la/2ZyYwVi",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "camera-seguranca-interna-intelbras-im3-wi-fi-full-hd",
@@ -3802,7 +4091,8 @@
       "preco_antigo": 314.9,
       "imagem": "https://images6.kabum.com.br/produtos/fotos/306216/camera-interna-smart-intelbras-im3-c-wi-fi-full-hd-microsd-32gb-interacao-por-voz-visao-noturna-branco-4565612_1643204207_gg.jpg",
       "link": "https://meli.la/2GgE3Vc",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cobre-leito-queen-3-pecas-dupla-face",
@@ -3813,7 +4103,8 @@
       "preco_antigo": 78.9,
       "imagem": "https://images.tcdn.com.br/img/img_prod/961968/cobre_leito_dupla_face_floral_queen_03_pecas_150_fios_247_variacao_1333_1_ebf9862dc669b07dddf25a696bcb297f.jpg",
       "link": "https://meli.la/2hbsL5v",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-5-prateleiras-banheiro-porta-shampoo",
@@ -3824,7 +4115,8 @@
       "preco_antigo": 62.9,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7qukw-lh6hl4b6x9u338",
       "link": "https://meli.la/2ketYHf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "jogo-potes-vidro-8-unidades-tampa-hermetica",
@@ -3835,7 +4127,8 @@
       "preco_antigo": 59.9,
       "imagem": "https://imgs.extra.com.br/1572446222/1xg.jpg",
       "link": "https://meli.la/2Q5qjJf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-6-tacas-vinho-250ml-e-jarra-vidro-1-8l",
@@ -3846,7 +4139,8 @@
       "preco_antigo": 99.9,
       "imagem": "https://imgs.casasbahia.com.br/1572015723/1xg.jpg",
       "link": "https://meli.la/2Fj5GNt",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "bandeja-servir-madeira-alca-espelho-40x28",
@@ -3857,7 +4151,8 @@
       "preco_antigo": 57.9,
       "imagem": "https://imgs.pontofrio.com.br/1518793461/1xg.jpg",
       "link": "https://meli.la/2KWuEQc",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "boleira-vidro-com-pe-e-tampa-28cm",
@@ -3868,7 +4163,8 @@
       "preco_antigo": 99.0,
       "imagem": "https://imgmarketplace.lojasrenner.com.br/20000/5593/7010705464368/7510711635304/0.jpeg",
       "link": "https://meli.la/32BLtiq",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cadeira-escritorio-giratoria-ergonomica-mesh",
@@ -3879,7 +4175,8 @@
       "preco_antigo": 360.93,
       "imagem": "https://senhordanet.cdn.magazord.com.br/img/2026/02/produto/2674/cadeira-escritorio-tela-mesh.png?ims=fit-in/1210x",
       "link": "https://meli.la/1CyqoFL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "conjunto-3-tigelas-inox-com-tampa",
@@ -3890,7 +4187,8 @@
       "preco_antigo": 49.9,
       "imagem": "https://joiceindica.com.br/static/uploads/robot_ac2fe32548954f93aabf4fef38f80894.jpg",
       "link": "https://meli.la/1cqyg2w",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "organizador-armario-cozinha-aereo-multiuso",
@@ -3901,7 +4199,8 @@
       "preco_antigo": 135.01,
       "imagem": "https://americanas.vtexassets.com/arquivos/ids/5362266/7086086078_2_xlarge.jpg?v=638751404426630000",
       "link": "https://meli.la/1KZyBNz",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "churrasqueira-portatil-dobravel-inox-carvao",
@@ -3912,7 +4211,8 @@
       "preco_antigo": 78.0,
       "imagem": "https://cdn.shoppaas.com/uploads/cf09ec772d25c6e4/2eac6ed87df27574d78c58e4d1714104.webp?width=500",
       "link": "https://meli.la/1MGTARa",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "porta-condimentos-giratorio-9-potes-vidro-bambu",
@@ -3923,7 +4223,8 @@
       "preco_antigo": 79.38,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfi9-m97h8i3yewrd5a",
       "link": "https://meli.la/2MGChSY",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "faqueiro-tramontina-24-pecas-aco-inox",
@@ -3934,7 +4235,8 @@
       "preco_antigo": 129.99,
       "imagem": "https://cdn.shopify.com/s/files/1/0718/2512/9789/files/66960004PDM001G.jpg?v=1701160285",
       "link": "https://meli.la/1Qe1r8a",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-acessorios-nintendo-switch-2-case-pelicula",
@@ -3945,7 +4247,8 @@
       "preco_antigo": 128.0,
       "imagem": "https://grjlslbn8q6l.compat.objectstorage.sa-saopaulo-1.oraclecloud.com/testeipravoce/6cb2aeab-c0d4-41b4-94fd-6b0c7ff5fbda/kit-case-nintendo-switch-2-prata-pelicula-vidro-4-grips-10.webp",
       "link": "https://meli.la/1BbsYGJ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-dualsense-edicao-marvel-wolverine-ps5",
@@ -3956,7 +4259,8 @@
       "preco_antigo": 599.9,
       "imagem": "https://blog.fr.playstation.com/tachyon/sites/10/2026/08/2df9e74cf51cd4ac7d2c298477aa0829a68e62a7-scaled.jpg",
       "link": "https://meli.la/1kWGM1g",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "console-ps5-slim-1tb-astro-bot-gran-turismo-7",
@@ -3967,7 +4271,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.awsli.com.br/2500x2500/1258/1258259/produto/366320790/71jfxmrdytl-_ac_sl1500_-6nhi5yt3hu.jpg",
       "link": "https://meli.la/1xBh5hB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "gran-turismo-7-ps5-midia-fisica",
@@ -3978,7 +4283,8 @@
       "preco_antigo": 299.9,
       "imagem": "https://cdn.awsli.com.br/400x400/2443/2443989/produto/173178293/c01cf1512fd6a84d59ffed2d41051816-4edaxpi909.jpg",
       "link": "https://meli.la/2P3YS4k",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "microfone-lapela-sem-fio-duplo-usb-c",
@@ -3989,7 +4295,8 @@
       "preco_antigo": 88.3,
       "imagem": "https://cdn.awsli.com.br/2547/2547358/produto/341203840/microfone-lapela-wireless-k9-mkf-0006_1-q0a2y5b0c8.jpg",
       "link": "https://meli.la/2tLqshk",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "gift-card-playstation-store-150-reais",
@@ -4000,7 +4307,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.aussui.com/OhH0Bebowgx09vYJYjTe.webp",
       "link": "https://meli.la/1u6co2Q",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-dualshock-4-sony-ps4-preto",
@@ -4011,7 +4319,8 @@
       "preco_antigo": 299.9,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1070969/xlarge/Controle-Sem-Fio-Sony-Dualshock-4-Para-Ps4-Wireless-Preto-Sensor-De-Movimento-Touchpad-Vibra-o-Bluetooth_1788380632.jpg",
       "link": "https://meli.la/2gmRNuV",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cadeira-gamer-dunamis-ergonomica-reclinavel",
@@ -4022,7 +4331,8 @@
       "preco_antigo": 899.9,
       "imagem": "https://acdn-us.mitiendanube.com/stores/007/161/672/products/img_3202-189309b215c0c46f3317884484956084-480-0.webp",
       "link": "https://meli.la/2N9efzb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "persona-5-tactica-nintendo-switch-midia-fisica",
@@ -4033,7 +4343,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.awsli.com.br/800x800/241/241991/produto/313039373/shsw-485-ef4kx4el8p.jpg",
       "link": "https://meli.la/2A4oXK9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "gta-vi-midia-digital-ps5-pre-venda",
@@ -4044,7 +4355,8 @@
       "preco_antigo": null,
       "imagem": "https://cdn.awsli.com.br/600x1000/2992/2992051/produto/401767078/f22b5b0524e34ee7adfa9bf99ffe9c73-8qs67jy9rw.png",
       "link": "https://meli.la/1YnyVfu",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "microfone-gamer-tomate-rgb-usb",
@@ -4055,7 +4367,8 @@
       "preco_antigo": null,
       "imagem": "https://m.media-amazon.com/images/I/41Mjx2Wa8SL._AC_.jpg",
       "link": "https://meli.la/2hE3thX",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "gta-v-premium-edition-ps4-midia-fisica",
@@ -4066,7 +4379,8 @@
       "preco_antigo": 202.49,
       "imagem": "https://photos.enjoei.com.br/gta-v-premium-edition-ps4-midia-fisica-151486561/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy80MTExOTY3MS9lMWYxNmViNWYzMTIxODU3YTJiYmRhMjJjNTU2Mjg0Mi5qcGc",
       "link": "https://meli.la/26Egymv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "console-retro-portatil-r36s-64gb-15-mil-jogos",
@@ -4077,7 +4391,8 @@
       "preco_antigo": 230.62,
       "imagem": "https://media.falabella.com/falabellaPE/149497199_01/w=1200,h=1200,fit=pad",
       "link": "https://meli.la/1ULZThX",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "controle-xbox-series-x-s-azul",
@@ -4088,7 +4403,8 @@
       "preco_antigo": 499.0,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/645747/xlarge/Controle-Joystick-Sem-Fio-Microsoft-XBOX-Series-S-X-E-PC-shock-Blue-Azul-Qau-00079_1775616811.jpg",
       "link": "https://meli.la/2GwMCRE",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "meta-quest-3s-128gb-realidade-virtual",
@@ -4099,7 +4415,8 @@
       "preco_antigo": null,
       "imagem": "https://coolboxpe.vtexassets.com/arquivos/ids/516263/0sP8TSVnjj-Quest-3-con-caja--1---1-.jpg?v=639035041428900000",
       "link": "https://meli.la/1uq9KHT",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-limpeza-facial-eletrica-silicone-a-prova-d-agua",
@@ -4110,7 +4427,8 @@
       "preco_antigo": 118.82,
       "imagem": "https://huitengle.com/wp-content/uploads/2024/01/electric-face-cleaning-brush-HTL-004-main-photo-4.jpg",
       "link": "https://s.click.aliexpress.com/e/_cO3G9oP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-facial-sonica-silicone-vibracao-impermeavel",
@@ -4121,7 +4439,8 @@
       "preco_antigo": 90.04,
       "imagem": "https://img.kilimall.com/c/obs/seller/100008375/goods_image/251021084454_90f0e0698e561dd4682f87e9e0f3b269.jpg?x-image-process=image/format,webp/resize,w_720",
       "link": "https://s.click.aliexpress.com/e/_c379IOuH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mascara-facial-led-fototerapia-htmck",
@@ -4132,7 +4451,8 @@
       "preco_antigo": 102.79,
       "imagem": "https://shopessentra.store/cdn/shop/files/hf_20260625_072153_d854dbac-6ca6-40cc-9a15-2acf4cacd8e4.png?v=1782372269&width=1200",
       "link": "https://s.click.aliexpress.com/e/_c30X1RFf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mascara-facial-led-7-cores-terapia-luz",
@@ -4143,7 +4463,8 @@
       "preco_antigo": 161.32,
       "imagem": "https://ireland.apollo.olxcdn.com/v1/files/e65ql5dgk01i3-PT/image;s=1488x1487",
       "link": "https://s.click.aliexpress.com/e/_c4O03FKN",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "removedor-cravos-eletrico-succao-vacuo-poros",
@@ -4154,7 +4475,8 @@
       "preco_antigo": null,
       "imagem": "http://www.livreconforto.com.br/cdn/shop/files/Removedor-de-Cravos-LivreConforto-2026_3.webp?v=1776958330",
       "link": "https://s.click.aliexpress.com/e/_c3zOKFzL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "curvador-cilios-eletrico-aquecido-recarregavel-rosa",
@@ -4165,7 +4487,8 @@
       "preco_antigo": 82.76,
       "imagem": "https://casaofertelor.ro/cdn/shop/files/gallery_1781169840656.png?v=1781169940&width=1445",
       "link": "https://s.click.aliexpress.com/e/_c3j01Xuv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "curvador-cilios-eletrico-2-em-1-recarregavel",
@@ -4176,7 +4499,8 @@
       "preco_antigo": 98.57,
       "imagem": "https://www.worten.pt/i/c7f29cbe9a8edaf8cb0f8aa1babc2b68996a152c",
       "link": "https://s.click.aliexpress.com/e/_c3uNgR3r",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "massageador-couro-cabeludo-microcorrente-crescimento",
@@ -4187,7 +4511,8 @@
       "preco_antigo": 297.13,
       "imagem": "https://www.worten.pt/i/3bb7aaf26700d0c336c5b0170e02e12a871438f9",
       "link": "https://s.click.aliexpress.com/e/_c43fDR2N",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-shampoo-silicone-massageadora-couro-cabeludo",
@@ -4198,7 +4523,8 @@
       "preco_antigo": 71.19,
       "imagem": "https://acdn-us.mitiendanube.com/stores/006/687/205/products/sg-11134201-825a3-msx32ebox15263-c3102b1bb51c1323fa17889802345926-1024-1024-0977493f00ab57e5c617889833926510-1024-1024.webp",
       "link": "https://s.click.aliexpress.com/e/_c4pS0PE5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-philips-conducao-ossea-bluetooth-esporte",
@@ -4209,7 +4535,8 @@
       "preco_antigo": null,
       "imagem": "https://www.euronics.fi/storage/product_images/4/philipsgotaa5608langattomatopen-earurheilukuulokkeetipx5_4895229131484_ed75a26fb99f_2.webp",
       "link": "https://s.click.aliexpress.com/e/_c3F7HZAl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-lenovo-conducao-ossea-bluetooth",
@@ -4220,7 +4547,8 @@
       "preco_antigo": 66.43,
       "imagem": "https://media.falabella.com/falabellaPE/135536028_02/w=1200,h=1200,fit=cover",
       "link": "https://s.click.aliexpress.com/e/_c3I3z92V",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "microfone-karaoke-sem-fio-bluetooth-caixa-som-dual",
@@ -4231,7 +4559,8 @@
       "preco_antigo": 251.24,
       "imagem": "https://ajg.im/img/produtos/3/Caixa-De-Som-Karaoke-com-2-Microfones-Sem-Fio-Portatil-128340-1758559730.jpg",
       "link": "https://s.click.aliexpress.com/e/_c37mNV3J",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "placa-som-live-mixer-karaoke-bluetooth",
@@ -4242,7 +4571,8 @@
       "preco_antigo": 234.83,
       "imagem": "https://www.precisionaudio.com.au/cdn/shop/files/Q-SK7_6.jpg?v=1754699016",
       "link": "https://s.click.aliexpress.com/e/_c3dDwZw9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-baseus-mc1-pro-clip-open-ear-bluetooth",
@@ -4253,7 +4583,8 @@
       "preco_antigo": 395.66,
       "imagem": "https://img.joomcdn.net/3ac49937162fe545fe53c767574d303bf9baf48b_original.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c43RiXD3",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-qcy-crossky-c30-clip-open-ear-bluetooth",
@@ -4264,7 +4595,8 @@
       "preco_antigo": 319.12,
       "imagem": "http://restock.bg/wp-content/uploads/2026/10/55441_3.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4P9ma7F",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-caixa-som-chuveiro-bluetooth-rgb-impermeavel",
@@ -4275,7 +4607,8 @@
       "preco_antigo": 160.2,
       "imagem": "https://cdn.onbuy.com/product/9f092075dee443829e1195fb2d8cb685/500-500/ph6yqps.png",
       "link": "https://s.click.aliexpress.com/e/_c2yNmXlx",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-lenovo-neckband-bluetooth-magnetico",
@@ -4286,7 +4619,8 @@
       "preco_antigo": 80.54,
       "imagem": "https://elizasource.com/_next/image?url=https%3A%2F%2Fpub-a7115f0ae800451d857e1197b74effa1.r2.dev%2Fproducts%2F1788351684146-s97298809f3324678969f7c0806c94a42n-jpg-720x720q80-jpg.webp&w=1920&q=70",
       "link": "https://s.click.aliexpress.com/e/_c3tmeOEZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-neckband-bluetooth-display-digital-bateria-longa",
@@ -4297,7 +4631,8 @@
       "preco_antigo": null,
       "imagem": "https://i5.walmartimages.com/seo/InsCrazy-Neckband-Bluetooth-Headphones-Digital-Display-Neck-Hanging-Bluetooth-Headset-V5-3-Long-Standby-Ear-Clip-Bluetooth-Headset-Sport-Headphones-S_be0b9f7e-16f3-4305-b9fb-9aeb73119785.913b197c33a18df3505915034aea2a78.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c3V52xm9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "triturador-alho-eletrico-cortador-legumes-recarregavel",
@@ -4308,7 +4643,8 @@
       "preco_antigo": 272.71,
       "imagem": "https://www.moveispequenos.com.br/wp-content/uploads/2025/07/Premium-Processador-e-Triturador-de-Alimentos-Portatil-200ml-Recarregavel.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4adqMLb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fatiador-legumes-eletrico-multifuncional-recarregavel",
@@ -4319,7 +4655,8 @@
       "preco_antigo": null,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rcd1-ltvctnsmq24wa1",
       "link": "https://s.click.aliexpress.com/e/_c3uokcah",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "marmita-eletrica-aquecida-portatil-600ml",
@@ -4330,7 +4667,8 @@
       "preco_antigo": 95.8,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-8259i-mti8iaixlxxe90@resize_w640_nl",
       "link": "https://s.click.aliexpress.com/e/_c2QB7lgh",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "marmita-eletrica-sem-fio-7200mah-aquecedora",
@@ -4341,7 +4679,8 @@
       "preco_antigo": 441.98,
       "imagem": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4d3f1aacf6ce477ebbacfbc046d1a965~tplv-fhlh96nyum-resize-webp:800:800.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
       "link": "https://s.click.aliexpress.com/e/_c3z938bL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "luz-armario-cozinha-led-sensor-movimento-usb",
@@ -4352,7 +4691,8 @@
       "preco_antigo": 156.12,
       "imagem": "https://media.adeo.com/mkp/cd153545cfe5f546da5f2d84871a5950/media.jpg?width=640",
       "link": "https://s.click.aliexpress.com/e/_c3JnQaED",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "luz-armario-rgb-sensor-movimento-recarregavel",
@@ -4363,7 +4703,8 @@
       "preco_antigo": 81.3,
       "imagem": "https://media.adeo.com/mkp/10e326beef9155889ef99aa2a9bc0c94/media.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4KSFBVb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-limpeza-eletrica-giratoria-5-em-1-sem-fio",
@@ -4374,7 +4715,8 @@
       "preco_antigo": 99.35,
       "imagem": "https://thamei.com.br/wp-content/uploads/2026/11/escova_de_limpeza_eltrica_5_em_1_multiuso_giratria_1_20260729161357_beda60480f78.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3E8IXa9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-limpeza-eletrica-cabo-longo-recarregavel",
@@ -4385,7 +4727,8 @@
       "preco_antigo": 349.8,
       "imagem": "https://cdn.leroymerlin.com.br/products/escova_de_limpeza_eletrica_25w_potente_sem_fio_bateria_recarr_1571748669_13c8_600x600.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3m58qMl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "dispensador-sabonete-espuma-automatico-450ml-usb",
@@ -4396,7 +4739,8 @@
       "preco_antigo": 221.88,
       "imagem": "https://www.worten.pt/i/f5575e389f52eef5d39ec835dcfb416a26e1f113",
       "link": "https://s.click.aliexpress.com/e/_c3jj7PDx",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "dispensador-sabonete-automatico-parede-sensor-led",
@@ -4407,7 +4751,8 @@
       "preco_antigo": 613.73,
       "imagem": "https://media.adeo.com/mkp/9efe56305e09537e163d4c0a3c14b6b1/media.jpg",
       "link": "https://s.click.aliexpress.com/e/_c43kHBLR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "hub-usb-3-0-4-portas",
@@ -4418,7 +4763,8 @@
       "preco_antigo": 37.08,
       "imagem": "https://s.alicdn.com/@sc04/kf/H0077c84abff545b698e4995171cea578U.jpg_960x960q80.jpg",
       "link": "https://s.shopee.com.br/8fUtFmYPzz",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "webcam-full-hd-gm-bear",
@@ -4429,7 +4775,8 @@
       "preco_antigo": 189.66,
       "imagem": "https://dubsnatch.com/cdn/shop/products/pink-full-hd-bear-ear-webcam-microphone-usb-dubsnatch_5000x.jpg?v=1667426267",
       "link": "https://s.shopee.com.br/5LERHfgEfD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "suporte-notebook-aluminio",
@@ -4440,7 +4787,8 @@
       "preco_antigo": 232.0,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m8-ml62cvdmyzuu02.webp",
       "link": "https://s.shopee.com.br/2gDg6mh7DK",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cabo-rede-cat6-azul-10-metros",
@@ -4451,7 +4799,8 @@
       "preco_antigo": 28.51,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/252217/Cabo-De-Rede-Cat6-10-Metros-10m-Patch-Cord-Rj45-Lan-Internet-Cr106-_1654715790_gg.jpg",
       "link": "https://s.shopee.com.br/2VuFuVPTqR",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pen-drive-twist-usb-3-0-metal-alta-velocidade",
@@ -4462,7 +4811,8 @@
       "preco_antigo": 120.47,
       "imagem": "https://images7.kabum.com.br/produtos/fotos/100267/pen-drive-multilaser-twist-16gb-usb-3-0-preto-pd988_pen-drive-multilaser-twist-16gb-usb-3-0-preto-pd988_1550062388_gg.jpg",
       "link": "https://s.shopee.com.br/9Kka34qC9n",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "adaptador-bluetooth-usb-5-4-pc",
@@ -4473,7 +4823,8 @@
       "preco_antigo": 49.9,
       "imagem": "https://m.media-amazon.com/images/I/513jC-mKhxL.jpg",
       "link": "https://s.shopee.com.br/30qWVS4gm5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "roteador-huawei-wifi-ax2s",
@@ -4484,7 +4835,8 @@
       "preco_antigo": 504.78,
       "imagem": "https://www.nextcable.com.br/plataforma//uploads/portfolio/2025/11/13/AX2S_2_36abbcbfbfb84923b2e728d9497ef8fd.webp",
       "link": "https://s.shopee.com.br/3g6DIgxLbY",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "case-hd-externo-usb-3-0",
@@ -4495,7 +4847,8 @@
       "preco_antigo": 97.25,
       "imagem": "https://cdn.dropidigital.com.br/products/343698/prod_6aa810679bfd10.89340575.jpg",
       "link": "https://s.shopee.com.br/8Ks2rHWn5Q",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "base-cooler-notebook-rgb",
@@ -4506,7 +4859,8 @@
       "preco_antigo": 180.0,
       "imagem": "https://aluratek.com/cdn/shop/files/aluratek-ergonomic-USB-laptop-cooling-pad-RGB-lights-in-dark-min.jpg?v=1758930239&width=1500",
       "link": "https://s.shopee.com.br/W9BWu4C92",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "furadeira-parafusadeira-impacto-650w-kit-50-brocas",
@@ -4517,7 +4871,8 @@
       "preco_antigo": 178.82,
       "imagem": "https://cdn.awsli.com.br/800x800/1665/1665093/produto/67770690a4c223e2c0.jpg",
       "link": "https://s.shopee.com.br/1gL8v3qYBN",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "multimetro-digital-tensao-corrente",
@@ -4528,7 +4883,8 @@
       "preco_antigo": 43.3,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-llv1qq6w8bg69d",
       "link": "https://s.shopee.com.br/2qX6JDmBan",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-lanterna-tatica-recarregavel-usb-led",
@@ -4539,7 +4895,8 @@
       "preco_antigo": 21.2,
       "imagem": "https://de2kqc9pq55cj.cloudfront.net/_img_productos/linterna-recargable-loi-5-39-foto1-1771530637.jpg",
       "link": "https://s.shopee.com.br/3qPdV4mNJn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "organizador-14-divisorias-caixa-ferramentas",
@@ -4550,7 +4907,8 @@
       "preco_antigo": 31.87,
       "imagem": "https://xlwiwxaghbkdwbtwagwo.supabase.co/storage/v1/object/public/imagens/produto_2256.jpg",
       "link": "https://s.shopee.com.br/2VuFudvJF6",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pistola-cola-quente-grande-40w",
@@ -4561,7 +4919,8 @@
       "preco_antigo": 32.73,
       "imagem": "https://www.worten.pt/i/0c23c11d298afa24e2e6971a98ab948a78886289",
       "link": "https://s.shopee.com.br/1qeZ7R6JNN",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "sensor-re-estacionamento-carro",
@@ -4572,7 +4931,8 @@
       "preco_antigo": 120.5,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rasp-mb4yvd5ttjlid3",
       "link": "https://s.shopee.com.br/40j3hRoSJZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "inversor-conversor-automotivo-150w-12v",
@@ -4583,7 +4943,8 @@
       "preco_antigo": 188.52,
       "imagem": "https://resources.claroshop.com/medios-plazavip/publicidad/631ed04b208a0_1jpg.jpg",
       "link": "https://s.shopee.com.br/2LapiOpaHg",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cabo-chupeta-bateria-carro",
@@ -4594,7 +4955,8 @@
       "preco_antigo": 136.15,
       "imagem": "https://images.tcdn.com.br/img/img_prod/659062/cabo_de_chupeta_para_bateria_carros_2_5_metros_8969_2_4acef7b675a7fb6780987d73ebafd2bd.jpg",
       "link": "https://s.shopee.com.br/7fcM4DQtDg",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "esmerilhadeira-bosch-1000w-angular-115mm",
@@ -4605,7 +4967,8 @@
       "preco_antigo": 523.75,
       "imagem": "https://achadosdaoficina.com.br/img/produtos/58211255026.webp",
       "link": "https://s.shopee.com.br/30qWVedRI5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "climatizador-de-ar-15-litros-elgin",
@@ -4616,7 +4979,8 @@
       "preco_antigo": 1199.0,
       "imagem": "https://loja.clipfilmes.com.br/wp-content/uploads/2025/10/61.webp",
       "link": "https://meli.la/2hMMhkf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ventilador-mesa-ventisol-turbo-6-pas-40cm",
@@ -4627,7 +4991,8 @@
       "preco_antigo": 149.0,
       "imagem": "https://americanas.vtexassets.com/arquivos/ids/37107968/Ventilador-de-Mesa-Ventisol-40cm-Turbo-6-Pas-Preto-VOM40---220-Volts.jpg?v=639003785226930000",
       "link": "https://meli.la/1oQbgRP",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "espremedor-frutas-eletrico-turbo-bivolt",
@@ -4638,7 +5003,8 @@
       "preco_antigo": 69.9,
       "imagem": "https://simple.lojasadelino.com.br/imagens/050894-2.webp",
       "link": "https://meli.la/2RbdhGu",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "secador-cabelo-profissional-turbo-salao",
@@ -4649,7 +5015,8 @@
       "preco_antigo": 62.61,
       "imagem": "https://cdn.awsli.com.br/800x800/943/943085/produto/2653175777f9714fe46.jpg",
       "link": "https://meli.la/2n9hXLy",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "chapinha-cabelo-titanio-profissional-bivolt",
@@ -4660,7 +5027,8 @@
       "preco_antigo": 258.0,
       "imagem": "https://images.shopping.inter.co/BJmqBvdnHHb56AbDhLvgVtwp2oYdZu7HOSZQuewLf5I/q:90/sh:0.9/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS80NzdiOTMxODEzY2NiNmU0NWM3MmNhZjYwMTVlNGM4OS5wbmc",
       "link": "https://meli.la/1tm8UZt",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "vaporizador-higienizador-vapor-portatil-1000w",
@@ -4671,7 +5039,8 @@
       "preco_antigo": 310.0,
       "imagem": "https://m.media-amazon.com/images/I/61hpQr2AhiL._AC_UL320_.jpg",
       "link": "https://meli.la/2yjHUnZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "balanca-digital-pessoal-portatil-180kg",
@@ -4682,7 +5051,8 @@
       "preco_antigo": 59.99,
       "imagem": "https://f.cdnmp.net/247132925/p/l/5/cantar-personal-digital-cu-suprafata-de-sticla-transparent~101263275.jpg",
       "link": "https://meli.la/1CfbjsX",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mixer-vertical-3-em-1-turbo-elgin",
@@ -4693,7 +5063,8 @@
       "preco_antigo": 99.9,
       "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lj-mrlmpnsbkbutff.avif",
       "link": "https://meli.la/2TKwwtH",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ventilador-mesa-arno-super-force-40cm",
@@ -4704,7 +5075,8 @@
       "preco_antigo": 339.0,
       "imagem": "https://ventaniaeletro.com.br/wp-content/uploads/2026/03/img_1458.jpeg",
       "link": "https://meli.la/2qqpreQ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "escova-secadora-modeladora-3-em-1-ceramica",
@@ -4715,7 +5087,8 @@
       "preco_antigo": null,
       "imagem": "https://assets.pechinchou.com.br/media/img/products/social/image_social_cLCovAk.jpg",
       "link": "https://meli.la/2KYBvp8",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "calca-alfaiataria-feminina-cintura-alta-bolso",
@@ -4726,7 +5099,8 @@
       "preco_antigo": 49.9,
       "imagem": "https://acdn-us.mitiendanube.com/stores/007/350/699/products/1500215002-2-3b93df69b178acda2c17855212774299-480-0.webp",
       "link": "https://meli.la/1iX6oNY",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-3-blusas-femininas-manguinha-gola-v",
@@ -4737,7 +5111,8 @@
       "preco_antigo": 99.99,
       "imagem": "https://img.staticdj.com/11bd76a425e579f22768466360038088_820x.jpeg",
       "link": "https://meli.la/1NuApPq",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "chinelo-mizuno-slide-basic",
@@ -4748,7 +5123,8 @@
       "preco_antigo": 193.88,
       "imagem": "https://images.tcdn.com.br/img/img_prod/1303097/chinelo_mizuno_slide_basic_masculino_75871_1_5621e86efa9659fcb02f9129cd6b2755.jpg",
       "link": "https://meli.la/2SAVFKZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-3-camisetas-femininas-canelada-manga-curta",
@@ -4759,7 +5135,8 @@
       "preco_antigo": 131.5,
       "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/13/2f/17470785117d0eaf30af5ca50cefcec4c4a35e19d4_thumbnail_600x.jpg",
       "link": "https://meli.la/145mZYw",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "camisa-casual-masculina-social-slim-fit-oxford",
@@ -4770,7 +5147,8 @@
       "preco_antigo": 137.77,
       "imagem": "http://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0125-ee-azul-medio-2-025e6f582a5d15b86417689415302931-640-0.webp",
       "link": "https://meli.la/2NQjfnG",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "sandalia-papete-feminina-flatform-velcro",
@@ -4781,7 +5159,8 @@
       "preco_antigo": 109.99,
       "imagem": "https://femeluz.com/cdn/shop/files/Papete_Feminina_Plataforma_Anabela_Fechamento_em_Velcro_Preta01_1024x.png?v=1756903586",
       "link": "https://meli.la/1r3bThn",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pente-massageador-silicone-couro-cabeludo-lavagem",
@@ -4792,7 +5171,8 @@
       "preco_antigo": 26.44,
       "imagem": "https://img.joomcdn.net/fff1e268eaf1910dbb4ce8ba9aa2109095e50e42_original.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c3B8wyj3",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "aparador-pelos-nariz-manual-lavavel-inox",
@@ -4803,7 +5183,8 @@
       "preco_antigo": 28.4,
       "imagem": "https://img.kwcdn.com/product/Fancyalgo/VirtualModelMatting/310d70450deb0bc3a3377ddce1b99042.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3UxEpov",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "massageador-cabeca-eletrico-impermeavel-recarregavel",
@@ -4814,7 +5195,8 @@
       "preco_antigo": 303.38,
       "imagem": "https://img.joomcdn.net/e1a0aee30305ba47d91f874c95d21626d7709da4_original.jpeg",
       "link": "https://s.click.aliexpress.com/e/_c33b5Amv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lixadeira-eletrica-unhas-manicure-pedicure-profissional",
@@ -4825,7 +5207,8 @@
       "preco_antigo": 229.18,
       "imagem": "https://cdn.awsli.com.br/2500x2500/1307/1307157/produto/52811263/8eeac98c36.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3FLaT0h",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-50-brocas-diamante-unhas-manicure-russa",
@@ -4836,7 +5219,8 @@
       "preco_antigo": 62.16,
       "imagem": "https://m.media-amazon.com/images/I/81ZsBV6M0OL._SL1500_.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4tvfeJL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "lixa-eletrica-pes-removedor-calos-pedicure",
@@ -4847,7 +5231,8 @@
       "preco_antigo": 105.89,
       "imagem": "https://clubedoprecinho.com.br/static/uploads/e8ef52889da142b69ff30e935c999181.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3JyptNx",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "removedor-calos-eletrico-profissional-recarregavel",
@@ -4858,7 +5243,8 @@
       "preco_antigo": 103.49,
       "imagem": "https://clubedoprecinho.com.br/static/uploads/e8ef52889da142b69ff30e935c999181.jpg",
       "link": "https://s.click.aliexpress.com/e/_c4sZzRPr",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "rolo-gelo-facial-inox-massageador-olhos",
@@ -4869,7 +5255,8 @@
       "preco_antigo": 49.69,
       "imagem": "https://bd-live-21.slatic.net/kf/S9328f62e588540a396e32bf1a3dcd20am.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3SPgbrf",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "corda-pular-inteligente-digital-contador-fitness",
@@ -4880,7 +5267,8 @@
       "preco_antigo": null,
       "imagem": "https://www.worten.pt/i/2f06674898382eed76fd81daf6135955a15ae58c",
       "link": "https://s.click.aliexpress.com/e/_c4SigBad",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "corda-pular-inteligente-sem-corda-contador-app",
@@ -4891,7 +5279,8 @@
       "preco_antigo": 77.0,
       "imagem": "https://www.worten.pt/i/1b7d16aa0094220aff293fdd5b33b856ece21f59",
       "link": "https://s.click.aliexpress.com/e/_c2ytiqMl",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "roda-abdominal-retorno-automatico-apoio-cotovelo",
@@ -4902,7 +5291,8 @@
       "preco_antigo": 83.84,
       "imagem": "https://www.worten.pt/i/360173df62f68afa43e7d363b80780e9b4b84b65",
       "link": "https://s.click.aliexpress.com/e/_c3IONuM9",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "roda-abdominal-automatica-treino-core-casa",
@@ -4913,7 +5303,8 @@
       "preco_antigo": 402.83,
       "imagem": "https://m.media-amazon.com/images/I/51kCKUAYUsL._SL500_.jpg",
       "link": "https://s.click.aliexpress.com/e/_c3ByaZ3P",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "oculos-natacao-antiembacante-adulto-silicone",
@@ -4924,7 +5315,8 @@
       "preco_antigo": 73.27,
       "imagem": "https://www.worten.pt/i/fa888ae7f985fa23a65ef678ad38de72ddfa63ae",
       "link": "https://s.click.aliexpress.com/e/_c3Djd6y5",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "base-carregamento-controle-ps5-dual-rgb",
@@ -4935,7 +5327,8 @@
       "preco_antigo": 111.4,
       "imagem": "https://www.worten.pt/i/c724e898c31d2c3306206290156d7d7c448309b1",
       "link": "https://s.click.aliexpress.com/e/_c2yNsAEv",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "base-resfriamento-ps5-slim-carregamento-controles",
@@ -4946,7 +5339,8 @@
       "preco_antigo": null,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/752120/xlarge/Multifuncional-Ps5-ps5-Silm-Cooling-Stand-Dock-De-Carregamento-Tp5-3570_1749227398.jpg",
       "link": "https://s.click.aliexpress.com/e/_c39KipsZ",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "capas-analogico-patinha-gato-ps5-xbox-switch",
@@ -4957,7 +5351,8 @@
       "preco_antigo": null,
       "imagem": "https://www.consoleservicecentre.co.za/_next/image?url=https%3A%2F%2Feevtzlebmjlemfvniewi.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fshop-products%2Fwestingames%2FHP50354%2F0.jpg&w=828&q=75",
       "link": "https://s.click.aliexpress.com/e/_c3ssj8tB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "fone-conducao-ossea-bluetooth-esporte-impermeavel",
@@ -4968,7 +5363,8 @@
       "preco_antigo": 363.97,
       "imagem": "https://cdn.dooca.store/70165/products/6o8oyztteooywoycsmb0orv5xbprlqzgvl8h_620x620+fill_ffffff.jpg?v=1670964253&webp=0",
       "link": "https://s.click.aliexpress.com/e/_c3cCfGSt",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-teclado-mouse-gamer-led-rainbow-antighosting",
@@ -4979,7 +5375,8 @@
       "preco_antigo": 148.72,
       "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/430147/Kit-Teclado-Gamer-E-Mouse-B-max-C-fio-Semi-Mec-nico-Ilumina-o-RGB_1678309129_gg.jpg",
       "link": "https://s.shopee.com.br/6fjotL6SZL",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "ssd-adata-legend-710-512gb-nvme",
@@ -4990,7 +5387,8 @@
       "preco_antigo": 1360.28,
       "imagem": "https://img.terabyteshop.com.br/produto/g/ssd-adata-legend-710-512gb-m2-2280-nvme-leitura-2400mbs-gravacao-1600mbs-aleg-710-512gcs_175586.jpg",
       "link": "https://s.shopee.com.br/AAJh3mjvr7",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "pc-gamer-i5-16gb-ssd-512gb-gtx-750-ti-monitor-19",
@@ -5001,7 +5399,8 @@
       "preco_antigo": 7265.29,
       "imagem": "https://kos-kfy.uploads.cn/wp-content/uploads/2026/08/jimeng_20260821194822_84b48927.webp?x-oss-process=image/resize,m_fill,w_480,h_300,limit_0",
       "link": "https://s.shopee.com.br/7KzVgbKmWD",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "headset-gamer-havit-h2232d-7-1-rgb",
@@ -5012,7 +5411,8 @@
       "preco_antigo": 160.56,
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98r-llnmqo9r1rly10",
       "link": "https://s.shopee.com.br/70MfI0Ci4K",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "memoria-kingston-beast-16gb-ddr4-3200mhz",
@@ -5023,7 +5423,8 @@
       "preco_antigo": 462.69,
       "imagem": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/54880/uploads/urunresimleri/buyuk/kingston-16gb-ddr4-3200mhz-cl16-pc-ram-b-5277.png",
       "link": "https://s.shopee.com.br/9AR9s0CzhB",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "cadeira-gamer-reclinavel-ergonomica-giratoria",
@@ -5034,7 +5435,8 @@
       "preco_antigo": 2003.09,
       "imagem": "https://cdn.leroymerlin.com.br/products/cadeira_gamer_escritorio_reclinavel_ergonomica_giratoria_com_1572565177_f1e7_600x600.png",
       "link": "https://s.shopee.com.br/1W1ijvS62R",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "parafusadeira-furadeira-48v-profissional-2-baterias",
@@ -5045,7 +5447,8 @@
       "preco_antigo": 299.9,
       "imagem": "https://m.media-amazon.com/images/I/71Jdn++SpVL._AC_SL1254_.jpg",
       "link": "https://meli.la/1Sp7J8m",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "chave-impacto-bateria-48v-brushless-600nm",
@@ -5056,7 +5459,8 @@
       "preco_antigo": 207.89,
       "imagem": "https://kavokei.com.br/wp-content/uploads/2026/11/D_Q_NP_624325-MLB113140259889_062026-L-chave-de-impacto-a-bateria-48v-profissional.webp",
       "link": "https://meli.la/1LJYFKb",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "mini-compressor-ar-digital-calibrador-pneus-portatil",
@@ -5067,7 +5471,8 @@
       "preco_antigo": 189.9,
       "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rena-m2v77k9ry2kp59",
       "link": "https://meli.la/1id2oLK",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "vestido-feminino-de-festa",
@@ -5078,7 +5483,8 @@
       "preco_antigo": 176.75,
       "imagem": "https://img.ltwebstatic.com/gspCenter/goodsImage/2023/5/13/7823369773_1006930/5de4af31-d059-456a-9e26-9542b24cbdd3/0A43368AC9563825DBC0C806B5CBE8FC_thumbnail_750x999.jpg",
       "link": "https://s.shopee.com.br/3qPdXTRiRz",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "kit-2-bolsas-femininas-ombro-tiracolo-carteira",
@@ -5089,7 +5495,8 @@
       "preco_antigo": 108.91,
       "imagem": "https://static.dafiti.com.br/p/use-vittal--kit-2-bolsas-feminina-monique-sacola-transversal-de-ombro-tiracolo---carteira-lancamento-caramelo-9712-48063251-1-product.jpg?ims=fit-in/333x483",
       "link": "https://s.shopee.com.br/2qX6LeMO8y",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
     },
     {
       "id": "oculos-sol-polarizados-esportivo",
@@ -5100,7 +5507,188 @@
       "preco_antigo": 63.3,
       "imagem": "https://product-hub-prd.madeiramadeira.com.br/315386276/images/1c16491a-5cde-4b31-957f-65184081e3d641fdf2dab6f6e3a76d0e19a6a.jpeg",
       "link": "https://s.shopee.com.br/9pgqgWmXIg",
-      "descricao": ""
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "memoria-ram-kingston-hyperx-fury-ddr4",
+      "titulo": "Memória RAM Kingston HyperX FURY DDR4",
+      "loja": "Shopee",
+      "categoria": "Informática",
+      "preco": 160.9,
+      "preco_antigo": null,
+      "imagem": "https://img.terabyteshop.com.br/produto/g/memoria-ddr4-kingston-hyperx-fury-hx432c18fb28-8gb-3200mhz_70162.jpg",
+      "link": "https://s.shopee.com.br/5VXz98KTfe",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "switch-hdmi-ugreen-4k-60hz-2-em-1",
+      "titulo": "Switch HDMI UGREEN 4K 60Hz 2 em 1",
+      "loja": "AliExpress",
+      "categoria": "Informática",
+      "preco": 90.16,
+      "preco_antigo": 158.12,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134201-7r98o-lwg5w783x41t9e",
+      "link": "https://s.click.aliexpress.com/e/_c3mIeRtq",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "mouse-gamer-com-fio-rgb-cyberpunk-16000-dpi-7-botoes",
+      "titulo": "Mouse Gamer com Fio RGB Cyberpunk 16000 DPI 7 Botões",
+      "loja": "Shopee",
+      "categoria": "Games",
+      "preco": 48.99,
+      "preco_antigo": 59.74,
+      "imagem": "https://cdn.27.ua/sc--media--prod/default/39/24/a9/3924a9d6-37ce-43db-b0a5-6493e165a392.jpg",
+      "link": "https://s.shopee.com.br/LpszZbMYD",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "controle-qrd-ferrox-m5-sem-fio-hall-effect-xbox-pc",
+      "titulo": "Controle QRD Ferrox M5 sem fio Hall Effect Xbox/PC",
+      "loja": "Mercado Livre",
+      "categoria": "Games",
+      "preco": 283.1,
+      "preco_antigo": 699.0,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S2dbeca28593b4f9c875e18ce2c06a55f4.png",
+      "link": "https://meli.la/1ZRy1Qz",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "fone-de-ouvido-sem-fio-bluetooth-com-cancelamento-de-ruido",
+      "titulo": "Fone de Ouvido Sem Fio Bluetooth com Cancelamento de Ruído",
+      "loja": "Shopee",
+      "categoria": "Áudio",
+      "preco": 59.99,
+      "preco_antigo": 199.97,
+      "imagem": "https://www.worten.pt/i/d1455fbf8155f5ac2caba81304c57fb929281a9d",
+      "link": "https://s.shopee.com.br/3VmulPXluT",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "dispenser-automatico-de-sabao-liquido-com-sensor",
+      "titulo": "Dispenser Automático de Sabão Líquido com Sensor",
+      "loja": "AliExpress",
+      "categoria": "Casa e Cozinha",
+      "preco": 86.15,
+      "preco_antigo": 143.55,
+      "imagem": "https://ogbrindes.fbitsstatic.net/img/p/dispenser-automatico-personalizado-94953-150576/337873.jpg?w=1000&h=1000&v=202502101211",
+      "link": "https://s.click.aliexpress.com/e/_c3f79LqY",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "cortina-de-led-fio-de-fada-300-led-3x3m-com-controle",
+      "titulo": "Cortina de LED Fio de Fada 300 LED 3x3m com Controle",
+      "loja": "Shopee",
+      "categoria": "Casa e Cozinha",
+      "preco": 27.3,
+      "preco_antigo": 39.0,
+      "imagem": "https://m.media-amazon.com/images/I/616cM045jcL._AC_SL1024_.jpg",
+      "link": "https://s.shopee.com.br/6AnfwSXFiD",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "liquidificador-mondial-turbo-power-l-99-fb-3l-preto",
+      "titulo": "Liquidificador Mondial Turbo Power L-99-FB 3L Preto",
+      "loja": "Mercado Livre",
+      "categoria": "Eletrodomésticos",
+      "preco": 100.65,
+      "preco_antigo": 172.9,
+      "imagem": "https://m.media-amazon.com/images/I/71KFAoTV+hL._AC_SL1500_.jpg",
+      "link": "https://meli.la/2KfsCNg",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "escova-secadora-de-cabelo-3-em-1",
+      "titulo": "Escova Secadora de Cabelo 3 em 1",
+      "loja": "Shopee",
+      "categoria": "Beleza e Saúde",
+      "preco": 56.99,
+      "preco_antigo": 109.6,
+      "imagem": "https://blaspo1990.com/cdn/shop/files/6e89a0a5-bd20-4604-87ef-301b20eac69e.png?v=1782838638&width=1946",
+      "link": "https://s.shopee.com.br/2LaxNSFle2",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "massageador-eletrico-de-couro-cabeludo",
+      "titulo": "Massageador Elétrico de Couro Cabeludo",
+      "loja": "AliExpress",
+      "categoria": "Beleza e Saúde",
+      "preco": 75.53,
+      "preco_antigo": null,
+      "imagem": "https://www.modernara.com.br/cdn/shop/files/D_NQ_NP_2X_642626-MLB111279325895_052026-F_1.webp?v=1780153949&width=3840",
+      "link": "https://s.click.aliexpress.com/e/_c4bUsXve",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "kit-2-regata-top-cropped-feminina-canelada-forrada",
+      "titulo": "Kit 2 Regata Top Cropped Feminina Canelada Forrada",
+      "loja": "Shopee",
+      "categoria": "Moda",
+      "preco": 32.0,
+      "preco_antigo": 50.0,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lh-mttu0btd7t36ec.webp",
+      "link": "https://s.shopee.com.br/2VuNZe4LhB",
+      "descricao": "",
+      "destaque": true
+    },
+    {
+      "id": "meias-cano-curto-12-pares",
+      "titulo": "Meias Cano Curto 12 Pares",
+      "loja": "AliExpress",
+      "categoria": "Moda",
+      "preco": 35.83,
+      "preco_antigo": 51.26,
+      "imagem": "https://likelingerieatacado.com.br/wp-content/uploads/2024/11/15311564563-pacote-com-12-meias-masculinas-cano-curto-3.jpg",
+      "link": "https://s.click.aliexpress.com/e/_c2zV4t4c",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "shorts-esportivo-masculino",
+      "titulo": "Shorts Esportivo Masculino",
+      "loja": "AliExpress",
+      "categoria": "Esportes",
+      "preco": 29.15,
+      "preco_antigo": null,
+      "imagem": "https://dlk.com.br/cdn/shop/files/FT8943_3.jpg?v=1774483797&width=1024",
+      "link": "https://s.click.aliexpress.com/e/_c3rsblHQ",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "jogo-de-chave-catraca-40-pecas-caixa-de-ferramentas",
+      "titulo": "Jogo de Chave Catraca 40 Peças Caixa de Ferramentas",
+      "loja": "Shopee",
+      "categoria": "Ferramentas e Auto",
+      "preco": 29.9,
+      "preco_antigo": 90.61,
+      "imagem": "https://consultaprodutos.com.br/assets/produtos-ml/6902828304725.webp",
+      "link": "https://s.shopee.com.br/qm9ZFeAHj",
+      "descricao": "",
+      "destaque": false
+    },
+    {
+      "id": "kit-shampoo-automotivo-v-floc-e-v-mol-vonixx",
+      "titulo": "Kit Shampoo Automotivo V-Floc e V-Mol Vonixx",
+      "loja": "Shopee",
+      "categoria": "Ferramentas e Auto",
+      "preco": 42.9,
+      "preco_antigo": 61.29,
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rffd-m352zfkedmkkd6",
+      "link": "https://s.shopee.com.br/7pvtvOq8cZ",
+      "descricao": "",
+      "destaque": false
     }
   ]
 }

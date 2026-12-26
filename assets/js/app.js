@@ -54,10 +54,11 @@
       titulo: "15% OFF no Mercado Livre comprando pelo link da MZN TECH Ofertas",
       codigo: "MELHORDOMELI",
       regras: [
-        "Compra mínima de R$ 1",
+        "Compra mínima de R$ 1 (sem contar o frete)",
         "Desconto máximo de R$ 500",
         "Só produtos participantes",
-        "Válido enquanto durarem os estoques"
+        "Válido até 31/05/2027 ou até acabarem os 1.000 cupons",
+        "1 cupom por CPF, não cumulativo com outros cupons (exceto Pix)"
       ],
       nota: "Como usar: copie o código, abra a oferta do Mercado Livre aqui pelo site e aplique o cupom ao fechar a compra. Vale apenas nos produtos participantes da promoção."
     }
