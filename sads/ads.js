@@ -19,11 +19,15 @@
     var h = { apikey: KEY_OFERTAS, Authorization: "Bearer " + KEY_OFERTAS };
     return fetch(SB_OFERTAS + "/rest/v1/" + path, { headers: h }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
   }
-  function evento(projetoId, campanhaId, titulo, tipo) {
+  function evento(projetoId, campanhaId, titulo, tipo, tamanho) {
     fetch(SB + "/rest/v1/ads_eventos", {
       method: "POST", keepalive: true,
       headers: Object.assign({ "Content-Type": "application/json", Prefer: "return=minimal" }, H),
-      body: JSON.stringify({ projeto_id: projetoId, campanha_id: campanhaId, oferta_titulo: titulo, tipo: tipo, pagina: location.href })
+      body: JSON.stringify({
+        projeto_id: projetoId, campanha_id: campanhaId, oferta_titulo: titulo, tipo: tipo,
+        pagina: location.href, tamanho: tamanho || null,
+        dispositivo: window.innerWidth < 560 ? "celular" : "computador"
+      })
     }).catch(function () {});
   }
   function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : t; return d.innerHTML; }
@@ -92,9 +96,10 @@
       '<span class="mzn-ad-txt"><span class="mzn-ad-marca">MZN TECH OFERTAS</span>' +
       '<span class="mzn-ad-titulo">' + esc(titulo) + "</span>" + precoHtml + "</span>" +
       '<span class="mzn-ad-cta">Ver oferta →</span></a>';
-    evento(projeto.id, campanha ? campanha.id : null, titulo, "impressao");
+    var tamanho = el.getAttribute("data-tamanho") || null;
+    evento(projeto.id, campanha ? campanha.id : null, titulo, "impressao", tamanho);
     el.querySelector("a").addEventListener("click", function () {
-      evento(projeto.id, campanha ? campanha.id : null, titulo, "clique");
+      evento(projeto.id, campanha ? campanha.id : null, titulo, "clique", tamanho);
     });
   }
 

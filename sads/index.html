@@ -36,6 +36,28 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
 .oculto{display:none!important}.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .tamanhos{display:flex;gap:12px;flex-wrap:wrap}.tamanhos label{display:flex;gap:5px;align-items:center;font-weight:600;color:var(--texto)}
 .tamanhos input{width:auto}
+.card h3{margin:26px 0 10px;font-size:15px}
+.stats-filtros{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.stats-filtros .periodo{background:#fff;color:var(--azul);border:1px solid #c9d8f2}
+.stats-filtros .periodo.ativo{background:var(--azul);color:var(--ouro);border-color:var(--azul)}
+.stats-filtros select{width:auto;flex:1;min-width:180px}
+.numero small{display:block;margin-top:4px;font-size:12px;color:#c9d8f2}
+.numero small .sobe{color:#7ee2a8}.numero small .desce{color:#ff9d9d}
+.tabela-rolavel{overflow-x:auto}
+tr.parceiro{cursor:pointer}tr.parceiro:hover td{background:#f2f6fd}tr.parceiro.selecionado td{background:#fff7dd}
+.parceiro-nome{font-weight:800}.parceiro-dominio{font-size:12px;color:var(--muted);word-break:break-all}
+.participacao{display:flex;align-items:center;gap:8px;min-width:130px}
+.participacao .barra{flex:1}
+.detalhe{border:2px solid var(--ouro);border-radius:14px;padding:16px;margin-top:14px;background:#fffdf4}
+.detalhe h3{margin-top:0}
+.grafico{display:flex;align-items:flex-end;gap:3px;height:130px;border-bottom:2px solid #d7e2f2;padding-top:8px;overflow-x:auto}
+.grafico .dia{flex:1;min-width:14px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.grafico .coluna{width:100%;max-width:26px;background:linear-gradient(180deg,var(--azul2),var(--azul));border-radius:4px 4px 0 0;position:relative}
+.grafico .coluna .cliques{position:absolute;left:0;right:0;bottom:0;background:var(--ouro);border-radius:0}
+.grafico-rotulos{display:flex;gap:3px;overflow-x:auto}
+.grafico-rotulos span{flex:1;min-width:14px;text-align:center;font-size:10px;color:var(--muted);white-space:nowrap}
+.legenda{font-size:12px;color:var(--muted);margin-top:6px}
+.vazio{color:var(--muted);font-size:14px;background:#f2f6fd;border-radius:10px;padding:12px 14px}
 </style>
 </head>
 <body>
@@ -138,13 +160,24 @@ pre{background:#0b2a5b;color:#dbe7ff;border-radius:12px;padding:14px;overflow:au
     </section>
 
     <section class="card">
-      <h2>Estatísticas — todos os sites</h2>
+      <h2>Estatísticas</h2>
+      <div class="stats-filtros">
+        <button class="periodo" data-periodo="hoje">Hoje</button>
+        <button class="periodo" data-periodo="7">7 dias</button>
+        <button class="periodo ativo" data-periodo="30">30 dias</button>
+        <button class="periodo" data-periodo="tudo">Tudo</button>
+        <select id="stats-parceiro" aria-label="Site parceiro"></select>
+        <button id="btn-stats" class="sec">Atualizar</button>
+        <button id="btn-csv" class="sec">Exportar CSV</button>
+      </div>
+      <p id="stats-periodo-txt" style="color:var(--muted);font-size:13px;margin:4px 0 14px"></p>
       <div class="numeros" id="stats-total"></div>
-      <h2 style="margin-top:24px">Por projeto</h2>
+      <h3>Sites parceiros</h3>
+      <p style="color:var(--muted);font-size:13px;margin:0 0 8px">Toque num parceiro para ver o detalhe dele logo abaixo.</p>
       <div id="stats-projetos"></div>
-      <h2 style="margin-top:24px">Por campanha</h2>
+      <div id="stats-detalhe"></div>
+      <h3>Por campanha</h3>
       <div id="stats-campanhas"></div>
-      <div class="acoes"><button id="btn-stats" class="sec">Atualizar estatísticas</button></div>
     </section>
   </div>
 </main>
@@ -314,38 +347,247 @@ $("btn-camp-salvar").onclick=function(){
     else{msg("camp-msg","Campanha salva.");$("btn-camp-limpar").onclick();carregarCampanhas();} });
 };
 
-$("btn-stats").onclick=carregarStats;
-function carregarStats(){
-  sb.from("ads_eventos").select("projeto_id,campanha_id,tipo").limit(50000).then(function(r){
-    var ev=r.data||[];
-    function resumo(lista){
-      var imp=lista.filter(function(e){return e.tipo==="impressao"}).length;
-      var cli=lista.filter(function(e){return e.tipo==="clique"}).length;
-      return {imp:imp,cli:cli,ctr:imp?(cli/imp*100).toFixed(1)+"%":"—"};
-    }
-    var t=resumo(ev);
-    $("stats-total").innerHTML=
-      '<div class="numero"><b>'+t.imp+"</b><span>Impressões (todos os sites)</span></div>"+
-      '<div class="numero"><b>'+t.cli+"</b><span>Cliques</span></div>"+
-      '<div class="numero"><b>'+t.ctr+"</b><span>CTR</span></div>";
-    var maxImp=Math.max(1,Math.max.apply(null,projetos.map(function(p){
-      return resumo(ev.filter(function(e){return e.projeto_id===p.id})).imp;})));
-    $("stats-projetos").innerHTML="<table><tr><th>Projeto</th><th>Impressões</th><th>Cliques</th><th>CTR</th></tr>"+
-      projetos.map(function(p){var s=resumo(ev.filter(function(e){return e.projeto_id===p.id}));
-        return "<tr><td>"+esc(p.nome)+"</td><td>"+s.imp+"</td><td>"+s.cli+"</td><td>"+s.ctr+"</td></tr>"}).join("")+
-      "</table>"+projetos.map(function(p){var s=resumo(ev.filter(function(e){return e.projeto_id===p.id}));
-        return '<div class="barra-linha"><span class="rotulo">'+esc(p.nome)+'</span><span class="barra"><i style="width:'+
-        Math.round(s.imp/maxImp*100)+'%"></i></span><span>'+s.imp+" imp.</span></div>"}).join("");
-    sb.from("ads_campanhas").select("id,nome,cliente,projeto_id").then(function(rc){
-      var todas=rc.data||[];
-      $("stats-campanhas").innerHTML="<table><tr><th>Campanha</th><th>Cliente</th><th>Projeto</th><th>Impressões</th><th>Cliques</th><th>CTR</th></tr>"+
-        todas.map(function(c){var s=resumo(ev.filter(function(e){return e.campanha_id===c.id}));
-          var proj=projetos.filter(function(p){return p.id===c.projeto_id})[0];
-          return "<tr><td>"+esc(c.nome)+"</td><td>"+esc(c.cliente||"—")+"</td><td>"+esc(proj?proj.nome:"—")+
-          "</td><td>"+s.imp+"</td><td>"+s.cli+"</td><td>"+s.ctr+"</td></tr>"}).join("")+"</table>";
-    });
+/* ===== Estatísticas por site parceiro ===== */
+var eventosCache=null, campanhasTodas=[], statsPeriodo="30", statsParceiro="todos";
+function inicioDoDia(d){var x=new Date(d);x.setHours(0,0,0,0);return x}
+function faixaPeriodo(){
+  var hoje=inicioDoDia(new Date());
+  if(statsPeriodo==="hoje")return{inicio:hoje,fim:null,antInicio:new Date(hoje-864e5),antFim:hoje,rotulo:"hoje",dias:1};
+  if(statsPeriodo==="7"||statsPeriodo==="30"){
+    var n=Number(statsPeriodo),ini=new Date(hoje-(n-1)*864e5);
+    return{inicio:ini,fim:null,antInicio:new Date(ini-n*864e5),antFim:ini,rotulo:"últimos "+n+" dias",dias:n};
+  }
+  return{inicio:null,fim:null,antInicio:null,antFim:null,rotulo:"todo o período",dias:null};
+}
+function noPeriodo(e,f){var t=new Date(e.criado_em);return(!f.inicio||t>=f.inicio)&&(!f.fim||t<f.fim)}
+function resumoEv(lista){
+  var imp=0,cli=0,ultimo=null;
+  lista.forEach(function(e){
+    if(e.tipo==="impressao")imp++;else if(e.tipo==="clique")cli++;
+    if(!ultimo||e.criado_em>ultimo)ultimo=e.criado_em;
+  });
+  return{imp:imp,cli:cli,ctr:imp?(cli/imp*100):null,ultimo:ultimo};
+}
+function fmtCtr(v){return v==null?"—":v.toFixed(1).replace(".",",")+"%"}
+function fmtNum(v){return Number(v).toLocaleString("pt-BR")}
+function fmtData(iso){return iso?new Date(iso).toLocaleDateString("pt-BR"):"—"}
+function fmtDataHora(iso){return iso?new Date(iso).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"—"}
+function haQuanto(iso){
+  if(!iso)return"sem movimento";
+  var dias=Math.floor((inicioDoDia(new Date())-inicioDoDia(new Date(iso)))/864e5);
+  if(dias<=0)return"hoje";if(dias===1)return"ontem";return"há "+dias+" dias";
+}
+function variacao(atual,anterior){
+  if(anterior==null)return"";
+  if(!anterior)return atual?"<small><span class='sobe'>novo no período</span></small>":"";
+  var p=(atual-anterior)/anterior*100;
+  var cls=p>0?"sobe":(p<0?"desce":"");
+  var sinal=p>0?"+":"";
+  return "<small><span class='"+cls+"'>"+sinal+p.toFixed(0).replace(".",",")+"%</span> vs. período anterior</small>";
+}
+function agrupar(lista,chave){
+  var mapa={};
+  lista.forEach(function(e){var k=chave(e)||"—";(mapa[k]=mapa[k]||[]).push(e)});
+  return Object.keys(mapa).map(function(k){var s=resumoEv(mapa[k]);s.nome=k;return s})
+    .sort(function(a,b){return b.imp-a.imp||b.cli-a.cli});
+}
+function tabelaResumo(tituloColuna,linhas,limite){
+  if(!linhas.length)return"<p class='vazio'>Nada registrado neste período.</p>";
+  return"<div class='tabela-rolavel'><table><tr><th>"+tituloColuna+"</th><th>Impressões</th><th>Cliques</th><th>CTR</th></tr>"+
+    linhas.slice(0,limite||10).map(function(s){
+      return"<tr><td>"+esc(s.nome)+"</td><td>"+fmtNum(s.imp)+"</td><td>"+fmtNum(s.cli)+"</td><td>"+fmtCtr(s.ctr)+"</td></tr>"}).join("")+
+    "</table></div>";
+}
+function caminhoPagina(url){
+  try{var u=new URL(url);return u.pathname+u.search}catch(e){return url||"—"}
+}
+$("btn-stats").onclick=function(){carregarStats(true)};
+document.querySelectorAll("[data-periodo]").forEach(function(b){
+  b.onclick=function(){
+    statsPeriodo=b.getAttribute("data-periodo");
+    document.querySelectorAll("[data-periodo]").forEach(function(x){x.classList.toggle("ativo",x===b)});
+    renderStats();
+  };
+});
+$("stats-parceiro").onchange=function(){statsParceiro=this.value;renderStats()};
+document.addEventListener("click",function(ev){
+  var linha=ev.target.closest("[data-parceiro]");
+  if(linha){statsParceiro=linha.getAttribute("data-parceiro");$("stats-parceiro").value=statsParceiro;renderStats();
+    var d=$("stats-detalhe");if(d)d.scrollIntoView({behavior:"smooth",block:"start"});}
+});
+function carregarStats(forcar){
+  if(eventosCache&&!forcar){renderStats();return}
+  $("stats-total").innerHTML="<p class='vazio'>Carregando estatísticas…</p>";
+  Promise.all([
+    sb.from("ads_eventos").select("projeto_id,campanha_id,tipo,oferta_titulo,pagina,tamanho,dispositivo,criado_em").order("criado_em",{ascending:false}).limit(50000),
+    sb.from("ads_campanhas").select("id,nome,cliente,projeto_id,tipo,ativo")
+  ]).then(function(rs){
+    if(rs[0].error){$("stats-total").innerHTML="<p class='vazio'>Não foi possível carregar as estatísticas: "+esc(rs[0].error.message)+"</p>";return}
+    eventosCache=rs[0].data||[];campanhasTodas=rs[1].data||[];
+    renderStats();
   });
 }
+function renderStats(){
+  if(!eventosCache)return;
+  var f=faixaPeriodo();
+  var sel=$("stats-parceiro"),valorAtual=statsParceiro;
+  sel.innerHTML="<option value='todos'>Todos os sites parceiros</option>"+projetos.map(function(p){
+    return"<option value='"+p.id+"'>"+esc(p.nome)+"</option>"}).join("");
+  sel.value=projetos.some(function(p){return p.id===valorAtual})?valorAtual:"todos";
+  statsParceiro=sel.value;
+  var evPeriodo=eventosCache.filter(function(e){return noPeriodo(e,f)});
+  var evFiltrados=statsParceiro==="todos"?evPeriodo:evPeriodo.filter(function(e){return e.projeto_id===statsParceiro});
+  var evAnterior=f.antInicio?eventosCache.filter(function(e){
+    var t=new Date(e.criado_em);
+    return t>=f.antInicio&&t<f.antFim&&(statsParceiro==="todos"||e.projeto_id===statsParceiro);
+  }):null;
+  var t=resumoEv(evFiltrados),ta=evAnterior?resumoEv(evAnterior):null;
+  var parceirosComMovimento={};evPeriodo.forEach(function(e){parceirosComMovimento[e.projeto_id]=1});
+  var campanhasAtivas=campanhasTodas.filter(function(c){return c.ativo&&(statsParceiro==="todos"||c.projeto_id===statsParceiro)}).length;
+  $("stats-periodo-txt").textContent="Mostrando "+f.rotulo+
+    (statsParceiro==="todos"?" — todos os sites parceiros.":" — só "+(projetos.filter(function(p){return p.id===statsParceiro})[0]||{}).nome+".")+
+    (eventosCache.length>=50000?" Atenção: limite de 50 mil eventos atingido, números podem estar incompletos.":"");
+  $("stats-total").innerHTML=
+    "<div class='numero'><b>"+fmtNum(t.imp)+"</b><span>Impressões</span>"+variacao(t.imp,ta?ta.imp:null)+"</div>"+
+    "<div class='numero'><b>"+fmtNum(t.cli)+"</b><span>Cliques</span>"+variacao(t.cli,ta?ta.cli:null)+"</div>"+
+    "<div class='numero'><b>"+fmtCtr(t.ctr)+"</b><span>CTR (cliques ÷ impressões)</span></div>"+
+    "<div class='numero'><b>"+Object.keys(parceirosComMovimento).length+" de "+projetos.length+"</b><span>Sites parceiros com movimento</span></div>"+
+    "<div class='numero'><b>"+campanhasAtivas+"</b><span>Campanhas ativas</span></div>";
+  /* Ranking de parceiros */
+  var totalImpRede=resumoEv(evPeriodo).imp;
+  var ranking=projetos.map(function(p){
+    var s=resumoEv(evPeriodo.filter(function(e){return e.projeto_id===p.id}));
+    s.projeto=p;
+    s.campanhasAtivas=campanhasTodas.filter(function(c){return c.projeto_id===p.id&&c.ativo}).length;
+    s.campanhasTotal=campanhasTodas.filter(function(c){return c.projeto_id===p.id}).length;
+    return s;
+  }).sort(function(a,b){return b.imp-a.imp||b.cli-a.cli});
+  if(!projetos.length){
+    $("stats-projetos").innerHTML="<p class='vazio'>Nenhum site parceiro cadastrado ainda. Crie o projeto acima e instale o código no site dele.</p>";
+  }else{
+    $("stats-projetos").innerHTML="<div class='tabela-rolavel'><table><tr><th>#</th><th>Site parceiro</th><th>Impressões</th><th>Cliques</th><th>CTR</th><th>Participação</th><th>Última atividade</th><th>Campanhas</th></tr>"+
+      ranking.map(function(s,i){
+        var part=totalImpRede?(s.imp/totalImpRede*100):0;
+        return"<tr class='parceiro"+(statsParceiro===s.projeto.id?" selecionado":"")+"' data-parceiro='"+s.projeto.id+"'>"+
+          "<td>"+(i+1)+"</td>"+
+          "<td><span class='parceiro-nome'>"+esc(s.projeto.nome)+"</span> "+
+          "<span class='badge "+(s.projeto.ativo?"on":"off")+"'>"+(s.projeto.ativo?"Ativo":"Pausado")+"</span>"+
+          "<div class='parceiro-dominio'>"+esc(s.projeto.dominio||s.projeto.slug)+"</div></td>"+
+          "<td>"+fmtNum(s.imp)+"</td><td>"+fmtNum(s.cli)+"</td><td>"+fmtCtr(s.ctr)+"</td>"+
+          "<td><div class='participacao'><span class='barra'><i style='width:"+part.toFixed(1)+"%'></i></span><span>"+part.toFixed(1).replace(".",",")+"%</span></div></td>"+
+          "<td>"+haQuanto(s.ultimo)+(s.ultimo?"<div class='parceiro-dominio'>"+fmtData(s.ultimo)+"</div>":"")+"</td>"+
+          "<td>"+s.campanhasAtivas+" ativa(s) de "+s.campanhasTotal+"</td></tr>";
+      }).join("")+"</table></div>";
+  }
+  /* Detalhe do parceiro selecionado (ou do primeiro do ranking) */
+  var detalheId=statsParceiro!=="todos"?statsParceiro:(ranking[0]?ranking[0].projeto.id:null);
+  renderDetalheParceiro(detalheId,evPeriodo,f,totalImpRede);
+  /* Por campanha (respeita o filtro de parceiro) */
+  var campanhasVisiveis=campanhasTodas.filter(function(c){return statsParceiro==="todos"||c.projeto_id===statsParceiro});
+  if(!campanhasVisiveis.length){
+    $("stats-campanhas").innerHTML="<p class='vazio'>Nenhuma campanha cadastrada"+(statsParceiro==="todos"?"":" neste parceiro")+". Sem campanha, o espaço mostra ofertas da vitrine automaticamente.</p>";
+  }else{
+    $("stats-campanhas").innerHTML="<div class='tabela-rolavel'><table><tr><th>Campanha</th><th>Cliente</th><th>Site parceiro</th><th>Status</th><th>Impressões</th><th>Cliques</th><th>CTR</th></tr>"+
+      campanhasVisiveis.map(function(c){
+        var s=resumoEv(evPeriodo.filter(function(e){return e.campanha_id===c.id}));
+        var proj=projetos.filter(function(p){return p.id===c.projeto_id})[0];
+        return{c:c,s:s,proj:proj};
+      }).sort(function(a,b){return b.s.imp-a.s.imp}).map(function(x){
+        return"<tr><td>"+esc(x.c.nome)+"</td><td>"+esc(x.c.cliente||"—")+"</td><td>"+esc(x.proj?x.proj.nome:"—")+"</td>"+
+          "<td><span class='badge "+(x.c.ativo?"on":"off")+"'>"+(x.c.ativo?"Ativa":"Pausada")+"</span></td>"+
+          "<td>"+fmtNum(x.s.imp)+"</td><td>"+fmtNum(x.s.cli)+"</td><td>"+fmtCtr(x.s.ctr)+"</td></tr>";
+      }).join("")+"</table></div>";
+  }
+}
+function renderDetalheParceiro(projetoId,evPeriodo,f,totalImpRede){
+  var caixa=$("stats-detalhe");
+  var p=projetos.filter(function(x){return x.id===projetoId})[0];
+  if(!p){caixa.innerHTML="";return}
+  var ev=evPeriodo.filter(function(e){return e.projeto_id===p.id});
+  var s=resumoEv(ev);
+  var part=totalImpRede?(s.imp/totalImpRede*100):0;
+  var diasGrafico=f.dias||30;
+  var mediaDia=diasGrafico?(s.imp/diasGrafico):0;
+  /* Gráfico: por hora se for hoje, senão por dia */
+  var baldes=[],rotulos=[];
+  if(statsPeriodo==="hoje"){
+    for(var h=0;h<24;h++){baldes.push([]);rotulos.push(h+"h")}
+    ev.forEach(function(e){baldes[new Date(e.criado_em).getHours()].push(e)});
+  }else{
+    var hoje=inicioDoDia(new Date());
+    for(var i=diasGrafico-1;i>=0;i--){
+      var dia=new Date(hoje-i*864e5);baldes.push([]);
+      rotulos.push(dia.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"}));
+    }
+    ev.forEach(function(e){
+      var idx=diasGrafico-1-Math.floor((hoje-inicioDoDia(new Date(e.criado_em)))/864e5);
+      if(idx>=0&&idx<diasGrafico)baldes[idx].push(e);
+    });
+  }
+  var resumos=baldes.map(resumoEv);
+  var maxImp=Math.max(1,Math.max.apply(null,resumos.map(function(r){return r.imp})));
+  var grafico="<div class='grafico'>"+resumos.map(function(r,i){
+    var alt=r.imp?Math.max(4,Math.round(r.imp/maxImp*100)):0;
+    var altCli=r.imp?Math.round(r.cli/r.imp*100):0;
+    return"<div class='dia' title='"+rotulos[i]+": "+r.imp+" impressões, "+r.cli+" cliques'>"+
+      "<div class='coluna' style='height:"+alt+"%'><div class='cliques' style='height:"+altCli+"%'></div></div></div>";
+  }).join("")+"</div><div class='grafico-rotulos'>"+rotulos.map(function(r,i){
+    var mostrar=statsPeriodo==="hoje"?(i%3===0):(diasGrafico<=7||i%5===0||i===diasGrafico-1);
+    return"<span>"+(mostrar?r:"")+"</span>";
+  }).join("")+"</div><p class='legenda'>Barras azuis: impressões "+(statsPeriodo==="hoje"?"por hora":"por dia")+
+    (statsPeriodo==="tudo"?" (últimos 30 dias)":"")+". Parte dourada: cliques. Passe o dedo/mouse para ver os números.</p>";
+  var campanhasDoParceiro=campanhasTodas.filter(function(c){return c.projeto_id===p.id});
+  var ultimos=ev.slice().sort(function(a,b){return a.criado_em<b.criado_em?1:-1}).slice(0,10);
+  caixa.innerHTML="<div class='detalhe'>"+
+    "<h3>Detalhe — "+esc(p.nome)+" <span class='badge "+(p.ativo?"on":"off")+"'>"+(p.ativo?"Ativo":"Pausado")+"</span></h3>"+
+    "<p style='color:var(--muted);font-size:13px;margin:0 0 14px'>"+esc(p.dominio||"")+" · código <b>"+esc(p.slug)+"</b> · "+
+    campanhasDoParceiro.filter(function(c){return c.ativo}).length+" campanha(s) ativa(s) de "+campanhasDoParceiro.length+
+    " · última atividade: "+haQuanto(s.ultimo)+(s.ultimo?" ("+fmtDataHora(s.ultimo)+")":"")+"</p>"+
+    (ev.length?"":"<p class='vazio'>Sem impressões neste período. Se o anúncio deveria estar no ar, confira se o código de instalação está na página do parceiro.</p>")+
+    "<div class='numeros'>"+
+      "<div class='numero'><b>"+fmtNum(s.imp)+"</b><span>Impressões</span></div>"+
+      "<div class='numero'><b>"+fmtNum(s.cli)+"</b><span>Cliques</span></div>"+
+      "<div class='numero'><b>"+fmtCtr(s.ctr)+"</b><span>CTR</span></div>"+
+      "<div class='numero'><b>"+part.toFixed(1).replace(".",",")+"%</b><span>Participação na rede</span></div>"+
+      "<div class='numero'><b>"+mediaDia.toFixed(1).replace(".",",")+"</b><span>Impressões por dia (média)</span></div>"+
+    "</div>"+
+    "<h3>"+(statsPeriodo==="hoje"?"Movimento por hora":"Movimento por dia")+"</h3>"+grafico+
+    "<h3>Ofertas/anúncios que mais aparecem</h3>"+
+    tabelaResumo("Oferta/anúncio",agrupar(ev,function(e){return e.oferta_titulo}),10)+
+    "<h3>Páginas do parceiro</h3>"+
+    tabelaResumo("Página",agrupar(ev,function(e){return caminhoPagina(e.pagina)}),10)+
+    "<h3>Formatos de anúncio</h3>"+
+    tabelaResumo("Formato",agrupar(ev,function(e){return e.tamanho||"Sem registro (antes de 28/12/2026)"}),10)+
+    "<h3>Dispositivos</h3>"+
+    tabelaResumo("Dispositivo",agrupar(ev,function(e){
+      return e.dispositivo==="celular"?"Celular":(e.dispositivo==="computador"?"Computador":"Sem registro (antes de 28/12/2026)")}),10)+
+    "<h3>Últimos eventos</h3>"+
+    (ultimos.length?"<div class='tabela-rolavel'><table><tr><th>Quando</th><th>Tipo</th><th>Oferta/anúncio</th><th>Página</th><th>Formato</th><th>Dispositivo</th></tr>"+
+      ultimos.map(function(e){
+        return"<tr><td>"+fmtDataHora(e.criado_em)+"</td>"+
+        "<td><span class='badge "+(e.tipo==="clique"?"tipo":"on")+"'>"+(e.tipo==="clique"?"Clique":"Impressão")+"</span></td>"+
+        "<td>"+esc(e.oferta_titulo||"—")+"</td><td>"+esc(caminhoPagina(e.pagina))+"</td>"+
+        "<td>"+esc(e.tamanho||"—")+"</td><td>"+esc(e.dispositivo||"—")+"</td></tr>";
+      }).join("")+"</table></div>":"<p class='vazio'>Nenhum evento neste período.</p>")+
+    "</div>";
+}
+$("btn-csv").onclick=function(){
+  if(!eventosCache){alert("Espere as estatísticas carregarem.");return}
+  var f=faixaPeriodo();
+  var ev=eventosCache.filter(function(e){return noPeriodo(e,f)&&(statsParceiro==="todos"||e.projeto_id===statsParceiro)});
+  function campo(v){return'"'+String(v==null?"":v).replace(/"/g,'""')+'"'}
+  var linhas=[["data_hora","site_parceiro","campanha","tipo","oferta_anuncio","pagina","formato","dispositivo"].join(";")];
+  ev.slice().sort(function(a,b){return a.criado_em<b.criado_em?-1:1}).forEach(function(e){
+    var proj=projetos.filter(function(p){return p.id===e.projeto_id})[0];
+    var camp=campanhasTodas.filter(function(c){return c.id===e.campanha_id})[0];
+    linhas.push([new Date(e.criado_em).toLocaleString("pt-BR"),proj?proj.nome:"",camp?camp.nome:"",
+      e.tipo==="clique"?"clique":"impressao",e.oferta_titulo||"",e.pagina||"",e.tamanho||"",e.dispositivo||""].map(campo).join(";"));
+  });
+  var blob=new Blob(["\ufeff"+linhas.join("\r\n")],{type:"text/csv;charset=utf-8"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);
+  a.download="mzn-sads-estatisticas-"+new Date().toISOString().slice(0,10)+".csv";a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+};
 </script>
 <footer style="text-align:center;padding:18px 12px;font-size:13px;opacity:.75">© 2026 MZN SADS feito por MZN Sistems. Todos os direitos reservados.</footer>
 </body>
